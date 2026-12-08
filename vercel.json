@@ -18,6 +18,12 @@
     },
     "api/preview.js": {
       "maxDuration": 60
+    },
+    "api/source/iosboom.js": {
+      "maxDuration": 60
+    },
+    "api/source/iosboom-download.js": {
+      "maxDuration": 30
     }
   }
 }
