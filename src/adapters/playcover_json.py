@@ -60,7 +60,7 @@ def _direct_icon_url(payload: dict[str, Any]) -> str | None:
             parsed = None
         if (parsed and parsed.scheme in ("http", "https") and parsed.netloc
                 and ("mzstatic.com" in (parsed.hostname or "")
-                     or re.search(r"\\.(?:png|jpe?g|webp)(?:$|\\?)", parsed.path, re.I))):
+                     or re.search(r"\.(?:png|jpe?g|webp)$", parsed.path, re.I))):
             return lookup.strip()
     return None
 
