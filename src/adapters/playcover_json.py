@@ -207,6 +207,40 @@ class PlayCoverJsonAdapter:
             if parts and parts[1] in artwork_by_id:
                 app.icon_url = artwork_by_id[parts[1]]
 
+        # A small number of valid App Store IDs are omitted by the Lookup API.
+        # Try Apple's public Search API by app name, but only accept an exact
+        # bundle-ID match (or exact title when no bundle ID is available).
+        for app in apps:
+            if app.icon_url:
+                continue
+            query = urlencode({
+                "term": app.name,
+                "entity": "software",
+                "limit": 10,
+                "country": "us",
+            })
+            try:
+                result = self._icon_client.fetch_json(
+                    f"https://itunes.apple.com/search?{query}"
+                )
+            except Exception:  # noqa: BLE001 - artwork is optional metadata
+                continue
+            if not isinstance(result, dict) or not isinstance(result.get("results"), list):
+                continue
+            for item in result["results"]:
+                if not isinstance(item, dict):
+                    continue
+                candidate_bundle = str(item.get("bundleId", "")).strip().lower()
+                candidate_name = str(item.get("trackName", "")).strip().casefold()
+                bundle_matches = bool(app.bundle_id) and candidate_bundle == app.bundle_id.lower()
+                name_matches = not app.bundle_id and candidate_name == app.name.casefold()
+                if not (bundle_matches or name_matches):
+                    continue
+                artwork = item.get("artworkUrl512") or item.get("artworkUrl100")
+                if isinstance(artwork, str) and artwork.startswith(("https://", "http://")):
+                    app.icon_url = artwork
+                    break
+
     def _normalize(self, payload: dict[str, Any]) -> CanonicalApp | None:
         name = str(payload.get("name", "") or "").strip()
         if not name:
