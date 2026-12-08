@@ -29,6 +29,14 @@ const TOP_APP_NAMES = [
   "Stick War Legacy", "Stardew Valley+", "Duolingo", "VK", "Roblox Delta",
   "Clash of Clans", "Sherlock", "WhatsApp", "Hungry Shark", "PPSSPP Gold",
   "Free VPN", "Incredibox", "Chat Smith",
+  "Rust Mobile", "DreamLeague", "Among Us", "Age of History II", "WorldBox",
+  "Ryukgram", "360 VPN", "INSIDE", "Block Blast!", "FS 23", "Upflix",
+  "Hill Climb Racing", "مد", "TeleBox", "ibisPaint X", "X", "BandLab",
+  "Teledark", "Russian Village Traffic Racer", "Cinemana", "RFS",
+  "Snapchat MiX", "Bus Simulator", "Soccer Champs", "Oxide",
+  "Sneaky Sasquatch", "Chat Bot AI +", "Remini", "PvZ 2",
+  "Originals for Netflix", "Viral AI", "Infinitok", "Hitman Sniper",
+  "Spaceflight Simulator", "Hill Climb 2", "Idle Miner", "Cal AI",
 ];
 
 const TOP_APP_KEYS = new Set(TOP_APP_NAMES.map((name) =>
