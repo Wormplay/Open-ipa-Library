@@ -10,7 +10,7 @@ export default async function handler(request, response) {
   if (!name && !bundleID) return response.status(400).json({ error: "An app name or bundle ID is required." });
 
   try {
-    const term = bundleID || name;
+    const term = name || bundleID;
     const url = new URL(ITUNES_SEARCH);
     url.search = new URLSearchParams({ term, entity: "software", limit: "25", country: "us" }).toString();
     const upstream = await fetch(url, {
