@@ -43,6 +43,14 @@ const TOP_APP_KEYS = new Set(TOP_APP_NAMES.map((name) =>
   name.toLocaleLowerCase().replace(/[^a-z0-9]+/g, "")
 ));
 
+export function getTopAppRank(app) {
+  const name = String(app?.name || "").toLocaleLowerCase().replace(/[^a-z0-9]+/g, "");
+  const index = TOP_APP_NAMES.findIndex((item) =>
+    item.toLocaleLowerCase().replace(/[^a-z0-9]+/g, "") === name
+  );
+  return index < 0 ? Number.MAX_SAFE_INTEGER : index + 1;
+}
+
 export const CATEGORY_NAMES = ["All apps", "Top Apps", ...CATEGORY_RULES.map(([name]) => name), "Other"];
 
 export function isTopApp(app) {
