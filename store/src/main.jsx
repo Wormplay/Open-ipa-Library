@@ -188,7 +188,7 @@ export default function App() {
           </div>
           <div className="toolbar">
             <div className="search-box"><Search size={18} /><input value={query} onChange={(event) => { setQuery(event.target.value); setVisibleCount(PAGE_SIZE); }} placeholder="Search apps or bundle IDs..." aria-label="Search apps" /><kbd>⌘ K</kbd>{query && <button className="clear-search" onClick={() => setQuery("")} aria-label="Clear search"><X size={15} /></button>}</div>
-            <div className="view-tabs"><button className={activeView === "all" ? "tab-active" : ""} onClick={() => setActiveView("all"); setActiveCategory("All apps")}><LayoutGrid size={15} /> All apps</button><button className={activeView === "favorites" ? "tab-active" : ""} onClick={() => setActiveView("favorites")}><Heart size={15} /> Saved <span>{favoriteCount}</span></button></div>
+            <div className="view-tabs"><button className={activeView === "all" ? "tab-active" : ""} onClick={() => { setActiveView("all"); setActiveCategory("All apps"); }}><LayoutGrid size={15} /> All apps</button><button className={activeView === "favorites" ? "tab-active" : ""} onClick={() => setActiveView("favorites")}><Heart size={15} /> Saved <span>{favoriteCount}</span></button></div>
             <label className="sort-select"><span>Sort</span><select value={sort} onChange={(event) => setSort(event.target.value)}><option value="az">A to Z</option><option value="za">Z to A</option></select><ChevronDown size={14} /></label>
           </div>
 
