@@ -10,7 +10,10 @@
     "timeoutSec": 20,
     "retries": 2,
     "options": {},
-    "rateLimit": { "requestsPerMinute": 30, "burst": 5 }
+    "rateLimit": {
+      "requestsPerMinute": 30,
+      "burst": 5
+    }
   },
   {
     "id": "decrypt-day",
@@ -24,7 +27,10 @@
     "retries": 2,
     "options": {},
     "category": "Apps",
-    "rateLimit": { "requestsPerMinute": 10, "burst": 2 }
+    "rateLimit": {
+      "requestsPerMinute": 10,
+      "burst": 2
+    }
   },
   {
     "id": "my-playcover-feed",
@@ -55,6 +61,26 @@
     "options": {
       "region": "us"
     },
-    "rateLimit": { "requestsPerMinute": 10, "burst": 2 }
+    "rateLimit": {
+      "requestsPerMinute": 10,
+      "burst": 2
+    }
+  },
+  {
+    "id": "iosboom",
+    "name": "iosBoom IPA Library",
+    "type": "playcover_json",
+    "adapter": "playcover_json",
+    "catalogUrl": "https://open-ipa-library-wormplay.vercel.app/api/source/iosboom",
+    "enabled": true,
+    "priority": 15,
+    "timeoutSec": 30,
+    "retries": 1,
+    "options": {},
+    "category": "Apps",
+    "rateLimit": {
+      "requestsPerMinute": 10,
+      "burst": 2
+    }
   }
 ]
