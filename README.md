@@ -114,6 +114,8 @@ tests/
 
 Для источников с авторизацией — добавьте в Secrets: `SOURCE_COOKIE_<ID>`, `SOURCE_TOKEN_<ID>`.
 
+Для `armconverter` предусмотрен необязательный секрет репозитория `ARMCONVERTER_SESSION` (Settings → Secrets and variables → Actions). Его значение должно быть cookie в формате `session=<ваш_авторизованный_iOSGods_session_token>`. Не публикуйте токен и не отправляйте его в чат. Даже с cookie GitHub Actions может получить anti-bot challenge: это ограничение сайта, а не ошибка парсера. Если challenge сохраняется, используйте разрешённый публичный JSON-фид/зеркало или запросите у владельца источника официальный API-доступ.
+
 ### 3. Запустите workflow
 
 **Actions → Update GBox catalog → Run workflow**
