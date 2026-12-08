@@ -37,7 +37,7 @@ function AppCard({ app, favorite, onFavorite, onOpen }) {
         <div className="card-copy">
           <h3 title={app.name}>{app.name}</h3>
           <p>{app.bundleID || "iOS application"}</p>
-          <span className="version">Version {app.version || "—"} <i className="category-tag">{app.category}</i></span>
+          <span className="version">Version {app.version || "—"} <i className="category-tag">{app.category}</i>{app.variants?.length > 1 ? <i className="variant-count">{app.variants.length} versions</i> : null}</span>
         </div>
       </button>
       <div className="card-actions">
@@ -72,6 +72,17 @@ function DetailPanel({ app, favorite, onFavorite, onClose }) {
           <div><span>Source</span><strong>iosBoom public library</strong></div>
           <div><span>Package</span><strong>IPA · iOS</strong></div>
         </div>
+        {app.variants?.length > 1 ? (
+          <div className="variant-list">
+            <div className="variant-heading">AVAILABLE BUILDS <span>{app.variants.length}</span></div>
+            {app.variants.map((variant, index) => (
+              <div className="variant-row" key={variant.link || index}>
+                <div><strong>{variant.name}</strong><span>Version {variant.version || "—"}</span></div>
+                <a href={variant.link} target="_blank" rel="noreferrer">Download <ArrowUpRight size={13} /></a>
+              </div>
+            ))}
+          </div>
+        ) : null}
         <p className="detail-note">This downloads the source's current IPA file. A browser cannot install arbitrary IPA files directly on iPhone; use a compatible installation method. Availability and compatibility are controlled by the original publisher.</p>
         <a className="primary-download" href={app.link} target="_blank" rel="noreferrer"><ArrowDownToLine size={18} /> Download IPA <ArrowUpRight size={16} /></a>
         <button className="secondary-action" onClick={() => onFavorite(app)}><Heart size={17} fill={favorite ? "currentColor" : "none"} /> {favorite ? "Saved to favorites" : "Add to favorites"}</button>
@@ -124,7 +135,7 @@ export default function App() {
       if (activeView === "favorites" && !favorites.has(app.id)) return false;
       if (activeCategory !== "All apps" && app.category !== activeCategory) return false;
       if (!needle) return true;
-      return [app.name, app.bundleID, app.version].some((value) => String(value || "").toLowerCase().includes(needle));
+      return [app.name, app.bundleID, app.version, ...(app.variants || []).map((variant) => variant.name)].some((value) => String(value || "").toLowerCase().includes(needle));
     });
     result = [...result].sort((a, b) => sort === "za" ? b.name.localeCompare(a.name) : a.name.localeCompare(b.name));
     return result;
