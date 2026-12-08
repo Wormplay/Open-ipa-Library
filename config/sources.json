@@ -14,27 +14,25 @@
   },
   {
     "id": "decrypt-day",
-    "name": "decrypt.day App Catalog",
-    "type": "html_catalog",
-    "adapter": "decrypt_day_html",
-    "catalogUrl": "https://decrypt.day/app/list",
-    "enabled": true,
-    "priority": 20,
-    "timeoutSec": 30,
-    "retries": 2,
-    "options": {
-      "listUrl": "https://decrypt.day/app/list",
-      "appBaseUrl": "https://decrypt.day"
-    },
-    "rateLimit": { "requestsPerMinute": 10, "burst": 2 }
-  },
-  {
-    "id": "my-playcover-feed",
     "name": "decrypt.day PlayCover Library",
     "type": "playcover_json",
     "adapter": "playcover_json",
     "catalogUrl": "https://open-ipa-library.vercel.app/api/source/decrypt-day",
     "enabled": true,
+    "priority": 20,
+    "timeoutSec": 30,
+    "retries": 2,
+    "options": {},
+    "category": "Apps",
+    "rateLimit": { "requestsPerMinute": 10, "burst": 2 }
+  },
+  {
+    "id": "my-playcover-feed",
+    "name": "Duplicate decrypt.day PlayCover Library (disabled)",
+    "type": "playcover_json",
+    "adapter": "playcover_json",
+    "catalogUrl": "https://open-ipa-library.vercel.app/api/source/decrypt-day",
+    "enabled": false,
     "priority": 10,
     "timeoutSec": 30,
     "retries": 2,
