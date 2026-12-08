@@ -51,8 +51,8 @@ export function deduplicateApps(apps) {
     const canonicalName = [...nameCounts.entries()]
       .sort((a, b) => b[1] - a[1] || a[0].length - b[0].length || a[0].localeCompare(b[0]))[0]?.[0];
     const versionCompare = (a, b) => {
-      const aa = String(a || "").match(/\\d+/g)?.map(Number) || [];
-      const bb = String(b || "").match(/\\d+/g)?.map(Number) || [];
+      const aa = String(a || "").match(/\d+/g)?.map(Number) || [];
+      const bb = String(b || "").match(/\d+/g)?.map(Number) || [];
       for (let i = 0; i < Math.max(aa.length, bb.length); i++) {
         const delta = (aa[i] || 0) - (bb[i] || 0);
         if (delta) return delta;
