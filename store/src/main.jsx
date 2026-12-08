@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
+import { createRoot } from "react-dom/client";
 import {
   ArrowDownToLine, ArrowRight, ArrowUpRight, Check, ChevronDown, Command,
   Compass, Download, Heart, LayoutGrid, LoaderCircle, Menu, RefreshCw,
@@ -8,7 +9,6 @@ import "./styles.css";
 
 const PAGE_SIZE = 96;
 const CATALOG_URL = "/api/catalog";
-const FALLBACK_ICON = "/favicon.svg";
 
 function AppIcon({ app, large = false }) {
   const [failed, setFailed] = useState(false);
@@ -70,7 +70,7 @@ function DetailPanel({ app, favorite, onFavorite, onClose }) {
           <div><span>Source</span><strong>iosBoom public library</strong></div>
           <div><span>Package</span><strong>IPA · iOS</strong></div>
         </div>
-        <p className="detail-note">This download opens the source's current file link. Availability and compatibility are controlled by the original publisher.</p>
+        <p className="detail-note">This downloads the source's current IPA file. A browser cannot install arbitrary IPA files directly on iPhone; use a compatible installation method. Availability and compatibility are controlled by the original publisher.</p>
         <a className="primary-download" href={app.link} target="_blank" rel="noreferrer"><ArrowDownToLine size={18} /> Download IPA <ArrowUpRight size={16} /></a>
         <button className="secondary-action" onClick={() => onFavorite(app)}><Heart size={17} fill={favorite ? "currentColor" : "none"} /> {favorite ? "Saved to favorites" : "Add to favorites"}</button>
       </section>
@@ -202,3 +202,5 @@ export default function App() {
     </div>
   );
 }
+
+createRoot(document.getElementById("root")).render(<App />);
