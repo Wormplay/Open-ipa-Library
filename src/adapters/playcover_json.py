@@ -33,7 +33,12 @@ def _is_download_url(value: str | None) -> bool:
         return True
 
     hostname = (parsed.hostname or "").lower()
-    return hostname == "decrypt.day" and "/dl2/" in path
+    if hostname == "decrypt.day" and "/dl2/" in path:
+        return True
+    return (
+        hostname == "open-ipa-library-wormplay.vercel.app"
+        and path == "/api/source/iosboom-download"
+    )
 
 
 def _direct_icon_url(payload: dict[str, Any]) -> str | None:
