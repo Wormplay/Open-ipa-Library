@@ -1,7 +1,7 @@
 const API_BASE = "https://supapi.trystore.net";
 const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imhxb2tzdmpsYXNrYmxnYXVmd2FmIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzMwMTk1NzUsImV4cCI6MjA4ODU5NTU3NX0.lBjK4f6n3cV_CkqCm5slRaLam0LgOJxPYX9A56fVOZs";
 const PAGE_SIZE = 1000;
-const MAX_PAGES = 10;
+const MAX_PAGES = 25;
 const DOWNLOAD_BASE = "https://open-ipa-library-wormplay.vercel.app/api/source/iosboom-download";
 
 async function readPage(offset) {
@@ -11,7 +11,7 @@ async function readPage(offset) {
     is_hidden: "eq.false",
     hide_in_library: "eq.false",
     purchase_required: "eq.false",
-    order: "name.asc"
+    order: "name.asc,id.asc"
   }).toString();
 
   const response = await fetch(url, {
