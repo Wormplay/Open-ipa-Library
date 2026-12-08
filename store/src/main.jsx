@@ -119,7 +119,8 @@ export default function App() {
   const filteredApps = useMemo(() => {
     const needle = query.trim().toLowerCase();
     let result = apps.filter((app) => {
-      if (activeView === "favorites" && !favorites.has(app.id || app.bundleID || app.name)) return false;
+      if (activeView === "favorites" && !favorites.has(app.id)) return false;
+      if (activeCategory !== "All apps" && app.category !== activeCategory) return false;
       if (!needle) return true;
       return [app.name, app.bundleID, app.version].some((value) => String(value || "").toLowerCase().includes(needle));
     });
