@@ -68,7 +68,8 @@ function DetailPanel({ app, favorite, onFavorite, onClose }) {
         </div>
         <div className="detail-meta">
           <div><span>Bundle identifier</span><strong>{formatBundle(app.bundleID)}</strong></div>
-          <div><span>Category</span><strong>{app.category}</strong></div>\n          <div><span>Source</span><strong>iosBoom public library</strong></div>
+          <div><span>Category</span><strong>{app.category}</strong></div>
+          <div><span>Source</span><strong>iosBoom public library</strong></div>
           <div><span>Package</span><strong>IPA · iOS</strong></div>
         </div>
         <p className="detail-note">This downloads the source's current IPA file. A browser cannot install arbitrary IPA files directly on iPhone; use a compatible installation method. Availability and compatibility are controlled by the original publisher.</p>
@@ -82,7 +83,8 @@ function DetailPanel({ app, favorite, onFavorite, onClose }) {
 export default function App() {
   const [apps, setApps] = useState([]);
   const [query, setQuery] = useState("");
-  const [activeView, setActiveView] = useState("all");\n  const [activeCategory, setActiveCategory] = useState("All apps");
+  const [activeView, setActiveView] = useState("all");
+  const [activeCategory, setActiveCategory] = useState("All apps");
   const [sort, setSort] = useState("az");
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
   const [favorites, setFavorites] = useState(() => {
@@ -137,7 +139,8 @@ export default function App() {
     });
   }
 
-  const favoriteCount = apps.filter((app) => favorites.has(app.id)).length;\n  const categoryCounts = apps.reduce((counts, app) => { counts[app.category] = (counts[app.category] || 0) + 1; return counts; }, {});
+  const favoriteCount = apps.filter((app) => favorites.has(app.id)).length;
+  const categoryCounts = apps.reduce((counts, app) => { counts[app.category] = (counts[app.category] || 0) + 1; return counts; }, {});
   const shownApps = filteredApps.slice(0, visibleCount);
 
   return (
