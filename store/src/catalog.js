@@ -19,7 +19,7 @@ const CATEGORY_RULES = [
 export const CATEGORY_NAMES = ["All apps", ...CATEGORY_RULES.map(([name]) => name), "Other"];
 
 export function getAppCategory(app) {
-  const text = `${app.name || ""} ${app.bundleID || ""}`.replace(/[._-]+/g, " ");
+  const text = [app.name || "", app.bundleID || "", ...(app.variants || []).map((variant) => variant.name || "")].join(" ").replace(/[._-]+/g, " ");
   for (const [category, pattern] of CATEGORY_RULES) {
     if (pattern.test(text)) return category;
   }
@@ -32,12 +32,41 @@ export function getAppKey(app) {
 }
 
 export function deduplicateApps(apps) {
-  const unique = new Map();
+  const groups = new Map();
   for (const app of apps) {
     if (!app?.name || !app?.link) continue;
-    const exactKey = [app.bundleID || "", app.name || "", app.version || ""].join("|").toLowerCase();
-    const key = exactKey.replace(/\|+/g, "|").trim() || getAppKey(app);
-    if (!unique.has(key)) unique.set(key, { ...app, id: getAppKey(app), category: getAppCategory(app) });
+    const variantKey = getAppKey(app);
+    const groupKey = String(app.bundleID || app.name || variantKey).trim().toLowerCase();
+    if (!groups.has(groupKey)) groups.set(groupKey, new Map());
+    groups.get(groupKey).set(variantKey, app);
   }
-  return [...unique.values()];
+
+  return [...groups.entries()].map(([groupKey, variantsById]) => {
+    const variants = [...variantsById.values()];
+    const nameCounts = new Map();
+    for (const variant of variants) {
+      const name = String(variant.name || "").trim();
+      nameCounts.set(name, (nameCounts.get(name) || 0) + 1);
+    }
+    const canonicalName = [...nameCounts.entries()]
+      .sort((a, b) => b[1] - a[1] || a[0].length - b[0].length || a[0].localeCompare(b[0]))[0]?.[0];
+    const versionCompare = (a, b) => {
+      const aa = String(a || "").match(/\\d+/g)?.map(Number) || [];
+      const bb = String(b || "").match(/\\d+/g)?.map(Number) || [];
+      for (let i = 0; i < Math.max(aa.length, bb.length); i++) {
+        const delta = (aa[i] || 0) - (bb[i] || 0);
+        if (delta) return delta;
+      }
+      return String(a || "").localeCompare(String(b || ""));
+    };
+    const latest = [...variants].sort((a, b) => versionCompare(b.version, a.version))[0];
+    const representative = {
+      ...latest,
+      id: groupKey,
+      name: canonicalName || latest.name,
+      variants: variants.sort((a, b) => versionCompare(b.version, a.version)),
+    };
+    representative.category = getAppCategory(representative);
+    return representative;
+  }).sort((a, b) => a.name.localeCompare(b.name));
 }
