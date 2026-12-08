@@ -53,6 +53,21 @@ function AppCard({ app, favorite, onFavorite, onOpen }) {
 }
 
 function DetailPanel({ app, favorite, onFavorite, onClose }) {
+  const [storeInfo, setStoreInfo] = useState(null);
+  const [infoLoading, setInfoLoading] = useState(false);
+  useEffect(() => {
+    if (!app) return;
+    let cancelled = false;
+    setStoreInfo(null);
+    setInfoLoading(true);
+    const params = new URLSearchParams({ name: app.name || "", bundleID: app.bundleID || "" });
+    fetch(`/api/app-info?${params}`)
+      .then((response) => response.ok ? response.json() : null)
+      .then((data) => { if (!cancelled) setStoreInfo(data); })
+      .catch(() => { if (!cancelled) setStoreInfo(null); })
+      .finally(() => { if (!cancelled) setInfoLoading(false); });
+    return () => { cancelled = true; };
+  }, [app?.id]);
   if (!app) return null;
   return (
     <div className="modal-backdrop" onMouseDown={(event) => event.target === event.currentTarget && onClose()}>
@@ -66,6 +81,11 @@ function DetailPanel({ app, favorite, onFavorite, onClose }) {
             <p>Version {app.version || "—"}</p>
           </div>
         </div>
+        <section className="app-description">
+          <div className="variant-heading">ABOUT THIS APP</div>
+          {infoLoading ? <p className="description-muted">Loading app description…</p> : storeInfo?.description ? <p>{storeInfo.description}</p> : <p className="description-muted">No official store description was found for this app.</p>}
+          {storeInfo?.sellerName ? <span className="description-source">Developer: {storeInfo.sellerName}{storeInfo.primaryGenreName ? ` · ${storeInfo.primaryGenreName}` : ""}</span> : null}
+        </section>
         <div className="detail-meta">
           <div><span>Bundle identifier</span><strong>{formatBundle(app.bundleID)}</strong></div>
           <div><span>Category</span><strong>{app.category}</strong></div>
