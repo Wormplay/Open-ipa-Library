@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-07T11:43:02Z",
-  "status": "partial",
+  "updatedAt": "2026-12-08T00:57:09Z",
+  "status": "ok",
   "sourcesProcessed": 3,
   "sourcesOk": 1,
   "sourcesPartial": 0,
   "sourcesError": 2,
   "appsFound": 171,
   "appsNormalized": 171,
-  "appsExportable": 0,
+  "appsExportable": 171,
   "appsDropped": 0,
   "duplicatesRemoved": 0,
-  "outputChanged": false,
+  "outputChanged": true,
   "dryRun": false,
-  "message": "No exportable apps (with download_url and availability=public). Existing catalog preserved.",
+  "message": "",
   "sourceErrors": [
     {
       "sourceId": "decrypt-day",
