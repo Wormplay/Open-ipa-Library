@@ -6,7 +6,7 @@ import {
   Search, ShieldCheck, Sparkles, X, Zap
 } from "lucide-react";
 import "./styles.css";
-import { CATEGORY_NAMES, deduplicateApps, isTopApp } from "./catalog.js";
+import { CATEGORY_NAMES, deduplicateApps, getAppKey, getTopAppRank, isTopApp } from "./catalog.js";
 
 const PAGE_SIZE = 96;
 const CATALOG_URL = "/api/catalog";
@@ -113,6 +113,7 @@ function DetailPanel({ app, favorite, onFavorite, onClose }) {
 
 export default function App() {
   const [apps, setApps] = useState([]);
+  const [sourceApps, setSourceApps] = useState([]);
   const [query, setQuery] = useState("");
   const [activeView, setActiveView] = useState("all");
   const [activeCategory, setActiveCategory] = useState("All apps");
@@ -135,6 +136,7 @@ export default function App() {
       if (!response.ok) throw new Error("Catalog request failed");
       const data = await response.json();
       if (!Array.isArray(data)) throw new Error("Unexpected catalog format");
+      setSourceApps(data);
       setApps(deduplicateApps(data));
       setLastUpdated(new Date());
     } catch {
@@ -151,19 +153,24 @@ export default function App() {
 
   const filteredApps = useMemo(() => {
     const needle = query.trim().toLowerCase();
-    let result = apps.filter((app) => {
-      if (activeView === "favorites" && !favorites.has(app.id)) return false;
-      if (activeCategory === "Top Apps" && !isTopApp(app)) return false;
+    const topMode = activeCategory === "Top Apps";
+    const source = topMode ? sourceApps : apps;
+    let result = source.filter((app) => {
+      const favoriteKey = app.id || getAppKey(app);
+      if (activeView === "favorites" && !favorites.has(favoriteKey)) return false;
+      if (topMode && !isTopApp(app)) return false;
       if (activeCategory !== "All apps" && activeCategory !== "Top Apps" && app.category !== activeCategory) return false;
       if (!needle) return true;
       return [app.name, app.bundleID, app.version, ...(app.variants || []).map((variant) => variant.name)].some((value) => String(value || "").toLowerCase().includes(needle));
     });
-    result = [...result].sort((a, b) => sort === "za" ? b.name.localeCompare(a.name) : a.name.localeCompare(b.name));
+    result = [...result].sort((a, b) => topMode
+      ? getTopAppRank(a) - getTopAppRank(b) || a.name.localeCompare(b.name)
+      : sort === "za" ? b.name.localeCompare(a.name) : a.name.localeCompare(b.name));
     return result;
-  }, [apps, query, activeView, activeCategory, favorites, sort]);
+  }, [apps, sourceApps, query, activeView, activeCategory, favorites, sort]);
 
   function toggleFavorite(app) {
-    const key = app.id || app.bundleID || app.name;
+    const key = app.id || getAppKey(app);
     setFavorites((current) => {
       const next = new Set(current);
       if (next.has(key)) next.delete(key); else next.add(key);
@@ -171,12 +178,13 @@ export default function App() {
     });
   }
 
-  const favoriteCount = apps.filter((app) => favorites.has(app.id)).length;
+  const favoriteCount = apps.filter((app) => favorites.has(app.id || getAppKey(app))).length;
   const categoryCounts = apps.reduce((counts, app) => {
     counts[app.category] = (counts[app.category] || 0) + 1;
-    if (isTopApp(app)) counts["Top Apps"] = (counts["Top Apps"] || 0) + 1;
+
     return counts;
   }, {});
+  categoryCounts["Top Apps"] = sourceApps.filter(isTopApp).length;
   const shownApps = filteredApps.slice(0, visibleCount);
 
   return (
@@ -240,14 +248,14 @@ export default function App() {
           {error ? <div className="state-panel error-panel"><strong>Couldn't load the library</strong><span>{error}</span><button className="hero-primary" onClick={loadCatalog}>Try again <RefreshCw size={15} /></button></div> : null}
           {!loading && !error && filteredApps.length === 0 ? <div className="state-panel"><Search size={26} /><strong>{activeView === "favorites" ? "No saved apps yet" : "No apps found"}</strong><span>{activeView === "favorites" ? "Tap the heart on any app to save it here." : "Try another app name or bundle identifier."}</span></div> : null}
 
-          {shownApps.length > 0 && <div className="app-grid">{shownApps.map((app, index) => <AppCard key={app.id || app.bundleID || app.name + index} app={app} favorite={favorites.has(app.id)} onFavorite={toggleFavorite} onOpen={setSelectedApp} />)}</div>}
+          {shownApps.length > 0 && <div className="app-grid">{shownApps.map((app, index) => <AppCard key={app.id || app.bundleID || app.name + index} app={app} favorite={favorites.has(app.id || getAppKey(app))} onFavorite={toggleFavorite} onOpen={setSelectedApp} />)}</div>}
           {filteredApps.length > visibleCount && <div className="load-more-wrap"><button className="load-more" onClick={() => setVisibleCount((count) => count + PAGE_SIZE)}>Load more apps <span>{Math.min(visibleCount, filteredApps.length).toLocaleString()} of {filteredApps.length.toLocaleString()}</span><ArrowDownToLine size={16} /></button></div>}
           <div className="catalog-footnote"><span><ShieldCheck size={14} /> Links are resolved by the source at download time.</span><span>{lastUpdated ? `Updated just now · ${apps.length.toLocaleString()} entries` : "Source: iosBoom"}</span></div>
         </section>
       </main>
 
       <footer className="footer"><a className="brand footer-brand" href="#"><span className="brand-mark"><Command size={18} /></span><span>open<span className="brand-light">ipa</span><b>store</b></span></a><span>Independent app discovery. <span className="footer-muted">Not affiliated with Apple or iosBoom.</span></span><a href="https://github.com/Wormplay/Open-ipa-Library" target="_blank" rel="noreferrer">Open source <ArrowUpRight size={13} /></a></footer>
-      <DetailPanel app={selectedApp} favorite={selectedApp ? favorites.has(selectedApp.id) : false} onFavorite={toggleFavorite} onClose={() => setSelectedApp(null)} />
+      <DetailPanel app={selectedApp} favorite={selectedApp ? favorites.has(selectedApp.id || getAppKey(selectedApp)) : false} onFavorite={toggleFavorite} onClose={() => setSelectedApp(null)} />
     </div>
   );
 }
