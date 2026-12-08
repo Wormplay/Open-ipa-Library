@@ -15,7 +15,7 @@ Copy the names from `.env.example` and configure at least:
 
 - `CRON_SECRET`: a random secret. Vercel Cron sends it as `Authorization: Bearer <CRON_SECRET>`.
 - `GITHUB_TOKEN`: a fine-grained GitHub token restricted to this repository with **Contents: Read and write**.
-- `GITHUB_OWNER=defffis`
+- `GITHUB_OWNER=Wormplay`
 - `GITHUB_REPO=Open-ipa-Library`
 - `GITHUB_BRANCH=main`
 

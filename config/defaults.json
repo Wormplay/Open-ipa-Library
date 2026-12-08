@@ -1,14 +1,14 @@
 {
   "version": "1.0",
-  "sourceName": "PlayCover to GBox",
-  "sourceAuthor": "Open-ipa-Library",
+  "sourceName": "Open IPA Library",
+  "sourceAuthor": "Wormplay",
   "sourceLinkTitle": "GitHub Repository",
-  "sourceLinkUrl": "https://github.com/<owner>/<repo>",
-  "sourceImage": "https://raw.githubusercontent.com/<owner>/<repo>/main/docs/source.png",
-  "sourceDescription": "Daily generated GBox catalog from PlayCover sources.",
+  "sourceLinkUrl": "https://github.com/Wormplay/Open-ipa-Library",
+  "sourceImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+  "sourceDescription": "Daily generated IPA catalog from decrypt.day and other configured sources.",
   "appCategories": [
     "Apps"
   ],
   "defaultAppType": "SELF_SIGN",
-  "fallbackAppImage": "https://raw.githubusercontent.com/<owner>/<repo>/main/docs/fallback-icon.png"
+  "fallbackAppImage": "https://avatars.githubusercontent.com/u/350733029?v=4"
 }
