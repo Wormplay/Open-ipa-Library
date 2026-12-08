@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from typing import Any
+from urllib.parse import urlsplit
 
 from src.adapters.base import FetchResult
 from src.models.canonical import CanonicalApp
@@ -12,6 +13,25 @@ from src.services.http_client import (
     HttpStatusError,
     NetworkError,
 )
+
+
+def _is_download_url(value: str | None) -> bool:
+    """Recognize IPA files and decrypt.day's tokenized /dl2/ download URLs."""
+    if not value:
+        return False
+    try:
+        parsed = urlsplit(value)
+    except ValueError:
+        return False
+    if parsed.scheme not in ("http", "https") or not parsed.netloc:
+        return False
+
+    path = parsed.path.lower()
+    if path.endswith(".ipa"):
+        return True
+
+    hostname = (parsed.hostname or "").lower()
+    return hostname == "decrypt.day" and "/dl2/" in path
 
 
 class PlayCoverJsonAdapter:
@@ -81,11 +101,9 @@ class PlayCoverJsonAdapter:
         link = str(payload.get("link", "") or "").strip() or None
         itunes_lookup = str(payload.get("itunesLookup", "") or "").strip() or None
 
-        # link должен оканчиваться на .ipa чтобы считаться валидным download_url
-        download_url: str | None = None
-        if link and link.lower().endswith(".ipa"):
-            download_url = link
-
+        # IPA URLs may have query-string tokens, and decrypt.day serves files
+        # through /dl2/<version> endpoints without a .ipa filename extension.
+        download_url = link if _is_download_url(link) else None
         availability = "public" if download_url else "unknown"
 
         return CanonicalApp(
