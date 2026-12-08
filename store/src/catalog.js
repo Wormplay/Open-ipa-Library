@@ -16,19 +16,32 @@ const CATEGORY_RULES = [
   ["Lifestyle", /\b(lifestyle|dating|home|smart home|shopping list|parent|parenting|baby|kids|pet|pets|fashion|beauty|makeup|hair|interior|astrology|horoscope|event|events|ticket|tickets|community)\b/i],
 ];
 
-const TOP_APP_RULES = [
-  /\bminecraft\b/i, /\byoutube\b/i, /\btiktok\b/i, /\binstagram\b/i,
-  /\bwhatsapp\b/i, /\btelegram\b/i, /\bspotify\b/i, /\bcapcut\b/i,
-  /\broblox\b/i, /\bdiscord\b/i, /\bsnapchat\b/i, /\bnetflix\b/i,
-  /\bfacebook\b/i, /\bchatgpt\b/i, /\bgoogle maps\b/i, /\bgmail\b/i,
-  /\bpinterest\b/i, /\breddit\b/i, /\bx\b|\btwitter\b/i, /\bshazam\b/i,
+const TOP_APP_NAMES = [
+  "TryBox", "Roblox Delta Executor", "Feather", "Minecraft", "GTok",
+  "NetflixVIP", "Geometry Dash", "MovieBoxPro", "YouTube Plus", "GSpotify",
+  "8 Ball Pool", "Instagram", "Gemini", "Snapchat+", "Telegram",
+  "FL Studio Mobile", "YouTube", "Alight Motion", "BHTikTok++", "Movie",
+  "Chai", "YouTube Music", "Relaxin Jailbreak", "Chess Assistant", "Beegram",
+  "WhatsApp Gold", "AI Video Generator", "Husk", "Amethyst", "Wink",
+  "Discord", "Subway Surf", "Truckers of Europe 3", "Lightroom",
+  "Hotline Miami", "Snapchat", "Glass Wallpapers", "Car Parking", "Picsart",
+  "Super Mario 64", "MovieBox", "Speed Stars", "Video Star", "Terraria",
+  "Stick War Legacy", "Stardew Valley+", "Duolingo", "VK", "Roblox Delta",
+  "Clash of Clans", "Sherlock", "WhatsApp", "Hungry Shark", "PPSSPP Gold",
+  "Free VPN", "Incredibox", "Chat Smith",
 ];
+
+const TOP_APP_KEYS = new Set(TOP_APP_NAMES.map((name) =>
+  name.toLocaleLowerCase().replace(/[^a-z0-9]+/g, "")
+));
 
 export const CATEGORY_NAMES = ["All apps", "Top Apps", ...CATEGORY_RULES.map(([name]) => name), "Other"];
 
 export function isTopApp(app) {
   const names = [app.name || "", ...(app.variants || []).map((variant) => variant.name || "")];
-  return TOP_APP_RULES.some((rule) => names.some((name) => rule.test(name)));
+  return names.some((name) =>
+    TOP_APP_KEYS.has(String(name).toLocaleLowerCase().replace(/[^a-z0-9]+/g, ""))
+  );
 }
 
 export function getAppCategory(app) {
