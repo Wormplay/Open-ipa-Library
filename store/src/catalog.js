@@ -1,14 +1,14 @@
 const CATEGORY_RULES = [
-  ["Games", /\b(game|games|arcade|puzzle|puzzles|rpg|racing|runner|casino|solitaire|chess|sudoku|mahjong|minecraft|roblox|fortnite|pubg|clash|pokemon|geometry dash|angry birds|candy crush|monopoly|uno|football|soccer|basketball|golf|tennis|farming|simulator|survival|adventure)\b/i],
+  ["Games", /\b(game|games|arcade|puzzle|puzzles|rpg|racing|runner|casino|solitaire|chess|sudoku|mahjong|minecraft|roblox|fortnite|pubg|clash|pokemon|geometry dash|angry birds|candy crush|monopoly|uno|football|soccer|basketball|golf|tennis|farming|simulator|survival|adventure|8 ball pool|air force|tycoon|idle game|tower defense|match 3|word search|merge game)\b/i],
   ["Social", /\b(instagram|facebook|tiktok|snapchat|telegram|whatsapp|discord|reddit|x twitter|twitter|messenger|threads|tumblr|pinterest|wechat|line app|dating|bumble|tinder|hinge|linkedin|social)\b/i],
   ["Music & Audio", /\b(spotify|apple music|soundcloud|shazam|music|musician|audio|podcast|radio|equalizer| djay|djay|mp3|mp4 player|lyrics|bandcamp|deezer|tidal|audiobook)\b/i],
   ["Video & Streaming", /\b(youtube|netflix|disney|hulu|prime video|twitch|video|streaming|player|iptv|plex|vlc|crunchyroll|peacock|paramount|hbo|max app|iplayer|vimeo)\b/i],
-  ["Photo & Design", /\b(camera|photo|photos|image|images|picture|pictures|editor|editing|collage|filter|filters|retouch|lightroom|photoshop|canva|capcut|facetune|snapseed|procreate|draw|sketch|artwork|design|wallpaper|gif|scanner)\b/i],
-  ["Productivity", /\b(productivity|notion|todo|to-do|task|tasks|calendar|planner|notes|note-taking|document|office|word|excel|pages|keynote|drive|dropbox|evernote|obsidian|trello|asana|slack|meeting|pdf|password|authenticator|vpn|keyboard|clipboard|automation)\b/i],
+  ["Photo & Design", /\b(camera|photo|photos|image|images|picture|pictures|editor|editing|collage|filter|filters|retouch|lightroom|photoshop|canva|capcut|facetune|snapseed|procreate|draw|sketch|artwork|design|wallpaper|gif|scanner|adobe|airbrush|alight motion|art generator|eraser|fresco|premiere)\b/i],
+  ["Productivity", /\b(productivity|notion|todo|to-do|task|tasks|calendar|planner|notes|note-taking|document|office|word|excel|pages|keynote|drive|dropbox|evernote|obsidian|trello|asana|slack|meeting|pdf|password|authenticator|vpn|keyboard|clipboard|automation|accounting|invoice|scanner)\b/i],\n  ["Utilities", /\b(blocker|adguard|cleaner|clean|browser|alarm|clock|calculator|converter|qr code|barcode|flashlight|widget|file manager|files|wifi|speedtest|battery|system|device|white noise|browser|airdrop|contacts|backup|compress|zip|unzip|font|launcher)\b/i],
   ["Education", /\b(learn|learning|education|educational|school|university|course|courses|language|dictionary|translate|translator|duolingo|quiz|flashcard|math|study|student|tutorial|grammar|dictionary)\b/i],
-  ["Health & Fitness", /\b(health|fitness|workout|work out|gym|running|run tracker|yoga|meditation|sleep|calorie|nutrition|diet|step counter|pedometer|heart|period|pregnancy|wellness|training|cycling|exercise)\b/i],
+  ["Health & Fitness", /\b(health|fitness|workout|work out|gym|running|run tracker|yoga|meditation|sleep|calorie|nutrition|diet|step counter|pedometer|heart|period|pregnancy|wellness|training|cycling|exercise|75 day|challenge|alarmy|white noise)\b/i],
   ["Shopping & Finance", /\b(shop|shopping|store|marketplace|amazon|ebay|etsy|aliexpress|shein|temu|wallet|bank|banking|finance|budget|money|payment|pay|paypal|crypto|bitcoin|trading|invest|stock|invoice|coupon|deal|retail)\b/i],
-  ["Travel & Navigation", /\b(travel|flight|flights|airline|hotel|booking|maps|map|navigation|gps|taxi|uber|lyft|train|transit|metro|bus|parking|trip|tourism|weather|weather forecast|compass|hiking|camping)\b/i],
+  ["Travel & Navigation", /\b(travel|flight|flights|airline|hotel|booking|maps|map|navigation|gps|taxi|uber|lyft|train|transit|metro|bus|parking|trip|tourism|weather|weather forecast|compass|hiking|camping|radar|esim)\b/i],\n  ["Sports", /\b(sports?|scores|scoreboard|365scores|espn|f1|formula 1|nba|nfl|mlb|nhl|ufc|cricket|rugby|cycling race|live score)\b/i],
   ["Food & Drink", /\b(food|recipe|recipes|cook|cooking|restaurant|delivery|coffee|drink|drinks|meal|meals|grocery|groceries|nutrition|baking|kitchen|doordash|ubereats|deliveroo|yelp)\b/i],
   ["Books & News", /\b(book|books|ebook|ebooks|reader|reading|kindle|comics|comic|manga|news|newspaper|magazine|journal|press|feedly|medium|substack)\b/i],
   ["Lifestyle", /\b(lifestyle|dating|home|smart home|shopping list|parent|parenting|baby|kids|pet|pets|fashion|beauty|makeup|hair|interior|astrology|horoscope|event|events|ticket|tickets|community)\b/i],
@@ -33,8 +33,9 @@ export function deduplicateApps(apps) {
   const unique = new Map();
   for (const app of apps) {
     if (!app?.name || !app?.link) continue;
-    const key = getAppKey(app);
-    if (!unique.has(key)) unique.set(key, { ...app, id: key, category: getAppCategory(app) });
+    const exactKey = [app.bundleID || "", app.name || "", app.version || ""].join("|").toLowerCase();
+    const key = exactKey.replace(/\|+/g, "|").trim() || getAppKey(app);
+    if (!unique.has(key)) unique.set(key, { ...app, id: getAppKey(app), category: getAppCategory(app) });
   }
   return [...unique.values()];
 }
