@@ -1,7 +1,9 @@
 from __future__ import annotations
 
+import re
+from collections import defaultdict
 from typing import Any
-from urllib.parse import urlsplit
+from urllib.parse import parse_qs, urlencode, urlsplit
 
 from src.adapters.base import FetchResult
 from src.models.canonical import CanonicalApp
@@ -34,6 +36,55 @@ def _is_download_url(value: str | None) -> bool:
     return hostname == "decrypt.day" and "/dl2/" in path
 
 
+def _direct_icon_url(payload: dict[str, Any]) -> str | None:
+    """Return a real image URL supplied directly by a source, if present."""
+    for key in ("iconURL", "iconUrl", "icon", "imageURL", "imageUrl",
+                "artworkUrl512", "artworkUrl100"):
+        value = payload.get(key)
+        if not isinstance(value, str) or not value.strip():
+            continue
+        try:
+            parsed = urlsplit(value.strip())
+        except ValueError:
+            continue
+        if parsed.scheme in ("http", "https") and parsed.netloc:
+            return value.strip()
+
+    # Some PlayCover sources put an artwork URL in itunesLookup instead of
+    # an App Store lookup endpoint. Never expose the JSON lookup URL as an image.
+    lookup = payload.get("itunesLookup")
+    if isinstance(lookup, str) and lookup.strip():
+        try:
+            parsed = urlsplit(lookup.strip())
+        except ValueError:
+            parsed = None
+        if (parsed and parsed.scheme in ("http", "https") and parsed.netloc
+                and ("mzstatic.com" in (parsed.hostname or "")
+                     or re.search(r"\\.(?:png|jpe?g|webp)(?:$|\\?)", parsed.path, re.I))):
+            return lookup.strip()
+    return None
+
+
+def _itunes_lookup_parts(value: str | None) -> tuple[str, str] | None:
+    """Extract storefront and App Store track ID from an iTunes lookup URL."""
+    if not value:
+        return None
+    try:
+        parsed = urlsplit(value)
+    except ValueError:
+        return None
+    if parsed.scheme not in ("http", "https") or parsed.hostname not in (
+        "itunes.apple.com", "www.itunes.apple.com"
+    ):
+        return None
+    track_ids = parse_qs(parsed.query).get("id", [])
+    if not track_ids or not track_ids[0].isdigit():
+        return None
+    segments = [part for part in parsed.path.split("/") if part]
+    country = segments[0].lower() if segments and re.fullmatch(r"[a-z]{2}", segments[0], re.I) else "us"
+    return country, track_ids[0]
+
+
 class PlayCoverJsonAdapter:
     """Адаптер для источников в формате PlayCover JSON (массив объектов приложений)."""
 
@@ -44,6 +95,10 @@ class PlayCoverJsonAdapter:
             retries=source.retries,
             auth=source.auth,
         )
+        # Artwork enrichment is best-effort: failure must not make a healthy
+        # IPA source fail. Batch lookup IDs by storefront to avoid one request
+        # per app.
+        self._icon_client = HttpClient(timeout=min(source.timeout_sec, 10), retries=0)
 
     def fetch(self) -> FetchResult:
         url = self.source.catalog_url
@@ -84,12 +139,52 @@ class PlayCoverJsonAdapter:
             if app is not None:
                 apps.append(app)
 
+        self._enrich_icons(apps)
         return FetchResult(
             source_id=self.source.id,
             apps=apps,
             success=True,
             apps_found=len(data),
         )
+
+    def _enrich_icons(self, apps: list[CanonicalApp]) -> None:
+        """Fill missing app icons using batched, public iTunes lookup requests."""
+        grouped: dict[str, set[str]] = defaultdict(set)
+        for app in apps:
+            if app.icon_url:
+                continue
+            parts = _itunes_lookup_parts(app.itunes_lookup)
+            if parts:
+                country, track_id = parts
+                grouped[country].add(track_id)
+
+        artwork_by_id: dict[str, str] = {}
+        for country, track_ids in grouped.items():
+            # iTunes lookup accepts comma-separated IDs; keep batches bounded.
+            ids = sorted(track_ids)
+            for offset in range(0, len(ids), 200):
+                batch = ids[offset:offset + 200]
+                url = f"https://itunes.apple.com/{country}/lookup?{urlencode({'id': ','.join(batch)})}"
+                try:
+                    result = self._icon_client.fetch_json(url)
+                except Exception:  # noqa: BLE001 - artwork is optional metadata
+                    continue
+                if not isinstance(result, dict) or not isinstance(result.get("results"), list):
+                    continue
+                for item in result["results"]:
+                    if not isinstance(item, dict):
+                        continue
+                    track_id = str(item.get("trackId", "")).strip()
+                    artwork = item.get("artworkUrl512") or item.get("artworkUrl100")
+                    if track_id and isinstance(artwork, str) and artwork.startswith(("https://", "http://")):
+                        artwork_by_id[track_id] = artwork
+
+        for app in apps:
+            if app.icon_url:
+                continue
+            parts = _itunes_lookup_parts(app.itunes_lookup)
+            if parts and parts[1] in artwork_by_id:
+                app.icon_url = artwork_by_id[parts[1]]
 
     def _normalize(self, payload: dict[str, Any]) -> CanonicalApp | None:
         name = str(payload.get("name", "") or "").strip()
@@ -113,7 +208,7 @@ class PlayCoverJsonAdapter:
             version=version,
             download_url=download_url,
             app_page_url=None,
-            icon_url=None,
+            icon_url=_direct_icon_url(payload),
             itunes_lookup=itunes_lookup,
             availability=availability,
             requires_auth=False,
