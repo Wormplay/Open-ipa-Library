@@ -109,3 +109,80 @@ def test_icon_enrichment_falls_back_to_other_storefronts():
     assert len(adapter._icon_client.urls) == 2
     assert "/cn/lookup?" in adapter._icon_client.urls[0]
     assert "/us/lookup?" in adapter._icon_client.urls[1]
+
+
+def test_icon_enrichment_uses_search_api_when_lookup_has_no_result():
+    class FakeClient:
+        def __init__(self):
+            self.urls = []
+
+        def fetch_json(self, url):
+            self.urls.append(url)
+            if "/lookup?" in url:
+                return {"resultCount": 0, "results": []}
+            if "/search?" in url:
+                return {
+                    "results": [
+                        {
+                            "trackName": "Red Dead Redemption NETFLIX",
+                            "bundleId": "com.netflix.NGP.Kamo",
+                            "artworkUrl512": "https://is1-ssl.mzstatic.com/reddead.png",
+                        }
+                    ]
+                }
+            return {"results": []}
+
+    adapter = object.__new__(PlayCoverJsonAdapter)
+    adapter._icon_client = FakeClient()
+    app = CanonicalApp(
+        source_id="decrypt-day",
+        bundle_id="com.netflix.NGP.Kamo",
+        name="Red Dead Redemption NETFLIX",
+        version="1.58.63226194",
+        download_url="https://decrypt.day/app/id6743944297/dl2/1.58.63226194?t=token",
+        app_page_url=None,
+        icon_url=None,
+        itunes_lookup="https://itunes.apple.com/us/lookup?id=6743944297",
+        availability="public",
+        requires_auth=False,
+    )
+
+    adapter._enrich_icons([app])
+
+    assert app.icon_url == "https://is1-ssl.mzstatic.com/reddead.png"
+    assert any("/search?" in url for url in adapter._icon_client.urls)
+
+
+def test_icon_search_rejects_wrong_bundle_id():
+    class FakeClient:
+        def fetch_json(self, url):
+            if "/search?" in url:
+                return {
+                    "results": [
+                        {
+                            "trackName": "Red Dead Redemption NETFLIX",
+                            "bundleId": "com.someone.else",
+                            "artworkUrl512": "https://example.com/wrong.png",
+                        }
+                    ]
+                }
+            return {"results": []}
+
+    adapter = object.__new__(PlayCoverJsonAdapter)
+    adapter._icon_client = FakeClient()
+    app = CanonicalApp(
+        source_id="decrypt-day",
+        bundle_id="com.netflix.NGP.Kamo",
+        name="Red Dead Redemption NETFLIX",
+        version="1.0",
+        download_url="https://decrypt.day/app/id6743944297/dl2/1.0?t=token",
+        app_page_url=None,
+        icon_url=None,
+        itunes_lookup="https://itunes.apple.com/us/lookup?id=6743944297",
+        availability="public",
+        requires_auth=False,
+    )
+
+    adapter._enrich_icons([app])
+
+    assert app.icon_url is None
