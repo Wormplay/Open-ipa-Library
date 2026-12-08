@@ -5,7 +5,7 @@
   "sourceLinkTitle": "GitHub Repository",
   "sourceLinkUrl": "https://github.com/<owner>/<repo>",
   "sourceImage": "https://example.com/icon.png",
-  "sourceUpdateTime": "2026-12-08T00:57:09Z",
+  "sourceUpdateTime": "2026-12-08T01:04:54Z",
   "sourceDescription": "Daily IPA catalog",
   "appCategories": [
     "Apps"
@@ -14,1712 +14,1712 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "AION2",
       "appVersion": "1.0.61",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6747883964/dl2/1.0.61?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.nctaiwan.aion2; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/tw/lookup?id=6747883964"
+      "appDescription": "bundleID=com.nctaiwan.aion2; source=decrypt-day; itunesLookup=https://itunes.apple.com/tw/lookup?id=6747883964"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "AION2",
       "appVersion": "1.0.61",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1470173983/dl2/1.0.61?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.ncsoft.aion2; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/kr/lookup?id=1470173983"
+      "appDescription": "bundleID=com.ncsoft.aion2; source=decrypt-day; itunesLookup=https://itunes.apple.com/kr/lookup?id=1470173983"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Aniimo",
       "appVersion": "1.1.1",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6759098797/dl2/1.1.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.x.aniimos.ios; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=6759098797"
+      "appDescription": "bundleID=com.x.aniimos.ios; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=6759098797"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Arcaea",
       "appVersion": "7.3.1",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1205999125/dl2/7.3.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=moe.low.arc; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/jp/lookup?id=1205999125"
+      "appDescription": "bundleID=moe.low.arc; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=1205999125"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Arena of Valor",
       "appVersion": "1.64.1.7",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1150318642/dl2/1.64.1.7?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.ngame.allstar.eu; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1150318642"
+      "appDescription": "bundleID=com.ngame.allstar.eu; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1150318642"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Arknights",
       "appVersion": "37.7.41",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1464872022/dl2/37.7.41?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.YoStarEN.Arknights; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1464872022"
+      "appDescription": "bundleID=com.YoStarEN.Arknights; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1464872022"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Assassin's Creed Mirage",
       "appVersion": "1.8.2",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6472704261/dl2/1.8.2?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.ubisoft.assassinscreed.mirage.mobile.action.adventure; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=6472704261"
+      "appDescription": "bundleID=com.ubisoft.assassinscreed.mirage.mobile.action.adventure; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=6472704261"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "BATTLEGROUNDS MOBILE INDIA",
       "appVersion": "4.7.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1526436837/dl2/4.7.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.pubg.imobile; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/in/lookup?id=1526436837"
+      "appDescription": "bundleID=com.pubg.imobile; source=decrypt-day; itunesLookup=https://itunes.apple.com/in/lookup?id=1526436837"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Black Desert Mobile",
       "appVersion": "4.16.68",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1477186880/dl2/4.16.68?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.pearlabyss.blackdesertm.gl; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1477186880"
+      "appDescription": "bundleID=com.pearlabyss.blackdesertm.gl; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1477186880"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "BLACK RUSSIA",
       "appVersion": "1.102.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1644102824/dl2/1.102.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.blackhub.bronline; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/ru/lookup?id=1644102824"
+      "appDescription": "bundleID=com.blackhub.bronline; source=decrypt-day; itunesLookup=https://itunes.apple.com/ru/lookup?id=1644102824"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Blood Strike x DJ SNAKE",
       "appVersion": "1.003.169",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1637059453/dl2/1.003.169?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.netease.newspike; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1637059453"
+      "appDescription": "bundleID=com.netease.newspike; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1637059453"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Blue Archive-Free Fest Choice",
       "appVersion": "1.96.474931",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1571873795/dl2/1.96.474931?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.nexon.bluearchive; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1571873795"
+      "appDescription": "bundleID=com.nexon.bluearchive; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1571873795"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Brawl Stars",
       "appVersion": "70.888",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1229016807/dl2/70.888?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.supercell.laser; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1229016807"
+      "appDescription": "bundleID=com.supercell.laser; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1229016807"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "BrownDust2 - Full Burst RPG",
       "appVersion": "2.40.15",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6450099588/dl2/2.40.15?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.neowizgames.game.browndust2ios; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/jp/lookup?id=6450099588"
+      "appDescription": "bundleID=com.neowizgames.game.browndust2ios; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=6450099588"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Call of Duty: Mobile VN",
       "appVersion": "1.8.59",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1477030970/dl2/1.8.59?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=vn.vng.codmvn; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/vn/lookup?id=1477030970"
+      "appDescription": "bundleID=vn.vng.codmvn; source=decrypt-day; itunesLookup=https://itunes.apple.com/vn/lookup?id=1477030970"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Candy Crush Saga",
       "appVersion": "1.342.1.1",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id553834731/dl2/1.342.1.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.midasplayer.apps.candycrushsaga; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=553834731"
+      "appDescription": "bundleID=com.midasplayer.apps.candycrushsaga; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=553834731"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "CarX Street",
       "appVersion": "1.25.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1458863319/dl2/1.25.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.carxtech.sr; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1458863319"
+      "appDescription": "bundleID=com.carxtech.sr; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1458863319"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Clash of Clans",
       "appVersion": "19.32.10",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id529479190/dl2/19.32.10?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.supercell.magic; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=529479190"
+      "appDescription": "bundleID=com.supercell.magic; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=529479190"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Clash Royale",
       "appVersion": "17.456.261206",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1053012308/dl2/17.456.261206?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.supercell.scroll; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1053012308"
+      "appDescription": "bundleID=com.supercell.scroll; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1053012308"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "CookieRun: Kingdom",
       "appVersion": "7.10.001",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1509450845/dl2/7.10.001?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.devsisters.ck; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1509450845"
+      "appDescription": "bundleID=com.devsisters.ck; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1509450845"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "CookieRun: OvenBreak",
       "appVersion": "14.411",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id963067330/dl2/14.411?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.devsisters.gb; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/th/lookup?id=963067330"
+      "appDescription": "bundleID=com.devsisters.gb; source=decrypt-day; itunesLookup=https://itunes.apple.com/th/lookup?id=963067330"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "CSR 2 - Realistic Drag Racing",
       "appVersion": "6.6.1",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id887947640/dl2/6.6.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.naturalmotion.customstreetracer2; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=887947640"
+      "appDescription": "bundleID=com.naturalmotion.customstreetracer2; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=887947640"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Delta Force",
       "appVersion": "1.202.37119",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6451399876/dl2/1.202.37119?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.proxima.dfm; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=6451399876"
+      "appDescription": "bundleID=com.proxima.dfm; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=6451399876"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Destiny: Rising",
       "appVersion": "1.0.13",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1593326563/dl2/1.0.13?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.netease.g108na; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1593326563"
+      "appDescription": "bundleID=com.netease.g108na; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1593326563"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Diablo Immortal",
       "appVersion": "5.1.4",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1492005122/dl2/5.1.4?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.blizzard.diablo.immortal; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1492005122"
+      "appDescription": "bundleID=com.blizzard.diablo.immortal; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1492005122"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Dislyte",
       "appVersion": "3.4.48",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1590319959/dl2/3.4.48?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.lilithgames.xgame.ios.global; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1590319959"
+      "appDescription": "bundleID=com.lilithgames.xgame.ios.global; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1590319959"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "EA SPORTS FC Soccer Mobile 27",
       "appVersion": "28.0.01",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1094930513/dl2/28.0.01?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.ea.ios.fifamobile; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1094930513"
+      "appDescription": "bundleID=com.ea.ios.fifamobile; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1094930513"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "eFootball™",
       "appVersion": "11.2.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1117270703/dl2/11.2.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=jp.konami.pesactionmobile; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1117270703"
+      "appDescription": "bundleID=jp.konami.pesactionmobile; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1117270703"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Epic Seven",
       "appVersion": "1.0.1023",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1322399438/dl2/1.0.1023?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.stove.epic7.ios; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1322399438"
+      "appDescription": "bundleID=com.stove.epic7.ios; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1322399438"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Family Island — Farming game",
       "appVersion": "2026370.1.94765",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1464689103/dl2/2026370.1.94765?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.MelsoftGames.FamilyIsland; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1464689103"
+      "appDescription": "bundleID=com.MelsoftGames.FamilyIsland; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1464689103"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Fate/Grand Order",
       "appVersion": "2.141.1",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1015521325/dl2/2.141.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.aniplex.fategrandorder; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/jp/lookup?id=1015521325"
+      "appDescription": "bundleID=com.aniplex.fategrandorder; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=1015521325"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Fate/Grand Order (English)",
       "appVersion": "2.93.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1183802626/dl2/2.93.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.aniplex.fategrandorder.en; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1183802626"
+      "appDescription": "bundleID=com.aniplex.fategrandorder.en; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1183802626"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "FC Online M by EA SPORTS™",
       "appVersion": "2.0.48",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1427414541/dl2/2.0.48?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.garena.game.fo4mvn; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/vn/lookup?id=1427414541"
+      "appDescription": "bundleID=com.garena.game.fo4mvn; source=decrypt-day; itunesLookup=https://itunes.apple.com/vn/lookup?id=1427414541"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Fortnite",
       "appVersion": "44.00",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6483539426/dl2/44.00?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.epicgames.FortniteGame; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=6483539426"
+      "appDescription": "bundleID=com.epicgames.FortniteGame; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=6483539426"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Free Fire MAX x NARUTO",
       "appVersion": "2.132.1",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1480516829/dl2/2.132.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.dts.freefiremax; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/vn/lookup?id=1480516829"
+      "appDescription": "bundleID=com.dts.freefiremax; source=decrypt-day; itunesLookup=https://itunes.apple.com/vn/lookup?id=1480516829"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Gangstar Vegas - Mafia action",
       "appVersion": "980",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id571393580/dl2/980?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.gameloft.gangstar4; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=571393580"
+      "appDescription": "bundleID=com.gameloft.gangstar4; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=571393580"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Garena AOV: 10th Anniversary",
       "appVersion": "1.64.1.3",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1222857607/dl2/1.64.1.3?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.garena.game.kgid; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/id/lookup?id=1222857607"
+      "appDescription": "bundleID=com.garena.game.kgid; source=decrypt-day; itunesLookup=https://itunes.apple.com/id/lookup?id=1222857607"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Garena Liên Quân Mobile",
       "appVersion": "1.64.1.14",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1150288115/dl2/1.64.1.14?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.garena.game.kgvn; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/vn/lookup?id=1150288115"
+      "appDescription": "bundleID=com.garena.game.kgvn; source=decrypt-day; itunesLookup=https://itunes.apple.com/vn/lookup?id=1150288115"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Garena RoV: Abyssal Rift",
       "appVersion": "1.64.1.14",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1150337432/dl2/1.64.1.14?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.garena.game.kgth; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/th/lookup?id=1150337432"
+      "appDescription": "bundleID=com.garena.game.kgth; source=decrypt-day; itunesLookup=https://itunes.apple.com/th/lookup?id=1150337432"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Garena 傳說對決：十週年裂隙穿梭版本",
       "appVersion": "1.64.1.14",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1089079153/dl2/1.64.1.14?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.garena.game.kgtw; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/tw/lookup?id=1089079153"
+      "appDescription": "bundleID=com.garena.game.kgtw; source=decrypt-day; itunesLookup=https://itunes.apple.com/tw/lookup?id=1089079153"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Garena® Delta Force",
       "appVersion": "1.203.37119.4401",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6670604287/dl2/1.203.37119.4401?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.garena.game.df; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/vn/lookup?id=6670604287"
+      "appDescription": "bundleID=com.garena.game.df; source=decrypt-day; itunesLookup=https://itunes.apple.com/vn/lookup?id=6670604287"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Genshin Impact",
       "appVersion": "7.2.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1517783697/dl2/7.2.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.miHoYo.GenshinImpact; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1517783697"
+      "appDescription": "bundleID=com.miHoYo.GenshinImpact; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1517783697"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Genshin Impact · Cloud",
       "appVersion": "7.2.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6446889955/dl2/7.2.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.hoyoverse.cloudgames.GenshinImpact; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=6446889955"
+      "appDescription": "bundleID=com.hoyoverse.cloudgames.GenshinImpact; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=6446889955"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "GIRLS' FRONTLINE 2: EXILIUM",
       "appVersion": "3.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6502505286/dl2/3.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.Sunborn.SnqxExilium.Glo; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=6502505286"
+      "appDescription": "bundleID=com.Sunborn.SnqxExilium.Glo; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=6502505286"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "GIRLS' FRONTLINE 2™: EXILIUM",
       "appVersion": "3.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6499011827/dl2/3.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.haoplay.game.ios.exilium; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/jp/lookup?id=6499011827"
+      "appDescription": "bundleID=com.haoplay.game.ios.exilium; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=6499011827"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "GODDESS OF VICTORY: NIKKE",
       "appVersion": "154.8(6)",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1585915174/dl2/154.8(6)?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.proximabeta.nikke; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/jp/lookup?id=1585915174"
+      "appDescription": "bundleID=com.proximabeta.nikke; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=1585915174"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Guardian Tales",
       "appVersion": "3.57.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1485526957/dl2/3.57.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.kakaogames.gdts; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1485526957"
+      "appDescription": "bundleID=com.kakaogames.gdts; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1485526957"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Hearthstone",
       "appVersion": "37.2.258741",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id625257520/dl2/37.2.258741?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.blizzard.wtcg.hearthstone; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=625257520"
+      "appDescription": "bundleID=com.blizzard.wtcg.hearthstone; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=625257520"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Honkai Impact 3",
       "appVersion": "9.1.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1299582178/dl2/9.1.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.miHoYo.bh3oversea; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/vn/lookup?id=1299582178"
+      "appDescription": "bundleID=com.miHoYo.bh3oversea; source=decrypt-day; itunesLookup=https://itunes.apple.com/vn/lookup?id=1299582178"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Honkai Impact 3rd",
       "appVersion": "9.1.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1336342304/dl2/9.1.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.miHoYo.bh3global; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1336342304"
+      "appDescription": "bundleID=com.miHoYo.bh3global; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1336342304"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Honkai: Star Rail",
       "appVersion": "4.7.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1599719154/dl2/4.7.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.HoYoverse.hkrpgoversea; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1599719154"
+      "appDescription": "bundleID=com.HoYoverse.hkrpgoversea; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1599719154"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Identity V",
       "appVersion": "26.309.2157",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1347780764/dl2/26.309.2157?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.netease.idv; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/jp/lookup?id=1347780764"
+      "appDescription": "bundleID=com.netease.idv; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=1347780764"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Infinity Nikki",
       "appVersion": "3.0.1",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6502622570/dl2/3.0.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.infoldgames.infinitynikkien; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=6502622570"
+      "appDescription": "bundleID=com.infoldgames.infinitynikkien; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=6502622570"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Infinity Nikki",
       "appVersion": "2.11.1",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6502623070/dl2/2.11.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.infoldgames.infinitynikkias; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/jp/lookup?id=6502623070"
+      "appDescription": "bundleID=com.infoldgames.infinitynikkias; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=6502623070"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Injustice 2",
       "appVersion": "6.8.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1109008423/dl2/6.8.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.wb.Injustice.Brawler2017; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1109008423"
+      "appDescription": "bundleID=com.wb.Injustice.Brawler2017; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1109008423"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Last Day on Earth: Survival",
       "appVersion": "1.53.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1241932094/dl2/1.53.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=zombie.survival.craft.z; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1241932094"
+      "appDescription": "bundleID=zombie.survival.craft.z; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1241932094"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Last Island of Survival",
       "appVersion": "2.45.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1463021419/dl2/2.45.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.herogame.ios.lastdayrules; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1463021419"
+      "appDescription": "bundleID=com.herogame.ios.lastdayrules; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1463021419"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "League of Legends: Wild Rift",
       "appVersion": "2814",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1480616990/dl2/2814?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.riotgames.league.wildrift; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1480616990"
+      "appDescription": "bundleID=com.riotgames.league.wildrift; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1480616990"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Legends of Runeterra",
       "appVersion": "07.12.014",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1480617557/dl2/07.12.014?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.riotgames.legendsofruneterra; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1480617557"
+      "appDescription": "bundleID=com.riotgames.legendsofruneterra; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1480617557"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Limbus Company",
       "appVersion": "1.120.1",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6444112366/dl2/1.120.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.ProjectMoon.LimbusCompany; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=6444112366"
+      "appDescription": "bundleID=com.ProjectMoon.LimbusCompany; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=6444112366"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Lineage W",
       "appVersion": "1.19.40",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1444980563/dl2/1.19.40?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.ncsoft.lineagew; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/tw/lookup?id=1444980563"
+      "appDescription": "bundleID=com.ncsoft.lineagew; source=decrypt-day; itunesLookup=https://itunes.apple.com/tw/lookup?id=1444980563"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Lineage2M",
       "appVersion": "4.1.22",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1575427154/dl2/4.1.22?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.ncsoft.lineage2mnu; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1575427154"
+      "appDescription": "bundleID=com.ncsoft.lineage2mnu; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1575427154"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Lineage2M",
       "appVersion": "5.1.22",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1575437656/dl2/5.1.22?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.ncsoft.lineage2mru; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/ru/lookup?id=1575437656"
+      "appDescription": "bundleID=com.ncsoft.lineage2mru; source=decrypt-day; itunesLookup=https://itunes.apple.com/ru/lookup?id=1575437656"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "LMHT: Tốc Chiến",
       "appVersion": "7.3.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1531280382/dl2/7.3.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.riotgames.league.wildriftvn; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/vn/lookup?id=1531280382"
+      "appDescription": "bundleID=com.riotgames.league.wildriftvn; source=decrypt-day; itunesLookup=https://itunes.apple.com/vn/lookup?id=1531280382"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "MARVEL Future Fight",
       "appVersion": "12.4.1",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id955705796/dl2/12.4.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.netmarble.mheros; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=955705796"
+      "appDescription": "bundleID=com.netmarble.mheros; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=955705796"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "MARVEL SNAP",
       "appVersion": "59.15.1",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1592081003/dl2/59.15.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.nvsgames.snap; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1592081003"
+      "appDescription": "bundleID=com.nvsgames.snap; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1592081003"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "MARVEL Strike Force: Squad RPG",
       "appVersion": "10.8.1",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1292952049/dl2/10.8.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.foxnextgames.m3; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1292952049"
+      "appDescription": "bundleID=com.foxnextgames.m3; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1292952049"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Mobile Legends: Adventure",
       "appVersion": "704.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1456213261/dl2/704.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.moonton.mobilehero; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1456213261"
+      "appDescription": "bundleID=com.moonton.mobilehero; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1456213261"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Mobile Legends: Bang Bang",
       "appVersion": "2.2.23.1235.1",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1160056295/dl2/2.2.23.1235.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.mobile.legends; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/ph/lookup?id=1160056295"
+      "appDescription": "bundleID=com.mobile.legends; source=decrypt-day; itunesLookup=https://itunes.apple.com/ph/lookup?id=1160056295"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Modern Warships: Naval Battles",
       "appVersion": "0.110.2",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1541751298/dl2/0.110.2?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.Shooter.ModernWarships; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1541751298"
+      "appDescription": "bundleID=com.Shooter.ModernWarships; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1541751298"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Monster Hunter Now",
       "appVersion": "130.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6445906110/dl2/130.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.nianticlabs.monsterhunter; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/jp/lookup?id=6445906110"
+      "appDescription": "bundleID=com.nianticlabs.monsterhunter; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=6445906110"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Monster Hunter Outlanders",
       "appVersion": "1.0.9",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6444520814/dl2/1.0.9?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.tencent.mhadv; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/jp/lookup?id=6444520814"
+      "appDescription": "bundleID=com.tencent.mhadv; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=6444520814"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Monster Hunter Outlanders",
       "appVersion": "1.0.11",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6763262759/dl2/1.0.11?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.garena.game.mho; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/th/lookup?id=6763262759"
+      "appDescription": "bundleID=com.garena.game.mho; source=decrypt-day; itunesLookup=https://itunes.apple.com/th/lookup?id=6763262759"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "NEW STATE : NEW ERA OF BR",
       "appVersion": "0.9.98",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1542727626/dl2/0.9.98?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.pubg.newstate; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1542727626"
+      "appDescription": "bundleID=com.pubg.newstate; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1542727626"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "ODIN:VALHALLA RISING",
       "appVersion": "1.14.3",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6480102112/dl2/1.14.3?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.kakaogames.gbod; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/th/lookup?id=6480102112"
+      "appDescription": "bundleID=com.kakaogames.gbod; source=decrypt-day; itunesLookup=https://itunes.apple.com/th/lookup?id=6480102112"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Once Human",
       "appVersion": "1.0.33",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6477342989/dl2/1.0.33?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.netease.h73hmt.qrsj; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/tw/lookup?id=6477342989"
+      "appDescription": "bundleID=com.netease.h73hmt.qrsj; source=decrypt-day; itunesLookup=https://itunes.apple.com/tw/lookup?id=6477342989"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Once Human",
       "appVersion": "1.0.44",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1573906210/dl2/1.0.44?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.netease.h73.jhqyna; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1573906210"
+      "appDescription": "bundleID=com.netease.h73.jhqyna; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1573906210"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "ONE PIECE Bounty Rush",
       "appVersion": "95100",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1343688545/dl2/95100?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=jp.co.bandainamcoent.BNEI0297; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1343688545"
+      "appDescription": "bundleID=jp.co.bandainamcoent.BNEI0297; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1343688545"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Phigros",
       "appVersion": "4.0.1.2",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1454809109/dl2/4.0.1.2?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=games.Pigeon.Phigros; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=1454809109"
+      "appDescription": "bundleID=games.Pigeon.Phigros; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1454809109"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Pixel Gun 3D: Online Shooter",
       "appVersion": "26.13.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id640111933/dl2/26.13.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=zombiegun3d; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=640111933"
+      "appDescription": "bundleID=zombiegun3d; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=640111933"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Play Together VNG",
       "appVersion": "2.34.1",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1612175933/dl2/2.34.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.vng.playtogether; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/vn/lookup?id=1612175933"
+      "appDescription": "bundleID=com.vng.playtogether; source=decrypt-day; itunesLookup=https://itunes.apple.com/vn/lookup?id=1612175933"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Play Together: Friends & Party",
       "appVersion": "2.34.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1402384531/dl2/2.34.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.haegin.playtogether; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/vn/lookup?id=1402384531"
+      "appDescription": "bundleID=com.haegin.playtogether; source=decrypt-day; itunesLookup=https://itunes.apple.com/vn/lookup?id=1402384531"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "PUBG MOBILE",
       "appVersion": "4.7.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1330123889/dl2/4.7.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.tencent.ig; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1330123889"
+      "appDescription": "bundleID=com.tencent.ig; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1330123889"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "PUBG MOBILE FLASH",
       "appVersion": "4.7.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6740521489/dl2/4.7.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.tencent.igfit; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/ae/lookup?id=6740521489"
+      "appDescription": "bundleID=com.tencent.igfit; source=decrypt-day; itunesLookup=https://itunes.apple.com/ae/lookup?id=6740521489"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "PUBG Mobile VN",
       "appVersion": "4.7.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1438396625/dl2/4.7.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=vn.vng.pubgmobile; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/vn/lookup?id=1438396625"
+      "appDescription": "bundleID=vn.vng.pubgmobile; source=decrypt-day; itunesLookup=https://itunes.apple.com/vn/lookup?id=1438396625"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "PUBG MOBILE：絕地求生M",
       "appVersion": "4.7.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1453363650/dl2/4.7.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.rekoo.pubgm; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/tw/lookup?id=1453363650"
+      "appDescription": "bundleID=com.rekoo.pubgm; source=decrypt-day; itunesLookup=https://itunes.apple.com/tw/lookup?id=1453363650"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Punishing: Gray Raven",
       "appVersion": "4.9",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1571685286/dl2/4.9?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.kurogame.punishing.grayraven.en; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1571685286"
+      "appDescription": "bundleID=com.kurogame.punishing.grayraven.en; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1571685286"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "QQ飞车",
       "appVersion": "1.59.0.56410",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1235504705/dl2/1.59.0.56410?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.tencent.tmgp.speedmobile; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=1235504705"
+      "appDescription": "bundleID=com.tencent.tmgp.speedmobile; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1235504705"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Rainbow Six Mobile",
       "appVersion": "2.4.000",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1608916511/dl2/2.4.000?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.ubisoft.rainbowsixmobile.r6.fps.pvp.shooter; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1608916511"
+      "appDescription": "bundleID=com.ubisoft.rainbowsixmobile.r6.fps.pvp.shooter; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1608916511"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Red Dead Redemption NETFLIX",
       "appVersion": "1.58.63226194",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6743944297/dl2/1.58.63226194?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.netflix.NGP.Kamo; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=6743944297"
+      "appDescription": "bundleID=com.netflix.NGP.Kamo; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=6743944297"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Resident Evil 4",
       "appVersion": "1.0.7",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6462360082/dl2/1.0.7?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=jp.co.capcom.RE4US; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=6462360082"
+      "appDescription": "bundleID=jp.co.capcom.RE4US; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=6462360082"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Resident Evil Village",
       "appVersion": "1.1.8",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6450980545/dl2/1.1.8?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=jp.co.capcom.VillageUSios; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=6450980545"
+      "appDescription": "bundleID=jp.co.capcom.VillageUSios; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=6450980545"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Reverse: 1999",
       "appVersion": "3.9",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1672933190/dl2/3.9?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.bluepoch.m.en.reverse1999.ios; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1672933190"
+      "appDescription": "bundleID=com.bluepoch.m.en.reverse1999.ios; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1672933190"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Roblox",
       "appVersion": "2.748.1526",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id431946152/dl2/2.748.1526?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.roblox.robloxmobile; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=431946152"
+      "appDescription": "bundleID=com.roblox.robloxmobile; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=431946152"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Sausage Man",
       "appVersion": "25.50",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1563750315/dl2/25.50?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.xd.GlobalSoFunny.Sausage; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/th/lookup?id=1563750315"
+      "appDescription": "bundleID=com.xd.GlobalSoFunny.Sausage; source=decrypt-day; itunesLookup=https://itunes.apple.com/th/lookup?id=1563750315"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Sky: Children of the Light",
       "appVersion": "0.35.6",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1462117269/dl2/0.35.6?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.tgc.sky.ios; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1462117269"
+      "appDescription": "bundleID=com.tgc.sky.ios; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1462117269"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "SLIME-ISEKAI Memories：TenSura",
       "appVersion": "4.0.50",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1577316192/dl2/4.0.50?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=jp.co.bandainamcoent.BNEI0402; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1577316192"
+      "appDescription": "bundleID=jp.co.bandainamcoent.BNEI0402; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1577316192"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Standoff 2",
       "appVersion": "1.1.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1359706682/dl2/1.1.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.axlebolt.standoff2; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/ru/lookup?id=1359706682"
+      "appDescription": "bundleID=com.axlebolt.standoff2; source=decrypt-day; itunesLookup=https://itunes.apple.com/ru/lookup?id=1359706682"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Survivor!.io",
       "appVersion": "5.4.1",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1528941310/dl2/5.4.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.dxx.firenow; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1528941310"
+      "appDescription": "bundleID=com.dxx.firenow; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1528941310"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Sword Master Story",
       "appVersion": "20.0.9",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1521447065/dl2/20.0.9?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.superplanet.swordmaster; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1521447065"
+      "appDescription": "bundleID=com.superplanet.swordmaster; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1521447065"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "SWORD OF JUSTICE",
       "appVersion": "101.3.11820679",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6743792504/dl2/101.3.11820679?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.netease.nshmsea; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/th/lookup?id=6743792504"
+      "appDescription": "bundleID=com.netease.nshmsea; source=decrypt-day; itunesLookup=https://itunes.apple.com/th/lookup?id=6743792504"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "SWORD OF JUSTICE",
       "appVersion": "102.1.11820679",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6743792551/dl2/102.1.11820679?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.netease.nshmna; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=6743792551"
+      "appDescription": "bundleID=com.netease.nshmna; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=6743792551"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "TFT: Teamfight Tactics",
       "appVersion": "19.1.6045507",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1480616748/dl2/19.1.6045507?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.riotgames.league.teamfighttactics; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1480616748"
+      "appDescription": "bundleID=com.riotgames.league.teamfighttactics; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1480616748"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "TFT: 聯盟戰棋",
       "appVersion": "18.6.5845453",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1501301571/dl2/18.6.5845453?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.riotgames.league.teamfighttacticstw; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/tw/lookup?id=1501301571"
+      "appDescription": "bundleID=com.riotgames.league.teamfighttacticstw; source=decrypt-day; itunesLookup=https://itunes.apple.com/tw/lookup?id=1501301571"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "The Seven Deadly Sins",
       "appVersion": "2.118.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1475440231/dl2/2.118.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.netmarble.nanagb; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1475440231"
+      "appDescription": "bundleID=com.netmarble.nanagb; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1475440231"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Tower of Fantasy",
       "appVersion": "6.5.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1601586278/dl2/6.5.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.levelinfinite.hotta.ios; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1601586278"
+      "appDescription": "bundleID=com.levelinfinite.hotta.ios; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1601586278"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "War Thunder Mobile",
       "appVersion": "1.27.0.143",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1577525428/dl2/1.27.0.143?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.gaijin.wtmobile; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1577525428"
+      "appDescription": "bundleID=com.gaijin.wtmobile; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1577525428"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Warframe",
       "appVersion": "1.10.4",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1520001008/dl2/1.10.4?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.digitalextremes.warframemobile; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1520001008"
+      "appDescription": "bundleID=com.digitalextremes.warframemobile; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1520001008"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Warpath: Ace Shooter",
       "appVersion": "14.50.00",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1529067679/dl2/14.50.00?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.wondergames.warpath.ios; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1529067679"
+      "appDescription": "bundleID=com.wondergames.warpath.ios; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1529067679"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Where Winds Meet",
       "appVersion": "1.0.29",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6472396866/dl2/1.0.29?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.netease.yysls; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=6472396866"
+      "appDescription": "bundleID=com.netease.yysls; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=6472396866"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Wuthering Waves",
       "appVersion": "3.8.1",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6475033368/dl2/3.8.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.kurogame.wutheringwaves.global; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=6475033368"
+      "appDescription": "bundleID=com.kurogame.wutheringwaves.global; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=6475033368"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "Zenless Zone Zero",
       "appVersion": "3.4.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1606356401/dl2/3.4.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.HoYoverse.Nap; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/us/lookup?id=1606356401"
+      "appDescription": "bundleID=com.HoYoverse.Nap; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1606356401"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "《炉石传说》",
       "appVersion": "37.2.258741",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id841140063/dl2/37.2.258741?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.blizzard.wtcg.cn.hearthstone; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=841140063"
+      "appDescription": "bundleID=com.blizzard.wtcg.cn.hearthstone; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=841140063"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "アズールプロミリア",
       "appVersion": "1.0.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6787982572/dl2/1.0.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.Yostar.AzurpromiliaJP; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/jp/lookup?id=6787982572"
+      "appDescription": "bundleID=com.Yostar.AzurpromiliaJP; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=6787982572"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "アークナイツ",
       "appVersion": "37.7.41",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1478990007/dl2/37.7.41?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.YoStarJP.Arknights; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/jp/lookup?id=1478990007"
+      "appDescription": "bundleID=com.YoStarJP.Arknights; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=1478990007"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "ウマ娘 プリティーダービー",
       "appVersion": "2.33.5",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1325457827/dl2/2.33.5?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=jp.co.cygames.umamusume; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/jp/lookup?id=1325457827"
+      "appDescription": "bundleID=jp.co.cygames.umamusume; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=1325457827"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "パニシング：グレイレイヴン",
       "appVersion": "4.9.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1517545256/dl2/4.9.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.herogame.punishing.grayraven.jp; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/jp/lookup?id=1517545256"
+      "appDescription": "bundleID=com.herogame.punishing.grayraven.jp; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=1517545256"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "パーフェクトワールド  M",
       "appVersion": "1.790.1",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1477011392/dl2/1.790.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.zlongame.jp.wmsj; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/jp/lookup?id=1477011392"
+      "appDescription": "bundleID=com.zlongame.jp.wmsj; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=1477011392"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク",
       "appVersion": "7.1.1",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1489932710/dl2/7.1.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.sega.pjsekai; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/jp/lookup?id=1489932710"
+      "appDescription": "bundleID=com.sega.pjsekai; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=1489932710"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "ヘブンバーンズレッド",
       "appVersion": "6.13.5",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1576831351/dl2/6.13.5?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.heavenburnsred; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/jp/lookup?id=1576831351"
+      "appDescription": "bundleID=com.heavenburnsred; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=1576831351"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "メメントモリ",
       "appVersion": "5.3.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1611490041/dl2/5.3.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=jp.boi.mementomori.ios; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/jp/lookup?id=1611490041"
+      "appDescription": "bundleID=jp.boi.mementomori.ios; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=1611490041"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "モンスターストライク",
       "appVersion": "33.1.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id658511662/dl2/33.1.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=jp.co.mixi.monsterstrike; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/jp/lookup?id=658511662"
+      "appDescription": "bundleID=jp.co.mixi.monsterstrike; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=658511662"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "リネージュ2M（Lineage2M）",
       "appVersion": "3.2.50",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1538379462/dl2/3.2.50?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.ncsoft.lineage2mjp; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/jp/lookup?id=1538379462"
+      "appDescription": "bundleID=com.ncsoft.lineage2mjp; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=1538379462"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "リバース：1999",
       "appVersion": "3.9",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6448979859/dl2/3.9?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.bluepoch.m.jp.reverse1999.ios; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/jp/lookup?id=6448979859"
+      "appDescription": "bundleID=com.bluepoch.m.jp.reverse1999.ios; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=6448979859"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "三角洲行动",
       "appVersion": "1.201.37119",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1642894547/dl2/1.201.37119?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.tencent.tmgp.dfm; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=1642894547"
+      "appDescription": "bundleID=com.tencent.tmgp.dfm; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1642894547"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "伊莫",
       "appVersion": "1.1.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6768584375/dl2/1.1.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.x.yimoo.ios; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=6768584375"
+      "appDescription": "bundleID=com.x.yimoo.ios; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=6768584375"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "使命召唤手游",
       "appVersion": "1.9.59",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1488410151/dl2/1.9.59?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.tencent.tmgp.cod; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=1488410151"
+      "appDescription": "bundleID=com.tencent.tmgp.cod; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1488410151"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "光·遇",
       "appVersion": "0.16.9",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1344733855/dl2/0.16.9?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.netease.sky; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=1344733855"
+      "appDescription": "bundleID=com.netease.sky; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1344733855"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "勝利女神：妮姬",
       "appVersion": "154.8(6)",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1630883882/dl2/154.8(6)?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.gamamobi.nikke; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/tw/lookup?id=1630883882"
+      "appDescription": "bundleID=com.gamamobi.nikke; source=decrypt-day; itunesLookup=https://itunes.apple.com/tw/lookup?id=1630883882"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "原神",
       "appVersion": "7.2.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1467190251/dl2/7.2.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.miHoYo.Yuanshen; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=1467190251"
+      "appDescription": "bundleID=com.miHoYo.Yuanshen; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1467190251"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "另一个伊甸超越时空的猫",
       "appVersion": "3.15.11",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1435446586/dl2/3.15.11?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.xd.anothereden; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=1435446586"
+      "appDescription": "bundleID=com.xd.anothereden; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1435446586"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "天堂2M",
       "appVersion": "2.2.50",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1529208517/dl2/2.2.50?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.ncsoft.lineage2mtw; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/tw/lookup?id=1529208517"
+      "appDescription": "bundleID=com.ncsoft.lineage2mtw; source=decrypt-day; itunesLookup=https://itunes.apple.com/tw/lookup?id=1529208517"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "崩坏3",
       "appVersion": "9.2.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1143402987/dl2/9.2.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.miHoYo.bh3; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=1143402987"
+      "appDescription": "bundleID=com.miHoYo.bh3; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1143402987"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "崩坏：星穹铁道",
       "appVersion": "4.7.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1523037824/dl2/4.7.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.miHoYo.hkrpg; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=1523037824"
+      "appDescription": "bundleID=com.miHoYo.hkrpg; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1523037824"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "崩壊3rd",
       "appVersion": "9.1.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1172809651/dl2/9.1.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.miHoYo.bh3rdJP; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/jp/lookup?id=1172809651"
+      "appDescription": "bundleID=com.miHoYo.bh3rdJP; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=1172809651"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "恋与深空",
       "appVersion": "6.5.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1618911882/dl2/6.5.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.papegames.lysk; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=1618911882"
+      "appDescription": "bundleID=com.papegames.lysk; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1618911882"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "战双帕弥什",
       "appVersion": "4.9",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1461695441/dl2/4.9?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.kurogame.haru.hero; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=1461695441"
+      "appDescription": "bundleID=com.kurogame.haru.hero; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1461695441"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "无期迷途-MBCC特别庆典",
       "appVersion": "2.5.2",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1562260653/dl2/2.5.2?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.zy.wqmt.cn; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=1562260653"
+      "appDescription": "bundleID=com.zy.wqmt.cn; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1562260653"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "无畏契约：源能行动",
       "appVersion": "1.26.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6535673811/dl2/1.26.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.tencent.tmgp.codev; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=6535673811"
+      "appDescription": "bundleID=com.tencent.tmgp.codev; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=6535673811"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "无限暖暖",
       "appVersion": "3.0.1",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6502622479/dl2/3.0.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.papegames.infinitynikki; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=6502622479"
+      "appDescription": "bundleID=com.papegames.infinitynikki; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=6502622479"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "明日方舟",
       "appVersion": "2.8.01",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1454663939/dl2/2.8.01?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.hypergryph.arknights; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=1454663939"
+      "appDescription": "bundleID=com.hypergryph.arknights; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1454663939"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "星际猎人-无尽的拉格朗日全面焕新",
       "appVersion": "1.2.1274753",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1449701587/dl2/1.2.1274753?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.netease.lglr; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=1449701587"
+      "appDescription": "bundleID=com.netease.lglr; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1449701587"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "暗区突围",
       "appVersion": "1.0.167",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1505445106/dl2/1.0.167?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.tencent.mf.uam; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=1505445106"
+      "appDescription": "bundleID=com.tencent.mf.uam; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1505445106"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "暗黑破坏神：不朽",
       "appVersion": "5.1.3",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1517601112/dl2/5.1.3?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.netease.immortal; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=1517601112"
+      "appDescription": "bundleID=com.netease.immortal; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1517601112"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "未定事件簿",
       "appVersion": "6.2.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1507310279/dl2/6.2.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.miHoYo.wd; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=1507310279"
+      "appDescription": "bundleID=com.miHoYo.wd; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1507310279"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "梦幻互通版",
       "appVersion": "4.2.7",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1123626556/dl2/4.2.7?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.netease.mhxyhtb; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=1123626556"
+      "appDescription": "bundleID=com.netease.mhxyhtb; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1123626556"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "永劫无间",
       "appVersion": "1.0.722850",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1580500427/dl2/1.0.722850?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.netease.l22naraka; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=1580500427"
+      "appDescription": "bundleID=com.netease.l22naraka; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1580500427"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "深空之眼",
       "appVersion": "5.2.1",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1507863649/dl2/5.2.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.yongshi.tenojo.ios; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=1507863649"
+      "appDescription": "bundleID=com.yongshi.tenojo.ios; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1507863649"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "漫威终极逆转",
       "appVersion": "1.28.0.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6479729855/dl2/1.28.0.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.netease.ms; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=6479729855"
+      "appDescription": "bundleID=com.netease.ms; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=6479729855"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "燕云十六声",
       "appVersion": "1.0.116",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6475668638/dl2/1.0.116?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.netease.yyslscn; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=6475668638"
+      "appDescription": "bundleID=com.netease.yyslscn; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=6475668638"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "王者荣耀",
       "appVersion": "12.1.1.1",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id989673964/dl2/12.1.1.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.tencent.smoba; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=989673964"
+      "appDescription": "bundleID=com.tencent.smoba; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=989673964"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "穿越火线-枪战王者",
       "appVersion": "1.0.590",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1042545880/dl2/1.0.590?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.tencent.tmgp.cf; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=1042545880"
+      "appDescription": "bundleID=com.tencent.tmgp.cf; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1042545880"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "第五人格",
       "appVersion": "26.243.2117",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1330863325/dl2/26.243.2117?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.netease.id5; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=1330863325"
+      "appDescription": "bundleID=com.netease.id5; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1330863325"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "绝区零",
       "appVersion": "3.4.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1606359076/dl2/3.4.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.miHoYo.Nap; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=1606359076"
+      "appDescription": "bundleID=com.miHoYo.Nap; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1606359076"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "胜利女神：新的希望",
       "appVersion": "23.1.1",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6467825646/dl2/23.1.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.tencent.nikke; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=6467825646"
+      "appDescription": "bundleID=com.tencent.nikke; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=6467825646"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "英雄联盟手游",
       "appVersion": "7.3.3.2818",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1455054000/dl2/7.3.3.2818?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.tencent.lolm; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=1455054000"
+      "appDescription": "bundleID=com.tencent.lolm; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1455054000"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "蓝色星原：旅谣",
       "appVersion": "1.0.1",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6754017631/dl2/1.0.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.manjuu.promilia.ios; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=6754017631"
+      "appDescription": "bundleID=com.manjuu.promilia.ios; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=6754017631"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "蔚蓝档案",
       "appVersion": "3.0.3",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6447541184/dl2/3.0.3?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.RoamingStar.BlueArchive; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=6447541184"
+      "appDescription": "bundleID=com.RoamingStar.BlueArchive; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=6447541184"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "藍色星原：旅謠",
       "appVersion": "1.0.1",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6789139052/dl2/1.0.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.jimi.azurpromilia; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/tw/lookup?id=6789139052"
+      "appDescription": "bundleID=com.jimi.azurpromilia; source=decrypt-day; itunesLookup=https://itunes.apple.com/tw/lookup?id=6789139052"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "诡秘之主",
       "appVersion": "1.1.2",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6756961871/dl2/1.1.2?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.gmzz.tzyz.ios; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=6756961871"
+      "appDescription": "bundleID=com.gmzz.tzyz.ios; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=6756961871"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "超異域公主連結！Re:Dive",
       "appVersion": "6.0.1",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1390473317/dl2/6.0.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=tw.sonet.princessconnect; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/tw/lookup?id=1390473317"
+      "appDescription": "bundleID=tw.sonet.princessconnect; source=decrypt-day; itunesLookup=https://itunes.apple.com/tw/lookup?id=1390473317"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "逆水寒",
       "appVersion": "4.2.11841076",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1541570980/dl2/4.2.11841076?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.netease.nshm; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=1541570980"
+      "appDescription": "bundleID=com.netease.nshm; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1541570980"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "重返未来：1999",
       "appVersion": "4.1.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1611712418/dl2/4.1.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.bluepoch.m.reverse1999; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=1611712418"
+      "appDescription": "bundleID=com.bluepoch.m.reverse1999; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1611712418"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "金铲铲之战",
       "appVersion": "1.15.36 (1198)",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1478101301/dl2/1.15.36 (1198)?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.tencent.jkchess; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=1478101301"
+      "appDescription": "bundleID=com.tencent.jkchess; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1478101301"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "鸣潮",
       "appVersion": "3.8.1",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6450693428/dl2/3.8.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.kurogame.mingchao; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/cn/lookup?id=6450693428"
+      "appDescription": "bundleID=com.kurogame.mingchao; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=6450693428"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "던전앤파이터 모바일",
       "appVersion": "54.5.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1448979486/dl2/54.5.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.nexon.mdnf; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/kr/lookup?id=1448979486"
+      "appDescription": "bundleID=com.nexon.mdnf; source=decrypt-day; itunesLookup=https://itunes.apple.com/kr/lookup?id=1448979486"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "명일방주",
       "appVersion": "37.7.41",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1473903308/dl2/37.7.41?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.YoStarKR.Arknights; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/kr/lookup?id=1473903308"
+      "appDescription": "bundleID=com.YoStarKR.Arknights; source=decrypt-day; itunesLookup=https://itunes.apple.com/kr/lookup?id=1473903308"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "배틀그라운드",
       "appVersion": "4.7.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1366526331/dl2/4.7.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.pubg.krmobile; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/jp/lookup?id=1366526331"
+      "appDescription": "bundleID=com.pubg.krmobile; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=1366526331"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "붕괴3rd",
       "appVersion": "9.1.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1286705196/dl2/9.1.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.miHoYo.bh3korea; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/kr/lookup?id=1286705196"
+      "appDescription": "bundleID=com.miHoYo.bh3korea; source=decrypt-day; itunesLookup=https://itunes.apple.com/kr/lookup?id=1286705196"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "아주르 프로밀리아",
       "appVersion": "1.0.0",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6754899430/dl2/1.0.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.nexon.azurpromilia; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/kr/lookup?id=6754899430"
+      "appDescription": "bundleID=com.nexon.azurpromilia; source=decrypt-day; itunesLookup=https://itunes.apple.com/kr/lookup?id=6754899430"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T00:57:09Z",
+      "appUpdateTime": "2026-12-08T01:04:54Z",
       "appName": "템빨: 오버기어드",
       "appVersion": "1.0.6",
       "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6673894896/dl2/1.0.6?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "bundleID=com.nexon.overgeared; source=my-playcover-feed; itunesLookup=https://itunes.apple.com/kr/lookup?id=6673894896"
+      "appDescription": "bundleID=com.nexon.overgeared; source=decrypt-day; itunesLookup=https://itunes.apple.com/kr/lookup?id=6673894896"
     }
   ]
 }

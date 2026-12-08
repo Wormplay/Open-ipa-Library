@@ -1,19 +1,11 @@
 [
   {
-    "sourceId": "my-playcover-feed",
+    "sourceId": "decrypt-day",
     "sourceName": "decrypt.day PlayCover Library",
     "status": "ok",
     "appsFound": 171,
     "appsExportable": 171,
     "error": null
-  },
-  {
-    "sourceId": "decrypt-day",
-    "sourceName": "decrypt.day App Catalog",
-    "status": "error",
-    "appsFound": 0,
-    "appsExportable": 0,
-    "error": "HTTP 404 from https://decrypt.day/app/list"
   },
   {
     "sourceId": "armconverter",

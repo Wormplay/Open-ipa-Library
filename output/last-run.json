@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-08T00:57:09Z",
+  "updatedAt": "2026-12-08T01:04:54Z",
   "status": "ok",
-  "sourcesProcessed": 3,
+  "sourcesProcessed": 2,
   "sourcesOk": 1,
   "sourcesPartial": 0,
-  "sourcesError": 2,
+  "sourcesError": 1,
   "appsFound": 171,
   "appsNormalized": 171,
   "appsExportable": 171,
@@ -14,10 +14,6 @@
   "dryRun": false,
   "message": "",
   "sourceErrors": [
-    {
-      "sourceId": "decrypt-day",
-      "error": "HTTP 404 from https://decrypt.day/app/list"
-    },
     {
       "sourceId": "armconverter",
       "error": "HTML challenge detected at https://armconverter.com/decryptedappstore/us (snippet: <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"> <me)"
