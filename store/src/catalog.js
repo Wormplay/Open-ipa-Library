@@ -16,7 +16,20 @@ const CATEGORY_RULES = [
   ["Lifestyle", /\b(lifestyle|dating|home|smart home|shopping list|parent|parenting|baby|kids|pet|pets|fashion|beauty|makeup|hair|interior|astrology|horoscope|event|events|ticket|tickets|community)\b/i],
 ];
 
-export const CATEGORY_NAMES = ["All apps", ...CATEGORY_RULES.map(([name]) => name), "Other"];
+const TOP_APP_RULES = [
+  /\bminecraft\b/i, /\byoutube\b/i, /\btiktok\b/i, /\binstagram\b/i,
+  /\bwhatsapp\b/i, /\btelegram\b/i, /\bspotify\b/i, /\bcapcut\b/i,
+  /\broblox\b/i, /\bdiscord\b/i, /\bsnapchat\b/i, /\bnetflix\b/i,
+  /\bfacebook\b/i, /\bchatgpt\b/i, /\bgoogle maps\b/i, /\bgmail\b/i,
+  /\bpinterest\b/i, /\breddit\b/i, /\bx\b|\btwitter\b/i, /\bshazam\b/i,
+];
+
+export const CATEGORY_NAMES = ["All apps", "Top Apps", ...CATEGORY_RULES.map(([name]) => name), "Other"];
+
+export function isTopApp(app) {
+  const names = [app.name || "", ...(app.variants || []).map((variant) => variant.name || "")];
+  return TOP_APP_RULES.some((rule) => names.some((name) => rule.test(name)));
+}
 
 export function getAppCategory(app) {
   const text = [app.name || "", app.bundleID || "", ...(app.variants || []).map((variant) => variant.name || "")].join(" ").replace(/[._-]+/g, " ");
@@ -67,6 +80,7 @@ export function deduplicateApps(apps) {
       variants: variants.sort((a, b) => versionCompare(b.version, a.version)),
     };
     representative.category = getAppCategory(representative);
+    representative.isTopApp = isTopApp(representative);
     return representative;
   }).sort((a, b) => a.name.localeCompare(b.name));
 }
