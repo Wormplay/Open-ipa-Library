@@ -36,6 +36,7 @@ jobs:
           GBOX_DEFAULT_APP_TYPE: ${{ vars.GBOX_DEFAULT_APP_TYPE }}
           GBOX_FALLBACK_ICON: ${{ vars.GBOX_FALLBACK_ICON }}
           OUTPUT_PATH: ${{ vars.OUTPUT_PATH }}
+          ARMCONVERTER_SESSION: ${{ secrets.ARMCONVERTER_SESSION }}
         run: python src/app.py
 
       - name: Build summary
