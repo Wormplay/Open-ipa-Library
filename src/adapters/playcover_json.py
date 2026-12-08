@@ -159,7 +159,8 @@ class PlayCoverJsonAdapter:
                 grouped[country].add(track_id)
 
         artwork_by_id: dict[str, str] = {}
-        for country, track_ids in grouped.items():
+
+        def fetch_artwork(country: str, track_ids: set[str]) -> None:
             # iTunes lookup accepts comma-separated IDs; keep batches bounded.
             ids = sorted(track_ids)
             for offset in range(0, len(ids), 200):
@@ -178,6 +179,26 @@ class PlayCoverJsonAdapter:
                     artwork = item.get("artworkUrl512") or item.get("artworkUrl100")
                     if track_id and isinstance(artwork, str) and artwork.startswith(("https://", "http://")):
                         artwork_by_id[track_id] = artwork
+
+        # Prefer each app's own storefront first.
+        for country, track_ids in grouped.items():
+            fetch_artwork(country, track_ids)
+
+        # Some App Store IDs are not exposed in their original storefront
+        # (or that storefront's lookup endpoint returns an empty result). Retry
+        # unresolved IDs against a small set of public storefronts.
+        unresolved = {
+            parts[1]
+            for app in apps
+            if not app.icon_url
+            and (parts := _itunes_lookup_parts(app.itunes_lookup))
+            and parts[1] not in artwork_by_id
+        }
+        for country in ("us", "gb", "au", "ca", "jp", "kr", "sg"):
+            if not unresolved:
+                break
+            fetch_artwork(country, unresolved)
+            unresolved.difference_update(artwork_by_id)
 
         for app in apps:
             if app.icon_url:

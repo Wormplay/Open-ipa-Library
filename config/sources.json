@@ -48,6 +48,10 @@
     "priority": 40,
     "timeoutSec": 30,
     "retries": 2,
+    "auth": {
+      "type": "cookie",
+      "cookieEnv": "ARMCONVERTER_SESSION"
+    },
     "options": {
       "region": "us"
     },
