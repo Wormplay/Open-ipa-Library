@@ -6,6 +6,7 @@ import {
   Search, ShieldCheck, Sparkles, X, Zap
 } from "lucide-react";
 import "./styles.css";
+import { CATEGORY_NAMES, deduplicateApps } from "./catalog.js";
 
 const PAGE_SIZE = 96;
 const CATALOG_URL = "/api/catalog";
@@ -36,7 +37,7 @@ function AppCard({ app, favorite, onFavorite, onOpen }) {
         <div className="card-copy">
           <h3 title={app.name}>{app.name}</h3>
           <p>{app.bundleID || "iOS application"}</p>
-          <span className="version">Version {app.version || "—"}</span>
+          <span className="version">Version {app.version || "—"} <i className="category-tag">{app.category}</i></span>
         </div>
       </button>
       <div className="card-actions">
@@ -67,7 +68,7 @@ function DetailPanel({ app, favorite, onFavorite, onClose }) {
         </div>
         <div className="detail-meta">
           <div><span>Bundle identifier</span><strong>{formatBundle(app.bundleID)}</strong></div>
-          <div><span>Source</span><strong>iosBoom public library</strong></div>
+          <div><span>Category</span><strong>{app.category}</strong></div>\n          <div><span>Source</span><strong>iosBoom public library</strong></div>
           <div><span>Package</span><strong>IPA · iOS</strong></div>
         </div>
         <p className="detail-note">This downloads the source's current IPA file. A browser cannot install arbitrary IPA files directly on iPhone; use a compatible installation method. Availability and compatibility are controlled by the original publisher.</p>
@@ -81,7 +82,7 @@ function DetailPanel({ app, favorite, onFavorite, onClose }) {
 export default function App() {
   const [apps, setApps] = useState([]);
   const [query, setQuery] = useState("");
-  const [activeView, setActiveView] = useState("all");
+  const [activeView, setActiveView] = useState("all");\n  const [activeCategory, setActiveCategory] = useState("All apps");
   const [sort, setSort] = useState("az");
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
   const [favorites, setFavorites] = useState(() => {
@@ -101,7 +102,7 @@ export default function App() {
       if (!response.ok) throw new Error("Catalog request failed");
       const data = await response.json();
       if (!Array.isArray(data)) throw new Error("Unexpected catalog format");
-      setApps(data.filter((app) => app && app.name && app.link));
+      setApps(deduplicateApps(data));
       setLastUpdated(new Date());
     } catch {
       setError("We couldn't load the app library. Please try again in a moment.");
@@ -124,7 +125,7 @@ export default function App() {
     });
     result = [...result].sort((a, b) => sort === "za" ? b.name.localeCompare(a.name) : a.name.localeCompare(b.name));
     return result;
-  }, [apps, query, activeView, favorites, sort]);
+  }, [apps, query, activeView, activeCategory, favorites, sort]);
 
   function toggleFavorite(app) {
     const key = app.id || app.bundleID || app.name;
@@ -135,7 +136,7 @@ export default function App() {
     });
   }
 
-  const favoriteCount = apps.filter((app) => favorites.has(app.id || app.bundleID || app.name)).length;
+  const favoriteCount = apps.filter((app) => favorites.has(app.id)).length;\n  const categoryCounts = apps.reduce((counts, app) => { counts[app.category] = (counts[app.category] || 0) + 1; return counts; }, {});
   const shownApps = filteredApps.slice(0, visibleCount);
 
   return (
@@ -183,22 +184,30 @@ export default function App() {
           </div>
           <div className="toolbar">
             <div className="search-box"><Search size={18} /><input value={query} onChange={(event) => { setQuery(event.target.value); setVisibleCount(PAGE_SIZE); }} placeholder="Search apps or bundle IDs..." aria-label="Search apps" /><kbd>⌘ K</kbd>{query && <button className="clear-search" onClick={() => setQuery("")} aria-label="Clear search"><X size={15} /></button>}</div>
-            <div className="view-tabs"><button className={activeView === "all" ? "tab-active" : ""} onClick={() => setActiveView("all")}><LayoutGrid size={15} /> All apps</button><button className={activeView === "favorites" ? "tab-active" : ""} onClick={() => setActiveView("favorites")}><Heart size={15} /> Saved <span>{favoriteCount}</span></button></div>
+            <div className="view-tabs"><button className={activeView === "all" ? "tab-active" : ""} onClick={() => setActiveView("all"); setActiveCategory("All apps")}><LayoutGrid size={15} /> All apps</button><button className={activeView === "favorites" ? "tab-active" : ""} onClick={() => setActiveView("favorites")}><Heart size={15} /> Saved <span>{favoriteCount}</span></button></div>
             <label className="sort-select"><span>Sort</span><select value={sort} onChange={(event) => setSort(event.target.value)}><option value="az">A to Z</option><option value="za">Z to A</option></select><ChevronDown size={14} /></label>
           </div>
 
+          <div className="category-bar" aria-label="App categories">
+            {CATEGORY_NAMES.map((category) => (
+              <button key={category} className={`category-chip ${activeCategory === category ? "category-selected" : ""}`} onClick={() => { setActiveCategory(category); setVisibleCount(PAGE_SIZE); }}>
+                {category}<span>{category === "All apps" ? apps.length : categoryCounts[category] || 0}</span>
+              </button>
+            ))}
+          </div>
+          <div className="results-caption">{filteredApps.length.toLocaleString("en-US")} apps{activeCategory !== "All apps" ? ` in ${activeCategory}` : ""}</div>
           {loading && apps.length === 0 ? <div className="state-panel"><LoaderCircle className="spin" size={28} /><strong>Loading the library</strong><span>Fetching the latest public app catalog…</span></div> : null}
           {error ? <div className="state-panel error-panel"><strong>Couldn't load the library</strong><span>{error}</span><button className="hero-primary" onClick={loadCatalog}>Try again <RefreshCw size={15} /></button></div> : null}
           {!loading && !error && filteredApps.length === 0 ? <div className="state-panel"><Search size={26} /><strong>{activeView === "favorites" ? "No saved apps yet" : "No apps found"}</strong><span>{activeView === "favorites" ? "Tap the heart on any app to save it here." : "Try another app name or bundle identifier."}</span></div> : null}
 
-          {shownApps.length > 0 && <div className="app-grid">{shownApps.map((app, index) => <AppCard key={app.id || app.bundleID || app.name + index} app={app} favorite={favorites.has(app.id || app.bundleID || app.name)} onFavorite={toggleFavorite} onOpen={setSelectedApp} />)}</div>}
+          {shownApps.length > 0 && <div className="app-grid">{shownApps.map((app, index) => <AppCard key={app.id || app.bundleID || app.name + index} app={app} favorite={favorites.has(app.id)} onFavorite={toggleFavorite} onOpen={setSelectedApp} />)}</div>}
           {filteredApps.length > visibleCount && <div className="load-more-wrap"><button className="load-more" onClick={() => setVisibleCount((count) => count + PAGE_SIZE)}>Load more apps <span>{Math.min(visibleCount, filteredApps.length).toLocaleString()} of {filteredApps.length.toLocaleString()}</span><ArrowDownToLine size={16} /></button></div>}
           <div className="catalog-footnote"><span><ShieldCheck size={14} /> Links are resolved by the source at download time.</span><span>{lastUpdated ? `Updated just now · ${apps.length.toLocaleString()} entries` : "Source: iosBoom"}</span></div>
         </section>
       </main>
 
       <footer className="footer"><a className="brand footer-brand" href="#"><span className="brand-mark"><Command size={18} /></span><span>open<span className="brand-light">ipa</span><b>store</b></span></a><span>Independent app discovery. <span className="footer-muted">Not affiliated with Apple or iosBoom.</span></span><a href="https://github.com/Wormplay/Open-ipa-Library" target="_blank" rel="noreferrer">Open source <ArrowUpRight size={13} /></a></footer>
-      <DetailPanel app={selectedApp} favorite={selectedApp ? favorites.has(selectedApp.id || selectedApp.bundleID || selectedApp.name) : false} onFavorite={toggleFavorite} onClose={() => setSelectedApp(null)} />
+      <DetailPanel app={selectedApp} favorite={selectedApp ? favorites.has(selectedApp.id) : false} onFavorite={toggleFavorite} onClose={() => setSelectedApp(null)} />
     </div>
   );
 }
