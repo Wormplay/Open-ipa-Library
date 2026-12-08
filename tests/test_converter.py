@@ -534,3 +534,19 @@ class TestOrchestratorRun:
         report = json.loads((tmp_path / "output" / "last-run.json").read_text())
         assert report["status"] == "partial"
         assert not output_path.exists()
+
+
+def test_iosboom_resolver_url_is_a_download_url():
+    from src.adapters.playcover_json import _is_download_url
+
+    assert _is_download_url(
+        "https://open-ipa-library-wormplay.vercel.app/api/source/iosboom-download?id=29dce20c-760c-411a-94ea-1af4fbf25a88"
+    )
+
+
+def test_iosboom_resolver_rejects_untrusted_hosts():
+    from src.adapters.playcover_json import _is_download_url
+
+    assert not _is_download_url(
+        "https://open-ipa-library-wormplay.vercel.app.attacker.example/api/source/iosboom-download?id=29dce20c-760c-411a-94ea-1af4fbf25a88"
+    )
