@@ -6,7 +6,7 @@ import {
   Search, ShieldCheck, Sparkles, X, Zap
 } from "lucide-react";
 import "./styles.css";
-import { CATEGORY_NAMES, deduplicateApps } from "./catalog.js";
+import { CATEGORY_NAMES, deduplicateApps, isTopApp } from "./catalog.js";
 
 const PAGE_SIZE = 96;
 const CATALOG_URL = "/api/catalog";
@@ -153,7 +153,8 @@ export default function App() {
     const needle = query.trim().toLowerCase();
     let result = apps.filter((app) => {
       if (activeView === "favorites" && !favorites.has(app.id)) return false;
-      if (activeCategory !== "All apps" && app.category !== activeCategory) return false;
+      if (activeCategory === "Top Apps" && !isTopApp(app)) return false;
+      if (activeCategory !== "All apps" && activeCategory !== "Top Apps" && app.category !== activeCategory) return false;
       if (!needle) return true;
       return [app.name, app.bundleID, app.version, ...(app.variants || []).map((variant) => variant.name)].some((value) => String(value || "").toLowerCase().includes(needle));
     });
@@ -171,7 +172,11 @@ export default function App() {
   }
 
   const favoriteCount = apps.filter((app) => favorites.has(app.id)).length;
-  const categoryCounts = apps.reduce((counts, app) => { counts[app.category] = (counts[app.category] || 0) + 1; return counts; }, {});
+  const categoryCounts = apps.reduce((counts, app) => {
+    counts[app.category] = (counts[app.category] || 0) + 1;
+    if (isTopApp(app)) counts["Top Apps"] = (counts["Top Apps"] || 0) + 1;
+    return counts;
+  }, {});
   const shownApps = filteredApps.slice(0, visibleCount);
 
   return (
