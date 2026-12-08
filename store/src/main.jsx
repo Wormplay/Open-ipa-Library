@@ -12,7 +12,7 @@ const FALLBACK_ICON = "/favicon.svg";
 
 function AppIcon({ app, large = false }) {
   const [failed, setFailed] = useState(false);
-  const initials = (app.name || "IPA").split(/\\s+/).slice(0, 2).map((part) => part[0]).join("").toUpperCase();
+  const initials = (app.name || "IPA").split(/\s+/).slice(0, 2).map((part) => part[0]).join("").toUpperCase();
   return (
     <div className={`app-icon ${large ? "app-icon-large" : ""}`}>
       {app.iconURL && !failed ? (
