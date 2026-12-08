@@ -5,7 +5,7 @@
   "sourceLinkTitle": "GitHub Repository",
   "sourceLinkUrl": "https://github.com/<owner>/<repo>",
   "sourceImage": "https://example.com/icon.png",
-  "sourceUpdateTime": "2026-12-08T01:17:53Z",
+  "sourceUpdateTime": "2026-12-08T13:23:09Z",
   "sourceDescription": "Daily IPA catalog",
   "appCategories": [
     "Apps"
@@ -14,7 +14,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "AION2",
       "appVersion": "1.0.61",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/6f/83/ec6f835d-a1fa-8c17-eb64-9176e97b3a00/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -24,7 +24,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "AION2",
       "appVersion": "1.0.61",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/62/2c/58622ccc-ab64-1c49-8f52-068f0503a3be/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -34,7 +34,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Aniimo",
       "appVersion": "1.1.1",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/71/69/87/716987bc-c98f-d85e-1803-e96f08e1a067/FPX_AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -44,7 +44,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Arcaea",
       "appVersion": "7.3.1",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/7b/29/427b29bb-e110-1d0d-f5c3-486d5111f94c/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
@@ -54,7 +54,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Arena of Valor",
       "appVersion": "1.64.1.7",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2a/a3/d8/2aa3d842-1490-70c3-f31d-a52c205d9c82/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
@@ -64,7 +64,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Arknights",
       "appVersion": "37.7.41",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/73/04/3f73045c-331c-5c64-1fea-af3472329311/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
@@ -74,7 +74,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Assassin's Creed Mirage",
       "appVersion": "1.8.2",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/02/11/be021193-54f8-1fa5-50d3-045fdaf25220/AppIcon-1x_U007emarketing-0-8-85-220-0.png/512x512bb.jpg",
@@ -84,7 +84,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "BATTLEGROUNDS MOBILE INDIA",
       "appVersion": "4.7.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/e3/e4/f6e3e48d-3b99-e346-f42e-a7fbcd8314a5/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
@@ -94,17 +94,17 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Black Desert Mobile",
       "appVersion": "4.16.68",
-      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/89/46/a1/8946a166-70b5-6e1a-b3d5-7a0bb446a9f6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/1d/c9/f61dc9ce-6b19-8262-fe91-1085a7f7070c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1477186880/dl2/4.16.68?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
       "appDescription": "bundleID=com.pearlabyss.blackdesertm.gl; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1477186880"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "BLACK RUSSIA",
       "appVersion": "1.102.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/c7/08/c2c708fc-bb91-2245-3c3a-d8535fe7fcf6/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
@@ -114,7 +114,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Blood Strike x DJ SNAKE",
       "appVersion": "1.003.169",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6d/cd/69/6dcd690b-15f4-5171-c0cd-0cf706885fed/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
@@ -124,17 +124,17 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Blue Archive-Free Fest Choice",
       "appVersion": "1.96.474931",
-      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/b0/84/ffb084e9-ec77-c8cb-b98a-4457835275a7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/be/b7/56beb7f8-3f84-e4e7-56cc-7fe0302d6dfa/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1571873795/dl2/1.96.474931?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
       "appDescription": "bundleID=com.nexon.bluearchive; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1571873795"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Brawl Stars",
       "appVersion": "70.888",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/d5/b9/a9d5b9d4-4f5f-a5c1-b501-8e33022ceae5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
@@ -144,7 +144,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "BrownDust2 - Full Burst RPG",
       "appVersion": "2.40.15",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3d/8f/0d/3d8f0d8c-ef64-1d39-5ced-76920a8b56fd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -154,7 +154,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Call of Duty: Mobile VN",
       "appVersion": "1.8.59",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/58/2d/53582d5a-5e69-07b3-eb13-9e2a6c159248/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/512x512bb.jpg",
@@ -164,7 +164,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Candy Crush Saga",
       "appVersion": "1.342.1.1",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/91/de/d1/91ded101-1453-0201-07b2-41842e83affc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -174,7 +174,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "CarX Street",
       "appVersion": "1.25.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/87/f9/77/87f977a5-3c4f-7f32-833d-10c33f229183/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -184,17 +184,17 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Clash of Clans",
       "appVersion": "19.32.10",
-      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/a1/b9/01a1b9e9-7dd8-8978-8379-0f08843ae829/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/5c/ab/fe5cabe9-9f69-edb7-80e2-ac4cac4c969c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id529479190/dl2/19.32.10?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
       "appDescription": "bundleID=com.supercell.magic; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=529479190"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Clash Royale",
       "appVersion": "17.456.261206",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/b1/4f/e2b14f55-785e-df86-e3c1-82ddb37e846c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -204,7 +204,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "CookieRun: Kingdom",
       "appVersion": "7.10.001",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/f5/27/a6f5277a-71a8-8d3d-f75f-5bfbad9cbdf3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -214,7 +214,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "CookieRun: OvenBreak",
       "appVersion": "14.411",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/37/b9/b8/37b9b81c-28ae-3de2-1d8f-b043b45065ca/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
@@ -224,7 +224,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "CSR 2 - Realistic Drag Racing",
       "appVersion": "6.6.1",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/12/fc/fe12fcc4-5d52-1fd2-013f-0e216359d51b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
@@ -234,7 +234,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Delta Force",
       "appVersion": "1.202.37119",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/f9/6a/55f96ae1-f8b1-ffe5-0ae2-123c3da1979e/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
@@ -244,7 +244,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Destiny: Rising",
       "appVersion": "1.0.13",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/15/05/40/150540fe-7a35-7315-91da-de145e59c7f1/AppIcon-1x_U007emarketing-0-11-85-220-0.png/512x512bb.jpg",
@@ -254,7 +254,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Diablo Immortal",
       "appVersion": "5.1.4",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/83/5b/d5/835bd50e-1080-3cbb-5f46-83bf59f36ef8/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
@@ -264,7 +264,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Dislyte",
       "appVersion": "3.4.48",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ea/69/3e/ea693eb5-24ba-1ada-7b2a-300b54e4702d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -274,7 +274,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "EA SPORTS FC Soccer Mobile 27",
       "appVersion": "28.0.01",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/c1/ae/bfc1ae78-4a0e-13ff-de0e-a3d998e782c4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -284,7 +284,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "eFootball™",
       "appVersion": "11.2.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/97/cc/aa/97ccaaa3-07e6-e386-482a-d50dd4f5a6bd/PesMobile-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -294,7 +294,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Epic Seven",
       "appVersion": "1.0.1023",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/a1/dd/d5a1dde1-7ebd-cb28-a1ae-1e6e5badd323/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -304,7 +304,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Family Island — Farming game",
       "appVersion": "2026370.1.94765",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/5d/ec/1a5dec7c-5bce-1f61-8002-c95f6bb6a137/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
@@ -314,7 +314,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Fate/Grand Order",
       "appVersion": "2.141.1",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/b4/fa/25b4fa84-8a6a-9e8a-c0af-69378da61f66/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -324,7 +324,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Fate/Grand Order (English)",
       "appVersion": "2.93.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/9b/ed/f19bed9e-cbe9-775f-cc98-ea308814f8f0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -334,7 +334,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "FC Online M by EA SPORTS™",
       "appVersion": "2.0.48",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/0b/02/170b022f-a88d-b487-eca9-28024e4503ec/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -344,7 +344,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Fortnite",
       "appVersion": "44.00",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e2/a9/56/e2a9564f-ab94-6971-65c0-428744b54d24/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
@@ -354,7 +354,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Free Fire MAX x NARUTO",
       "appVersion": "2.132.1",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/e2/e6/1fe2e61d-b767-537a-dfac-364e8d991981/AppIcon-1788424861-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -364,7 +364,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Gangstar Vegas - Mafia action",
       "appVersion": "980",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/ef/84/6eef8428-a70c-73d1-944e-b8b626ef4ca4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -374,7 +374,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Garena AOV: 10th Anniversary",
       "appVersion": "1.64.1.3",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/1c/f5/641cf589-1ea0-5863-d67a-a3d137ba92fc/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
@@ -384,7 +384,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Garena Liên Quân Mobile",
       "appVersion": "1.64.1.14",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/db/83/3fdb836a-2012-28e5-ef34-45ff04c15708/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
@@ -394,7 +394,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Garena RoV: Abyssal Rift",
       "appVersion": "1.64.1.14",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b5/e0/d1/b5e0d12f-2134-683d-ab70-c8fae3bbe4b4/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
@@ -404,7 +404,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Garena 傳說對決：十週年裂隙穿梭版本",
       "appVersion": "1.64.1.14",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/14/69/2c14693a-36d9-26fb-f2be-4231e6e5fdb5/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
@@ -414,7 +414,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Garena® Delta Force",
       "appVersion": "1.203.37119.4401",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/1a/18/051a1849-242e-8886-36be-9ce087946358/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
@@ -424,7 +424,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Genshin Impact",
       "appVersion": "7.2.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/15/9e/b1/159eb1a7-fc58-2b43-b330-c5e619a77e2d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
@@ -434,7 +434,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Genshin Impact · Cloud",
       "appVersion": "7.2.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d0/5f/2d/d05f2db2-e6c1-5ea8-2716-af98b9dfd2f7/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
@@ -444,7 +444,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "GIRLS' FRONTLINE 2: EXILIUM",
       "appVersion": "3.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e2/e9/42/e2e942a6-474b-de24-3e8c-87e6f9d10525/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
@@ -454,7 +454,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "GIRLS' FRONTLINE 2™: EXILIUM",
       "appVersion": "3.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/fc/9d/9bfc9d72-5fef-88fc-68c6-c52b48d1541c/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
@@ -464,7 +464,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "GODDESS OF VICTORY: NIKKE",
       "appVersion": "154.8(6)",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/f1/f9/55f1f9a2-6d2a-6702-9521-3e55226df1d7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -474,17 +474,17 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Guardian Tales",
       "appVersion": "3.57.0",
-      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/14/ba/f914baf9-4e66-ef09-c0ab-3648b310b7ba/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fa/b5/1f/fab51ffb-9563-03ee-ffd6-6e82ba2ab289/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1485526957/dl2/3.57.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
       "appDescription": "bundleID=com.kakaogames.gdts; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1485526957"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Hearthstone",
       "appVersion": "37.2.258741",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/73/b6/4a73b6b4-59f1-0e36-a577-396a9cab3332/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
@@ -494,7 +494,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Honkai Impact 3",
       "appVersion": "9.1.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/03/0f/09030fe5-0b8c-be31-e059-81e3eb3ed336/AppIcon-1x_U007emarketing-0-10-0-85-220-0.png/512x512bb.jpg",
@@ -504,7 +504,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Honkai Impact 3rd",
       "appVersion": "9.1.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/20/4b/e7/204be75d-5108-d55b-eac2-3dac080e7f3e/AppIcon-1x_U007emarketing-0-10-0-85-220-0.png/512x512bb.jpg",
@@ -514,7 +514,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Honkai: Star Rail",
       "appVersion": "4.7.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b9/19/0a/b9190ac1-9dfc-6d88-5ac4-96dd4e6d6ff4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -524,7 +524,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Identity V",
       "appVersion": "26.309.2157",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/1c/78/cd1c78b5-de24-734e-749a-507f872745a7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -534,7 +534,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Infinity Nikki",
       "appVersion": "3.0.1",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/c2/d3/a8c2d352-9e2f-c63b-8a89-cfe80e710784/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -544,7 +544,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Infinity Nikki",
       "appVersion": "2.11.1",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/5a/32/fd5a32d6-f38c-8812-6e18-bb0d6866e43d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -554,7 +554,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Injustice 2",
       "appVersion": "6.8.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/67/07/29/67072933-5d42-125a-6cc9-f278128e69b7/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
@@ -564,7 +564,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Last Day on Earth: Survival",
       "appVersion": "1.53.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/37/d2/f4/37d2f493-26fd-162c-37e4-e26290ace4ae/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -574,7 +574,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Last Island of Survival",
       "appVersion": "2.45.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d0/7c/51/d07c51eb-3082-689d-4d6f-0bb9ffe4632a/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
@@ -584,7 +584,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "League of Legends: Wild Rift",
       "appVersion": "2814",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/10/e5/4c10e5d1-2fbb-48f2-0851-49d5c0b30ee9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -594,7 +594,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Legends of Runeterra",
       "appVersion": "07.12.014",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/bb/8e/61bb8e06-9daf-421f-8c4a-3ae89e11b0fc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -604,7 +604,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Limbus Company",
       "appVersion": "1.120.1",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/73/2a/88/732a88ec-33dc-1161-e8c0-cbc1e6c4fd21/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -614,7 +614,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Lineage W",
       "appVersion": "1.19.40",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ca/b4/72/cab4720f-6238-7b51-f482-6cc2a5122eb9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -624,7 +624,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Lineage2M",
       "appVersion": "4.1.22",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/86/a4/3086a4a8-9df2-5d94-1282-a2e09fcd123e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -634,7 +634,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Lineage2M",
       "appVersion": "5.1.22",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/49/ca/b2/49cab20d-ffc3-f25e-26dc-147fc3d32869/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -644,7 +644,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "LMHT: Tốc Chiến",
       "appVersion": "7.3.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2d/ae/a3/2daea374-791c-2d94-8662-33b0aaf2a944/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -654,7 +654,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "MARVEL Future Fight",
       "appVersion": "12.4.1",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/81/a1/8e/81a18ea2-568c-2483-5357-19cc8daf8b6f/AppIcon2-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -664,7 +664,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "MARVEL SNAP",
       "appVersion": "59.15.1",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/aa/51/a7/aa51a7bb-64a1-9bdb-1a27-1f3630a14f29/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
@@ -674,7 +674,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "MARVEL Strike Force: Squad RPG",
       "appVersion": "10.8.1",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/74/a6/3e74a63e-9b4c-5136-89ce-36ca2c96ada4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -684,7 +684,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Mobile Legends: Adventure",
       "appVersion": "704.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/11/65/6f/11656f70-bc05-6425-a9f5-f5da62041c27/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/512x512bb.jpg",
@@ -694,7 +694,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Mobile Legends: Bang Bang",
       "appVersion": "2.2.23.1235.1",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b7/fd/ba/b7fdba2a-85f3-e759-d96a-c58d487812ca/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
@@ -704,7 +704,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Modern Warships: Naval Battles",
       "appVersion": "0.110.2",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/29/1d/3a291dee-1dce-8a28-26ba-58f53eb091ee/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -714,7 +714,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Monster Hunter Now",
       "appVersion": "130.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/ee/08/9bee087d-cf72-1cfc-a404-1c1b8d8b1e83/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
@@ -724,7 +724,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Monster Hunter Outlanders",
       "appVersion": "1.0.9",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/73/e0/0073e0c8-a9e4-1956-8966-f83a136ee71e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -734,7 +734,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Monster Hunter Outlanders",
       "appVersion": "1.0.11",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/97/68/059768c7-93fd-660e-b99a-a757bc0db5c0/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
@@ -744,7 +744,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "NEW STATE : NEW ERA OF BR",
       "appVersion": "0.9.98",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/b5/71/57b571a3-baa1-91ac-6b91-a7a5137f458e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -754,7 +754,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "ODIN:VALHALLA RISING",
       "appVersion": "1.14.3",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/23/4d/0e234d83-68d5-bc94-924e-111ba3eb4604/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
@@ -764,7 +764,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Once Human",
       "appVersion": "1.0.33",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/67/b7/49/67b749dc-f2cf-4e77-d044-4394f846ef8f/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
@@ -774,7 +774,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Once Human",
       "appVersion": "1.0.44",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e7/1c/d6/e71cd632-c097-345d-4626-6db477b19805/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
@@ -784,7 +784,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "ONE PIECE Bounty Rush",
       "appVersion": "95100",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/75/9f/e6759f8b-e4e8-f907-0acf-8d517e59cb56/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -794,7 +794,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Phigros",
       "appVersion": "4.0.1.2",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/9d/e9/999de934-e3c5-6187-479e-87a5513c72b3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -804,7 +804,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Pixel Gun 3D: Online Shooter",
       "appVersion": "26.13.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/be/2e/efbe2ef4-519c-6294-35c9-c2ee14eb4523/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -814,7 +814,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Play Together VNG",
       "appVersion": "2.34.1",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/8e/06/ab8e0669-4b8d-45b5-0956-8dd08f96029f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -824,7 +824,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Play Together: Friends & Party",
       "appVersion": "2.34.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/28/31/f02831da-ef9b-e947-68cf-9ed9482eb62b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -834,7 +834,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "PUBG MOBILE",
       "appVersion": "4.7.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/1a/dc/0c1adcc0-b63f-6bdb-3cba-d74161aad06a/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
@@ -844,7 +844,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "PUBG MOBILE FLASH",
       "appVersion": "4.7.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/5e/cd/745ecdd3-06e9-0bf9-6c1a-2541a8025888/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
@@ -854,7 +854,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "PUBG Mobile VN",
       "appVersion": "4.7.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/aa/24/9daa2467-58ec-9cd6-4f2a-dd128cef5110/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
@@ -864,7 +864,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "PUBG MOBILE：絕地求生M",
       "appVersion": "4.7.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/07/0c/db070cdf-3004-bc65-99bb-7d8559a9228e/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
@@ -874,7 +874,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Punishing: Gray Raven",
       "appVersion": "4.9",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/db/86/f2db8629-a697-d3a8-345c-16e1cc9c6f89/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
@@ -884,7 +884,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "QQ飞车",
       "appVersion": "1.59.0.56410",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/e2/1b/9de21bed-b574-408f-8b0f-46f4471fd2d0/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
@@ -894,7 +894,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Rainbow Six Mobile",
       "appVersion": "2.4.000",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/bd/c0/9bbdc06e-9600-1277-5dbb-5fb39216c483/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -904,7 +904,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Red Dead Redemption NETFLIX",
       "appVersion": "1.58.63226194",
       "appImage": "https://example.com/fallback.png",
@@ -914,7 +914,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Resident Evil 4",
       "appVersion": "1.0.7",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/c8/c9/24c8c984-811f-2806-f307-1535d0fe84c8/AppIcon-1x_U007epad-0-11-0-85-220-0.png/512x512bb.jpg",
@@ -924,7 +924,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Resident Evil Village",
       "appVersion": "1.1.8",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/93/cf/cd93cf3d-bfd2-04c2-b190-8e635cbde094/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
@@ -934,7 +934,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Reverse: 1999",
       "appVersion": "3.9",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/30/2d/30302df1-5214-ba75-81a0-b9f4255f84ec/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -944,7 +944,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Roblox",
       "appVersion": "2.748.1526",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/36/65/16/366516c7-79b5-50bd-0507-c20b4bc20bf2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
@@ -954,7 +954,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Sausage Man",
       "appVersion": "25.50",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/03/f0/0403f0f2-fc1a-4b6c-0b59-f51169dc11c6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -964,7 +964,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Sky: Children of the Light",
       "appVersion": "0.35.6",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/80/42/8d8042c2-a62e-759b-ccf3-6a7bde46cea5/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/512x512bb.jpg",
@@ -974,7 +974,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "SLIME-ISEKAI Memories：TenSura",
       "appVersion": "4.0.50",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/ec/fe/99ecfe1a-12fb-6b6e-f740-79487323c67b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -984,7 +984,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Standoff 2",
       "appVersion": "1.1.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/18/89/5218895b-8c54-74f1-4db2-10e14c7168fb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -994,7 +994,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Survivor!.io",
       "appVersion": "5.4.1",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dc/ce/8c/dcce8cee-6db9-5009-0da1-ceced9975943/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1004,7 +1004,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Sword Master Story",
       "appVersion": "20.0.9",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/76/e8/ff/76e8ff9f-143d-ec22-9514-b583db9bd459/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1014,7 +1014,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "SWORD OF JUSTICE",
       "appVersion": "101.3.11820679",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/6c/4a/556c4ac7-0389-1d0e-4e41-56c8274cc70f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1024,7 +1024,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "SWORD OF JUSTICE",
       "appVersion": "102.1.11820679",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e0/ff/15/e0ff1519-31da-b41f-6bf2-5c50b1b9b884/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1034,7 +1034,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "TFT: Teamfight Tactics",
       "appVersion": "19.1.6045507",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e7/2c/c0/e72cc016-5755-c455-2018-1c2296699dbe/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1044,7 +1044,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "TFT: 聯盟戰棋",
       "appVersion": "18.6.5845453",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/37/4f/c1/374fc107-64ec-2fa3-8714-a6d70f21ffa4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1054,7 +1054,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "The Seven Deadly Sins",
       "appVersion": "2.118.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/39/c5/db39c546-fd18-d080-3239-397c8ed36748/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
@@ -1064,7 +1064,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Tower of Fantasy",
       "appVersion": "6.5.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/68/f8/c5/68f8c533-4fe2-dab2-acec-36bfd7e86a85/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
@@ -1074,17 +1074,17 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "War Thunder Mobile",
       "appVersion": "1.27.0.143",
-      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/41/e9/ed41e9e7-3dd8-b2a6-55b3-42281258e7e4/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/66/a5/96/66a59622-31ef-690e-e776-a30685253425/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1577525428/dl2/1.27.0.143?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
       "appDescription": "bundleID=com.gaijin.wtmobile; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1577525428"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Warframe",
       "appVersion": "1.10.4",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/c3/c5/6bc3c503-40e6-3294-c9a1-ef8e2448a164/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
@@ -1094,7 +1094,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Warpath: Ace Shooter",
       "appVersion": "14.50.00",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ba/ab/ab/baababfc-1521-ace1-4674-480ed29b9c9f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
@@ -1104,7 +1104,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Where Winds Meet",
       "appVersion": "1.0.29",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/43/44/4c/43444ce0-fed7-8799-3514-70751527a370/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
@@ -1114,7 +1114,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Wuthering Waves",
       "appVersion": "3.8.1",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/62/ab/b862abcb-4318-da1a-ba70-e273ebdec210/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1124,7 +1124,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "Zenless Zone Zero",
       "appVersion": "3.4.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/ae/db/eeaedbac-7857-3798-b6ff-de536ff16c77/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1134,7 +1134,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "《炉石传说》",
       "appVersion": "37.2.258741",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/91/b5/07/91b507f4-9041-b8f8-c1df-58f17ecb5314/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
@@ -1144,17 +1144,17 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "アズールプロミリア",
       "appVersion": "1.0.0",
-      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/6c/47/156c471a-e3fc-5fba-a0be-8f640e876515/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/15/36/1b/15361bd1-4023-9342-8beb-9c6ba039912f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6787982572/dl2/1.0.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
       "appDescription": "bundleID=com.Yostar.AzurpromiliaJP; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=6787982572"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "アークナイツ",
       "appVersion": "37.7.41",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dd/fd/42/ddfd42a1-530d-485a-eda0-ca1cd57ade00/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
@@ -1164,7 +1164,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "ウマ娘 プリティーダービー",
       "appVersion": "2.33.5",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/a7/ed/73a7ed59-b909-3804-b962-4c1ae7821632/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1174,7 +1174,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "パニシング：グレイレイヴン",
       "appVersion": "4.9.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a2/5c/9e/a25c9e62-7430-0115-9a7c-9dfd66d98173/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
@@ -1184,7 +1184,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "パーフェクトワールド  M",
       "appVersion": "1.790.1",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d2/c1/34/d2c134b7-2862-22c3-97e2-1d863b8f0242/AppIcon-1x_U007emarketing-0-10-85-220-0.jpeg/512x512bb.jpg",
@@ -1194,7 +1194,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク",
       "appVersion": "7.1.1",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/ea/87/64ea87cc-9f95-5d0e-b7aa-ec06d6653ff5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1204,7 +1204,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "ヘブンバーンズレッド",
       "appVersion": "6.13.5",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d2/ab/0f/d2ab0f3a-5a17-1278-0381-dab51cf668a1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1214,7 +1214,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "メメントモリ",
       "appVersion": "5.3.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/0d/e1/540de106-6164-5e64-7a5f-5e3f0bf73896/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1224,7 +1224,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "モンスターストライク",
       "appVersion": "33.1.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/72/55/0f725584-3ebf-07ae-5bd4-f0feaae58001/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/512x512bb.jpg",
@@ -1234,7 +1234,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "リネージュ2M（Lineage2M）",
       "appVersion": "3.2.50",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/8f/61/948f6147-ec35-cd06-9803-fcddb06c6395/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1244,7 +1244,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "リバース：1999",
       "appVersion": "3.9",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/11/1a/0d111a2d-8128-6431-47cb-18e874ca8cc9/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
@@ -1254,7 +1254,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "三角洲行动",
       "appVersion": "1.201.37119",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/1d/af/621dafcb-fc87-4c2a-0f78-e2a89843e08d/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
@@ -1264,7 +1264,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "伊莫",
       "appVersion": "1.1.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/dd/86/4ddd86a3-beab-67f1-69b6-49f2d18890cc/FPX_AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1274,7 +1274,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "使命召唤手游",
       "appVersion": "1.9.59",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/7f/2a/0f7f2a5b-bf29-1cc3-3608-5cb2bc5754c7/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/512x512bb.jpg",
@@ -1284,7 +1284,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "光·遇",
       "appVersion": "0.16.9",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/7a/4e/fc7a4e01-acfe-cbd0-9ade-439f1f82b261/AppIcon_Netease-0-0-1x_U007emarketing-0-5-0-85-220.png/512x512bb.jpg",
@@ -1294,7 +1294,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "勝利女神：妮姬",
       "appVersion": "154.8(6)",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/29/7d/57/297d57e1-87e0-5215-1231-ee5fecb427ff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1304,7 +1304,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "原神",
       "appVersion": "7.2.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bf/ab/ae/bfabaee8-79c9-c80e-8cea-0aeb5a8f898d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
@@ -1314,7 +1314,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "另一个伊甸超越时空的猫",
       "appVersion": "3.15.11",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9c/34/3e/9c343eb9-52c8-86d9-5b34-0a0246516c06/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
@@ -1324,7 +1324,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "天堂2M",
       "appVersion": "2.2.50",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/78/72/68787231-2b33-6378-a46e-c51a8ad51dc6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1334,7 +1334,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "崩坏3",
       "appVersion": "9.2.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/54/9b/b2549b3c-6b8f-fd86-905f-e41d114094f9/AppIcon-1x_U007emarketing-0-10-0-85-220-0.png/512x512bb.jpg",
@@ -1344,7 +1344,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "崩坏：星穹铁道",
       "appVersion": "4.7.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/79/96/83/7996837b-22e5-4eec-f395-150b8cfc3ca1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1354,7 +1354,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "崩壊3rd",
       "appVersion": "9.1.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/89/68/db896889-204e-1557-7941-aa26d9d5c61b/AppIcon-1x_U007emarketing-0-10-0-85-220-0.png/512x512bb.jpg",
@@ -1364,7 +1364,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "恋与深空",
       "appVersion": "6.5.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/8d/48/e38d4881-0bdf-e2b1-41e6-dd2386beb412/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1374,7 +1374,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "战双帕弥什",
       "appVersion": "4.9",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ba/c4/e6/bac4e69c-4d64-a34a-3804-c6a60d6531f0/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
@@ -1384,7 +1384,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "无期迷途-MBCC特别庆典",
       "appVersion": "2.5.2",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c8/74/d6/c874d60d-65a2-cf52-6464-6d3701718247/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1394,7 +1394,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "无畏契约：源能行动",
       "appVersion": "1.26.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/6f/40/626f4024-cd25-60b4-4bb2-490d02aea07b/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
@@ -1404,7 +1404,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "无限暖暖",
       "appVersion": "3.0.1",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/06/88/8006885a-9c10-47c0-2552-86161fd3b7f1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1414,7 +1414,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "明日方舟",
       "appVersion": "2.8.01",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c7/05/61/c705618e-f3b5-ccfc-9373-80d2bdf9a48b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1424,7 +1424,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "星际猎人-无尽的拉格朗日全面焕新",
       "appVersion": "1.2.1274753",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/17/53/ff175388-d89f-012b-17d9-c778b18525f2/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
@@ -1434,7 +1434,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "暗区突围",
       "appVersion": "1.0.167",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c7/03/aa/c703aa83-5625-b4dd-6249-370f65bd2aee/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1444,7 +1444,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "暗黑破坏神：不朽",
       "appVersion": "5.1.3",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3c/b9/52/3cb952d2-975f-f3b3-ddfc-c0d5e27db448/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
@@ -1454,7 +1454,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "未定事件簿",
       "appVersion": "6.2.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bd/c8/ad/bdc8ad3c-1bd5-debe-90b9-e67ea22578de/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
@@ -1464,7 +1464,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "梦幻互通版",
       "appVersion": "4.2.7",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/cf/55/7ecf5550-8824-d6bb-c496-90a4a1ee2c2b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
@@ -1474,7 +1474,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "永劫无间",
       "appVersion": "1.0.722850",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d8/d2/1c/d8d21c44-5b0c-79c8-ad8e-08b6f4e1b748/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1484,7 +1484,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "深空之眼",
       "appVersion": "5.2.1",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fa/23/6b/fa236b90-9fab-30b2-240a-9f3057506074/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1494,27 +1494,27 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "漫威终极逆转",
-      "appVersion": "1.28.0.0",
+      "appVersion": "1.29.0.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/76/8e/58768ed8-f477-2650-cb27-0ac82b59d02b/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
-      "appPackage": "https://decrypt.day/app/id6479729855/dl2/1.28.0.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
+      "appPackage": "https://decrypt.day/app/id6479729855/dl2/1.29.0.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
       "appDescription": "bundleID=com.netease.ms; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=6479729855"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "燕云十六声",
-      "appVersion": "1.0.116",
-      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/4f/63/8f4f6329-bd9a-13be-e183-aadc3ac1ea51/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
-      "appPackage": "https://decrypt.day/app/id6475668638/dl2/1.0.116?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
+      "appVersion": "1.0.117",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/a0/31/06a03160-448c-7616-1f55-c18bd9521cdb/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "appPackage": "https://decrypt.day/app/id6475668638/dl2/1.0.117?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
       "appDescription": "bundleID=com.netease.yyslscn; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=6475668638"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "王者荣耀",
       "appVersion": "12.1.1.1",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/d8/d4/a5d8d4ce-fc8d-bb69-4e8c-e5d9567d4591/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1524,7 +1524,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "穿越火线-枪战王者",
       "appVersion": "1.0.590",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/79/85/99798503-97d3-9e8a-36f4-733eef786871/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1534,7 +1534,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "第五人格",
       "appVersion": "26.243.2117",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e2/be/8d/e2be8d9a-ca27-65f6-fbf1-041a5ff89568/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1544,7 +1544,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "绝区零",
       "appVersion": "3.4.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2f/b2/87/2fb287df-bba8-7b18-c8f3-5e81cdccd70d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1554,7 +1554,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "胜利女神：新的希望",
       "appVersion": "23.1.1",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d0/95/b3/d095b330-7854-0e5b-7696-734d0373cfe0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1564,7 +1564,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "英雄联盟手游",
       "appVersion": "7.3.3.2818",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/03/f3/0d/03f30d12-99a7-e415-f4fc-525be8942231/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1574,7 +1574,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "蓝色星原：旅谣",
       "appVersion": "1.0.1",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/26/2e/54/262e54ed-c626-7c19-268a-4022c8df28b7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1584,7 +1584,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "蔚蓝档案",
       "appVersion": "3.0.3",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7c/4f/1a/7c4f1a51-59e5-977c-42e2-6c980485044a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1594,7 +1594,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "藍色星原：旅謠",
       "appVersion": "1.0.1",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/e1/d2/51e1d2ef-12b5-df36-ca1b-3a8a327c874f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1604,7 +1604,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "诡秘之主",
       "appVersion": "1.1.2",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/3f/9a/193f9afd-75c4-b277-e2f5-6b1e51f816f9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
@@ -1614,7 +1614,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "超異域公主連結！Re:Dive",
       "appVersion": "6.0.1",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/00/07/84000733-95e6-697d-b086-aaa08525d9a1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1624,7 +1624,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "逆水寒",
       "appVersion": "4.2.11841076",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/df/b2/cfdfb2b5-f149-fe29-8052-62b8be853c7a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1634,7 +1634,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "重返未来：1999",
       "appVersion": "4.1.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6d/46/d7/6d46d7b1-191c-edec-99a7-90de95ea11ca/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1644,7 +1644,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "金铲铲之战",
       "appVersion": "1.15.36 (1198)",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/ad/db/0faddb2e-ef4b-6998-4c43-7ddf2c0db755/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1654,7 +1654,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "鸣潮",
       "appVersion": "3.8.1",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/b5/e7/21b5e794-b277-cbaa-406e-f93535bec0de/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1664,7 +1664,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "던전앤파이터 모바일",
       "appVersion": "54.5.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/17/3a/05173a26-ad22-1ce5-67c5-63095b22070f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1674,7 +1674,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "명일방주",
       "appVersion": "37.7.41",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/7a/a3/447aa368-76e3-5f41-76b0-e4cf41b890b4/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
@@ -1684,7 +1684,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "배틀그라운드",
       "appVersion": "4.7.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2f/97/25/2f9725be-4a46-6d44-5d25-c00ca3bd6364/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
@@ -1694,7 +1694,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "붕괴3rd",
       "appVersion": "9.1.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/31/5a/d9315a54-783e-3752-c44c-288c7a1554c8/AppIcon-1x_U007emarketing-0-10-0-85-220-0.png/512x512bb.jpg",
@@ -1704,7 +1704,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "아주르 프로밀리아",
       "appVersion": "1.0.0",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/46/ee/b146ee5d-03be-78d3-b02e-4fbd32b1e053/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
@@ -1714,7 +1714,7 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-08T01:17:53Z",
+      "appUpdateTime": "2026-12-08T13:23:09Z",
       "appName": "템빨: 오버기어드",
       "appVersion": "1.0.6",
       "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4e/78/1e/4e781e20-cbf5-c7c7-9dd6-8ad3a0528e60/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
