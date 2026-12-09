@@ -1,5 +1,13 @@
 [
   {
+    "sourceId": "iosboom",
+    "sourceName": "iosBoom IPA Library",
+    "status": "ok",
+    "appsFound": 24975,
+    "appsExportable": 24975,
+    "error": null
+  },
+  {
     "sourceId": "decrypt-day",
     "sourceName": "decrypt.day PlayCover Library",
     "status": "ok",
