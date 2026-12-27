@@ -1,19 +1,23 @@
 {
-  "updatedAt": "2026-12-26T08:45:23Z",
+  "updatedAt": "2026-12-27T08:57:41Z",
   "status": "ok",
   "sourcesProcessed": 3,
-  "sourcesOk": 2,
+  "sourcesOk": 1,
   "sourcesPartial": 0,
-  "sourcesError": 1,
-  "appsFound": 25147,
-  "appsNormalized": 25147,
-  "appsExportable": 955,
+  "sourcesError": 2,
+  "appsFound": 172,
+  "appsNormalized": 172,
+  "appsExportable": 172,
   "appsDropped": 0,
-  "duplicatesRemoved": 24192,
+  "duplicatesRemoved": 0,
   "outputChanged": true,
   "dryRun": false,
   "message": "",
   "sourceErrors": [
+    {
+      "sourceId": "iosboom",
+      "error": "HTTP 502 from https://open-ipa-library-wormplay.vercel.app/api/source/iosboom"
+    },
     {
       "sourceId": "armconverter",
       "error": "HTML challenge detected at https://armconverter.com/decryptedappstore/us (snippet: <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"> <me)"

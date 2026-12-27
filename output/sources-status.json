@@ -2,10 +2,10 @@
   {
     "sourceId": "iosboom",
     "sourceName": "iosBoom IPA Library",
-    "status": "ok",
-    "appsFound": 24975,
-    "appsExportable": 24975,
-    "error": null
+    "status": "error",
+    "appsFound": 0,
+    "appsExportable": 0,
+    "error": "HTTP 502 from https://open-ipa-library-wormplay.vercel.app/api/source/iosboom"
   },
   {
     "sourceId": "decrypt-day",
