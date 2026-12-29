@@ -1,12 +1,12 @@
 {
   "version": "1.0",
-  "sourceName": "Open IPA Library",
-  "sourceAuthor": "Wormplay",
+  "sourceName": "My IPA Library",
+  "sourceAuthor": "username",
   "sourceLinkTitle": "GitHub Repository",
   "sourceLinkUrl": "https://github.com/Wormplay/Open-ipa-Library",
-  "sourceImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
-  "sourceUpdateTime": "2026-12-29T03:19:28Z",
-  "sourceDescription": "Daily generated IPA catalog from decrypt.day and other configured sources.",
+  "sourceImage": "https://example.com/icon.png",
+  "sourceUpdateTime": "2026-12-29T09:42:46Z",
+  "sourceDescription": "Daily IPA catalog",
   "appCategories": [
     "Apps"
   ],
@@ -14,1722 +14,1722 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
-      "appName": "《炉石传说》",
-      "appVersion": "37.2.258741",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
-      "appPackage": "https://decrypt.day/app/id841140063/dl2/37.2.258741?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.blizzard.wtcg.cn.hearthstone"
-    },
-    {
-      "appType": "SELF_SIGN",
-      "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "AION2",
       "appVersion": "1.0.65",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/ea/27/51ea27d5-a22c-102a-e05c-64e13847a57e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6747883964/dl2/1.0.65?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.nctaiwan.aion2"
+      "appDescription": "bundleID=com.nctaiwan.aion2; source=decrypt-day; itunesLookup=https://itunes.apple.com/tw/lookup?id=6747883964"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "AION2",
       "appVersion": "1.0.65",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/3e/53/333e5339-cb40-8ed9-2e7e-a312f015e782/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1470173983/dl2/1.0.65?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.ncsoft.aion2"
+      "appDescription": "bundleID=com.ncsoft.aion2; source=decrypt-day; itunesLookup=https://itunes.apple.com/kr/lookup?id=1470173983"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Aniimo",
       "appVersion": "1.2.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/5b/54/a65b5483-1cc1-de2c-5760-af99ce33bfa6/FPX_AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6759098797/dl2/1.2.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.x.aniimos.ios"
+      "appDescription": "bundleID=com.x.aniimos.ios; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=6759098797"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Arcaea",
       "appVersion": "7.3.11",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c2/83/bb/c283bb20-9579-7419-404d-5f9176b284b0/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1205999125/dl2/7.3.11?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: moe.low.arc"
+      "appDescription": "bundleID=moe.low.arc; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=1205999125"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Arena of Valor",
       "appVersion": "1.64.1.7",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2a/a3/d8/2aa3d842-1490-70c3-f31d-a52c205d9c82/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1150318642/dl2/1.64.1.7?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.ngame.allstar.eu"
+      "appDescription": "bundleID=com.ngame.allstar.eu; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1150318642"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Arknights",
       "appVersion": "38.7.61",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/e0/a8/25e0a896-fda6-db47-ae50-db5f7207c030/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1464872022/dl2/38.7.61?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.YoStarEN.Arknights"
+      "appDescription": "bundleID=com.YoStarEN.Arknights; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1464872022"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Assassin's Creed Mirage",
       "appVersion": "1.8.2",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/02/11/be021193-54f8-1fa5-50d3-045fdaf25220/AppIcon-1x_U007emarketing-0-8-85-220-0.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6472704261/dl2/1.8.2?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.ubisoft.assassinscreed.mirage.mobile.action.adventure"
+      "appDescription": "bundleID=com.ubisoft.assassinscreed.mirage.mobile.action.adventure; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=6472704261"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "BATTLEGROUNDS MOBILE INDIA",
       "appVersion": "4.7.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/e3/e4/f6e3e48d-3b99-e346-f42e-a7fbcd8314a5/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1526436837/dl2/4.7.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.pubg.imobile"
+      "appDescription": "bundleID=com.pubg.imobile; source=decrypt-day; itunesLookup=https://itunes.apple.com/in/lookup?id=1526436837"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Black Desert Mobile",
       "appVersion": "4.16.68",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/36/09/0a3609cf-ec02-2c89-0f72-232381bbbf79/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1477186880/dl2/4.16.68?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.pearlabyss.blackdesertm.gl"
+      "appDescription": "bundleID=com.pearlabyss.blackdesertm.gl; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1477186880"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "BLACK RUSSIA",
       "appVersion": "1.109.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/e6/0d/c9e60d4f-f77a-43ef-df29-270b0e34ff7c/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1644102824/dl2/1.109.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.blackhub.bronline"
+      "appDescription": "bundleID=com.blackhub.bronline; source=decrypt-day; itunesLookup=https://itunes.apple.com/ru/lookup?id=1644102824"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Blood Strike x Tokyo Ghoul",
       "appVersion": "1.003.177",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/b1/76/29b17648-80a0-28c4-0165-1247cbcab01e/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1637059453/dl2/1.003.177?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.netease.newspike"
+      "appDescription": "bundleID=com.netease.newspike; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1637059453"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Blue Archive",
       "appVersion": "1.96.482275",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/be/b7/56beb7f8-3f84-e4e7-56cc-7fe0302d6dfa/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1571873795/dl2/1.96.482275?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.nexon.bluearchive"
+      "appDescription": "bundleID=com.nexon.bluearchive; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1571873795"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Brawl Stars",
       "appVersion": "70.888",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/d5/b9/a9d5b9d4-4f5f-a5c1-b501-8e33022ceae5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1229016807/dl2/70.888?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.supercell.laser"
+      "appDescription": "bundleID=com.supercell.laser; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1229016807"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "BrownDust2 - Full Burst RPG",
       "appVersion": "2.41.13",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/50/dc/1f50dc12-47f3-f3f2-3aa0-13acfcbc0d95/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6450099588/dl2/2.41.13?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.neowizgames.game.browndust2ios"
+      "appDescription": "bundleID=com.neowizgames.game.browndust2ios; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=6450099588"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Call of Duty: Mobile VN",
       "appVersion": "1.8.59",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/58/2d/53582d5a-5e69-07b3-eb13-9e2a6c159248/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1477030970/dl2/1.8.59?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: vn.vng.codmvn"
+      "appDescription": "bundleID=vn.vng.codmvn; source=decrypt-day; itunesLookup=https://itunes.apple.com/vn/lookup?id=1477030970"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Candy Crush Saga",
       "appVersion": "1.342.1.1",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/76/52/76/7652761b-c6e0-26f6-fde5-6e1b05f54929/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id553834731/dl2/1.342.1.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.midasplayer.apps.candycrushsaga"
+      "appDescription": "bundleID=com.midasplayer.apps.candycrushsaga; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=553834731"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "CarX Street",
       "appVersion": "1.25.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/c8/fe/22c8fe2a-a623-afdd-790e-4a0e6c97fc7f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1458863319/dl2/1.25.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.carxtech.sr"
+      "appDescription": "bundleID=com.carxtech.sr; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1458863319"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Clash of Clans",
       "appVersion": "19.32.18",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/97/15/9597153e-4bc3-bee2-c2cc-aff456c387e0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id529479190/dl2/19.32.18?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.supercell.magic"
+      "appDescription": "bundleID=com.supercell.magic; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=529479190"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Clash Royale",
       "appVersion": "17.456.261206",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/b1/4f/e2b14f55-785e-df86-e3c1-82ddb37e846c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1053012308/dl2/17.456.261206?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.supercell.scroll"
+      "appDescription": "bundleID=com.supercell.scroll; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1053012308"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "CookieRun: Kingdom",
       "appVersion": "7.11.201",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/6f/a6/096fa651-4017-15e5-f4e8-fd3343ba8631/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1509450845/dl2/7.11.201?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.devsisters.ck"
+      "appDescription": "bundleID=com.devsisters.ck; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1509450845"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "CookieRun: OvenBreak",
       "appVersion": "14.411",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/37/b9/b8/37b9b81c-28ae-3de2-1d8f-b043b45065ca/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id963067330/dl2/14.411?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.devsisters.gb"
+      "appDescription": "bundleID=com.devsisters.gb; source=decrypt-day; itunesLookup=https://itunes.apple.com/th/lookup?id=963067330"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "CSR 2 - Realistic Drag Racing",
       "appVersion": "6.6.1",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/9a/e0/259ae070-51c9-9cbb-b94f-1fd0e6dee45f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id887947640/dl2/6.6.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.naturalmotion.customstreetracer2"
+      "appDescription": "bundleID=com.naturalmotion.customstreetracer2; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=887947640"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Delta Force",
       "appVersion": "1.202.37119",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/f9/6a/55f96ae1-f8b1-ffe5-0ae2-123c3da1979e/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6451399876/dl2/1.202.37119?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.proxima.dfm"
+      "appDescription": "bundleID=com.proxima.dfm; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=6451399876"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Destiny: Rising",
       "appVersion": "1.0.13",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1593326563/dl2/1.0.13?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.netease.g108na"
+      "appDescription": "bundleID=com.netease.g108na; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1593326563"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Diablo Immortal",
       "appVersion": "5.1.4",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/c5/33/50c5334c-de66-e5d3-3ee6-c65afc23e350/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1492005122/dl2/5.1.4?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.blizzard.diablo.immortal"
+      "appDescription": "bundleID=com.blizzard.diablo.immortal; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1492005122"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Dislyte",
       "appVersion": "3.4.48",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ea/69/3e/ea693eb5-24ba-1ada-7b2a-300b54e4702d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1590319959/dl2/3.4.48?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.lilithgames.xgame.ios.global"
+      "appDescription": "bundleID=com.lilithgames.xgame.ios.global; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1590319959"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "EA SPORTS FC Soccer Mobile 27",
       "appVersion": "28.0.01",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/c1/ae/bfc1ae78-4a0e-13ff-de0e-a3d998e782c4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1094930513/dl2/28.0.01?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.ea.ios.fifamobile"
+      "appDescription": "bundleID=com.ea.ios.fifamobile; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1094930513"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "eFootball™",
       "appVersion": "11.2.1",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/08/ff/fc/08fffca4-d71d-9130-a64a-d1a96e47af79/PesMobile-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1117270703/dl2/11.2.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: jp.konami.pesactionmobile"
+      "appDescription": "bundleID=jp.konami.pesactionmobile; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1117270703"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Epic Seven",
       "appVersion": "1.0.1023",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/3d/d9/723dd945-132d-4e91-d89c-92edcfea0171/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1322399438/dl2/1.0.1023?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.stove.epic7.ios"
+      "appDescription": "bundleID=com.stove.epic7.ios; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1322399438"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Family Island — Farming game",
       "appVersion": "2026370.1.94765",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/f7/6d/04f76d76-1b75-89b8-e554-dfc2251a0fa1/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1464689103/dl2/2026370.1.94765?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.MelsoftGames.FamilyIsland"
+      "appDescription": "bundleID=com.MelsoftGames.FamilyIsland; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1464689103"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Fate/Grand Order",
       "appVersion": "2.142.1",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f5/2f/47/f52f47ce-aa67-7c83-e2df-8b9c47a5e96d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1015521325/dl2/2.142.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.aniplex.fategrandorder"
+      "appDescription": "bundleID=com.aniplex.fategrandorder; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=1015521325"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Fate/Grand Order (English)",
       "appVersion": "2.96.1",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/5a/cf/585acf63-c500-8ea8-ac3d-93ea47c16c5f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1183802626/dl2/2.96.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.aniplex.fategrandorder.en"
+      "appDescription": "bundleID=com.aniplex.fategrandorder.en; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1183802626"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "FC Online M by EA SPORTS™",
       "appVersion": "2.0.49",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/19/f9/0d19f9c0-9e55-839f-3ef5-dbdab207cab2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1427414541/dl2/2.0.49?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.garena.game.fo4mvn"
+      "appDescription": "bundleID=com.garena.game.fo4mvn; source=decrypt-day; itunesLookup=https://itunes.apple.com/vn/lookup?id=1427414541"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Fortnite",
       "appVersion": "44.10",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/b5/2f/1db52f02-53d4-722e-daa9-e5a80903f333/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6483539426/dl2/44.10?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.epicgames.FortniteGame"
+      "appDescription": "bundleID=com.epicgames.FortniteGame; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=6483539426"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Free Fire MAX x NARUTO",
       "appVersion": "2.132.1",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/7c/2e/3d7c2ec8-4c13-00fb-cb76-78501646451e/AppIcon-1795755000-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1480516829/dl2/2.132.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.dts.freefiremax"
+      "appDescription": "bundleID=com.dts.freefiremax; source=decrypt-day; itunesLookup=https://itunes.apple.com/vn/lookup?id=1480516829"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Gangstar Vegas - Mafia action",
       "appVersion": "980",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/ef/84/6eef8428-a70c-73d1-944e-b8b626ef4ca4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id571393580/dl2/980?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.gameloft.gangstar4"
+      "appDescription": "bundleID=com.gameloft.gangstar4; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=571393580"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Garena AOV: 10th Anniversary",
       "appVersion": "1.64.1.3",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/1c/f5/641cf589-1ea0-5863-d67a-a3d137ba92fc/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1222857607/dl2/1.64.1.3?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.garena.game.kgid"
+      "appDescription": "bundleID=com.garena.game.kgid; source=decrypt-day; itunesLookup=https://itunes.apple.com/id/lookup?id=1222857607"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Garena Liên Quân Mobile",
       "appVersion": "1.64.1.14",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/db/83/3fdb836a-2012-28e5-ef34-45ff04c15708/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1150288115/dl2/1.64.1.14?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.garena.game.kgvn"
+      "appDescription": "bundleID=com.garena.game.kgvn; source=decrypt-day; itunesLookup=https://itunes.apple.com/vn/lookup?id=1150288115"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Garena RoV: Abyssal Rift",
       "appVersion": "1.64.1.14",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b5/e0/d1/b5e0d12f-2134-683d-ab70-c8fae3bbe4b4/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1150337432/dl2/1.64.1.14?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.garena.game.kgth"
+      "appDescription": "bundleID=com.garena.game.kgth; source=decrypt-day; itunesLookup=https://itunes.apple.com/th/lookup?id=1150337432"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Garena 傳說對決：十週年裂隙穿梭版本",
       "appVersion": "1.64.1.14",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/14/69/2c14693a-36d9-26fb-f2be-4231e6e5fdb5/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1089079153/dl2/1.64.1.14?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.garena.game.kgtw"
+      "appDescription": "bundleID=com.garena.game.kgtw; source=decrypt-day; itunesLookup=https://itunes.apple.com/tw/lookup?id=1089079153"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Garena® Delta Force",
       "appVersion": "1.203.37119.4401",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/1a/18/051a1849-242e-8886-36be-9ce087946358/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6670604287/dl2/1.203.37119.4401?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.garena.game.df"
+      "appDescription": "bundleID=com.garena.game.df; source=decrypt-day; itunesLookup=https://itunes.apple.com/vn/lookup?id=6670604287"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Genshin Impact",
       "appVersion": "7.3.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/61/14/5a/61145a81-aa5b-4976-ad4a-1e2c686f4925/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1517783697/dl2/7.3.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.miHoYo.GenshinImpact"
+      "appDescription": "bundleID=com.miHoYo.GenshinImpact; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1517783697"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Genshin Impact · Cloud",
       "appVersion": "7.2.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d0/5f/2d/d05f2db2-e6c1-5ea8-2716-af98b9dfd2f7/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6446889955/dl2/7.2.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.hoyoverse.cloudgames.GenshinImpact"
+      "appDescription": "bundleID=com.hoyoverse.cloudgames.GenshinImpact; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=6446889955"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "GIRLS' FRONTLINE 2: EXILIUM",
       "appVersion": "3.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e2/e9/42/e2e942a6-474b-de24-3e8c-87e6f9d10525/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6502505286/dl2/3.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.Sunborn.SnqxExilium.Glo"
+      "appDescription": "bundleID=com.Sunborn.SnqxExilium.Glo; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=6502505286"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "GIRLS' FRONTLINE 2™: EXILIUM",
       "appVersion": "3.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/fc/9d/9bfc9d72-5fef-88fc-68c6-c52b48d1541c/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6499011827/dl2/3.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.haoplay.game.ios.exilium"
+      "appDescription": "bundleID=com.haoplay.game.ios.exilium; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=6499011827"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "GODDESS OF VICTORY: NIKKE",
       "appVersion": "154.8(6)",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/f1/f9/55f1f9a2-6d2a-6702-9521-3e55226df1d7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1585915174/dl2/154.8(6)?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.proximabeta.nikke"
+      "appDescription": "bundleID=com.proximabeta.nikke; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=1585915174"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Guardian Tales",
       "appVersion": "3.58.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fa/b5/1f/fab51ffb-9563-03ee-ffd6-6e82ba2ab289/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1485526957/dl2/3.58.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.kakaogames.gdts"
+      "appDescription": "bundleID=com.kakaogames.gdts; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1485526957"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Hearthstone",
       "appVersion": "37.2.258741",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/73/b6/4a73b6b4-59f1-0e36-a577-396a9cab3332/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id625257520/dl2/37.2.258741?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.blizzard.wtcg.hearthstone"
+      "appDescription": "bundleID=com.blizzard.wtcg.hearthstone; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=625257520"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Honkai Impact 3",
       "appVersion": "9.2.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/0d/41/a60d41ba-c21f-3751-4fda-39b1ecf6acb6/AppIcon-1x_U007emarketing-0-10-0-85-220-0.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1299582178/dl2/9.2.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.miHoYo.bh3oversea"
+      "appDescription": "bundleID=com.miHoYo.bh3oversea; source=decrypt-day; itunesLookup=https://itunes.apple.com/vn/lookup?id=1299582178"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Honkai Impact 3rd",
       "appVersion": "9.1.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/1b/cc/6b1bccec-1c24-585b-6e1d-40593e31ae2e/AppIcon-1x_U007emarketing-0-10-0-85-220-0.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1336342304/dl2/9.1.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.miHoYo.bh3global"
+      "appDescription": "bundleID=com.miHoYo.bh3global; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1336342304"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Honkai: Star Rail",
       "appVersion": "4.8.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ac/a1/68/aca16826-6fa8-ecca-3730-5ea4578e35b4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1599719154/dl2/4.8.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.HoYoverse.hkrpgoversea"
+      "appDescription": "bundleID=com.HoYoverse.hkrpgoversea; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1599719154"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Identity V",
       "appVersion": "26.309.2157",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/af/b3/12afb3fa-fb9d-f7bd-4a14-9559db18772f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1347780764/dl2/26.309.2157?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.netease.idv"
+      "appDescription": "bundleID=com.netease.idv; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=1347780764"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Infinity Nikki",
       "appVersion": "3.0.1",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/c2/d3/a8c2d352-9e2f-c63b-8a89-cfe80e710784/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6502622570/dl2/3.0.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.infoldgames.infinitynikkien"
+      "appDescription": "bundleID=com.infoldgames.infinitynikkien; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=6502622570"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Infinity Nikki",
       "appVersion": "2.11.1",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/5a/32/fd5a32d6-f38c-8812-6e18-bb0d6866e43d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6502623070/dl2/2.11.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.infoldgames.infinitynikkias"
+      "appDescription": "bundleID=com.infoldgames.infinitynikkias; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=6502623070"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Injustice 2",
       "appVersion": "6.8.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c3/97/c8/c397c8df-2e69-c91f-af38-ee27642b945a/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1109008423/dl2/6.8.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.wb.Injustice.Brawler2017"
+      "appDescription": "bundleID=com.wb.Injustice.Brawler2017; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1109008423"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Last Day on Earth: Survival",
       "appVersion": "1.55.2",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/16/27/9416277a-f60e-1601-6337-72ebd1d0c714/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1241932094/dl2/1.55.2?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: zombie.survival.craft.z"
+      "appDescription": "bundleID=zombie.survival.craft.z; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1241932094"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Last Island of Survival",
       "appVersion": "2.45.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d0/7c/51/d07c51eb-3082-689d-4d6f-0bb9ffe4632a/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1463021419/dl2/2.45.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.herogame.ios.lastdayrules"
+      "appDescription": "bundleID=com.herogame.ios.lastdayrules; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1463021419"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "League of Legends: Wild Rift",
       "appVersion": "2814",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/10/e5/4c10e5d1-2fbb-48f2-0851-49d5c0b30ee9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1480616990/dl2/2814?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.riotgames.league.wildrift"
+      "appDescription": "bundleID=com.riotgames.league.wildrift; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1480616990"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Legends of Runeterra",
       "appVersion": "07.12.014",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/bb/8e/61bb8e06-9daf-421f-8c4a-3ae89e11b0fc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1480617557/dl2/07.12.014?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.riotgames.legendsofruneterra"
+      "appDescription": "bundleID=com.riotgames.legendsofruneterra; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1480617557"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Limbus Company",
       "appVersion": "1.122.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/6b/bd/b26bbd52-43a0-e31d-aa1a-aa52d9754998/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6444112366/dl2/1.122.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.ProjectMoon.LimbusCompany"
+      "appDescription": "bundleID=com.ProjectMoon.LimbusCompany; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=6444112366"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Lineage W",
       "appVersion": "1.19.70",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/49/09/b9/4909b96d-94e9-996a-77d9-21bfd824e29e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1444980563/dl2/1.19.70?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.ncsoft.lineagew"
+      "appDescription": "bundleID=com.ncsoft.lineagew; source=decrypt-day; itunesLookup=https://itunes.apple.com/tw/lookup?id=1444980563"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Lineage2M",
       "appVersion": "5.1.23",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/65/28/34/6528346d-f3b6-fbd0-95bf-a239d941b4d2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1575437656/dl2/5.1.23?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.ncsoft.lineage2mru"
+      "appDescription": "bundleID=com.ncsoft.lineage2mru; source=decrypt-day; itunesLookup=https://itunes.apple.com/ru/lookup?id=1575437656"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Lineage2M",
       "appVersion": "4.1.22",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/79/9a/09799acb-5d61-89c2-9c1a-c0373870a3da/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1575427154/dl2/4.1.22?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.ncsoft.lineage2mnu"
+      "appDescription": "bundleID=com.ncsoft.lineage2mnu; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1575427154"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "LMHT: Tốc Chiến",
       "appVersion": "7.3.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2d/ae/a3/2daea374-791c-2d94-8662-33b0aaf2a944/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1531280382/dl2/7.3.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.riotgames.league.wildriftvn"
+      "appDescription": "bundleID=com.riotgames.league.wildriftvn; source=decrypt-day; itunesLookup=https://itunes.apple.com/vn/lookup?id=1531280382"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "MARVEL Future Fight",
       "appVersion": "12.5.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/ef/7c/e5ef7c09-17f0-ef66-e27e-9fc4a8e261dd/AppIcon2-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id955705796/dl2/12.5.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.netmarble.mheros"
+      "appDescription": "bundleID=com.netmarble.mheros; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=955705796"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "MARVEL SNAP - Hero Card Game",
       "appVersion": "60.14.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/92/a1/2c92a197-628c-917d-77d7-3c586219b665/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1592081003/dl2/60.14.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.nvsgames.snap"
+      "appDescription": "bundleID=com.nvsgames.snap; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1592081003"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "MARVEL Strike Force: Squad RPG",
       "appVersion": "10.9.1",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/2e/21/ec2e21a3-9aa3-eb51-2445-c50ee7f68a07/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1292952049/dl2/10.9.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.foxnextgames.m3"
+      "appDescription": "bundleID=com.foxnextgames.m3; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1292952049"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Mobile Legends: Adventure",
       "appVersion": "722.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/48/0a/f6480afa-aaa2-bc07-9f6e-5a8af745f8ee/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1456213261/dl2/722.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.moonton.mobilehero"
+      "appDescription": "bundleID=com.moonton.mobilehero; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1456213261"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Mobile Legends: Bang Bang",
       "appVersion": "2.2.38.1258.1",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/2e/21/4a2e2141-3d72-7bb2-a6a3-c064d1ea88c6/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1160056295/dl2/2.2.38.1258.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.mobile.legends"
+      "appDescription": "bundleID=com.mobile.legends; source=decrypt-day; itunesLookup=https://itunes.apple.com/ph/lookup?id=1160056295"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Modern Warships: Naval Battles",
       "appVersion": "0.110.2",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/37/b1/0d/37b10d3f-cb3a-b785-ba59-0c8301ab655a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1541751298/dl2/0.110.2?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.Shooter.ModernWarships"
+      "appDescription": "bundleID=com.Shooter.ModernWarships; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1541751298"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Monster Hunter Now",
       "appVersion": "130.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/87/de/9d87de77-55e7-231b-045a-333b7dda5d22/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6445906110/dl2/130.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.nianticlabs.monsterhunter"
+      "appDescription": "bundleID=com.nianticlabs.monsterhunter; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=6445906110"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Monster Hunter Outlanders",
       "appVersion": "1.1.7",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/46/17/454617b7-4bbf-3358-c980-8c56d9e019b3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6444520814/dl2/1.1.7?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.tencent.mhadv"
+      "appDescription": "bundleID=com.tencent.mhadv; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=6444520814"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Monster Hunter Outlanders",
       "appVersion": "1.1.6",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fa/d0/c1/fad0c127-2571-9120-0333-7999fcba5029/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6763262759/dl2/1.1.6?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.garena.game.mho"
+      "appDescription": "bundleID=com.garena.game.mho; source=decrypt-day; itunesLookup=https://itunes.apple.com/tw/lookup?id=6763262759"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "NEW STATE : NEW ERA OF BR",
       "appVersion": "0.9.99",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/b5/71/57b571a3-baa1-91ac-6b91-a7a5137f458e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1542727626/dl2/0.9.99?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.pubg.newstate"
+      "appDescription": "bundleID=com.pubg.newstate; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1542727626"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "ODIN:VALHALLA RISING",
       "appVersion": "1.14.3",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/23/4d/0e234d83-68d5-bc94-924e-111ba3eb4604/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6480102112/dl2/1.14.3?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.kakaogames.gbod"
+      "appDescription": "bundleID=com.kakaogames.gbod; source=decrypt-day; itunesLookup=https://itunes.apple.com/th/lookup?id=6480102112"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
-      "appName": "Once Human",
-      "appVersion": "1.0.44",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
-      "appPackage": "https://decrypt.day/app/id1573906210/dl2/1.0.44?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.netease.h73.jhqyna"
-    },
-    {
-      "appType": "SELF_SIGN",
-      "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Once Human",
       "appVersion": "1.0.33",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/0d/a2/520da280-2bac-eceb-5ebf-53a47b9e46dd/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6477342989/dl2/1.0.33?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.netease.h73hmt.qrsj"
+      "appDescription": "bundleID=com.netease.h73hmt.qrsj; source=decrypt-day; itunesLookup=https://itunes.apple.com/tw/lookup?id=6477342989"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
+      "appName": "Once Human",
+      "appVersion": "1.0.44",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f8/ae/dd/f8aedd9c-ff1f-dfe9-a589-c2c00d0ca57b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "appPackage": "https://decrypt.day/app/id1573906210/dl2/1.0.44?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
+      "appDescription": "bundleID=com.netease.h73.jhqyna; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1573906210"
+    },
+    {
+      "appType": "SELF_SIGN",
+      "appCateIndex": 0,
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "ONE PIECE Bounty Rush",
       "appVersion": "95100",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/e3/6f/07e36fa5-a760-7f9e-c302-bf7aa837bf66/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1343688545/dl2/95100?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: jp.co.bandainamcoent.BNEI0297"
+      "appDescription": "bundleID=jp.co.bandainamcoent.BNEI0297; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1343688545"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Phigros",
       "appVersion": "4.2.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/f5/d1/52f5d1f5-c27e-36d0-f928-eeed13394036/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1454809109/dl2/4.2.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: games.Pigeon.Phigros"
+      "appDescription": "bundleID=games.Pigeon.Phigros; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1454809109"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Pixel Gun 3D: Online Shooter",
       "appVersion": "26.17.2",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/74/75/587475af-c558-1cec-b941-51b576b6a6b0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id640111933/dl2/26.17.2?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: zombiegun3d"
+      "appDescription": "bundleID=zombiegun3d; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=640111933"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Play Together VNG",
       "appVersion": "2.35.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/87/0e/f5/870ef5e6-5124-ed76-4d1b-f3f10bb9c5f1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1612175933/dl2/2.35.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.vng.playtogether"
+      "appDescription": "bundleID=com.vng.playtogether; source=decrypt-day; itunesLookup=https://itunes.apple.com/vn/lookup?id=1612175933"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Play Together: Friends & Party",
       "appVersion": "2.34.1",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/48/94/9e489458-19fb-0af8-a6c7-8351b83e2f86/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1402384531/dl2/2.34.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.haegin.playtogether"
+      "appDescription": "bundleID=com.haegin.playtogether; source=decrypt-day; itunesLookup=https://itunes.apple.com/vn/lookup?id=1402384531"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "PUBG MOBILE",
       "appVersion": "4.7.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/1a/dc/0c1adcc0-b63f-6bdb-3cba-d74161aad06a/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1330123889/dl2/4.7.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.tencent.ig"
+      "appDescription": "bundleID=com.tencent.ig; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1330123889"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "PUBG MOBILE FLASH",
       "appVersion": "4.7.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/5e/cd/745ecdd3-06e9-0bf9-6c1a-2541a8025888/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6740521489/dl2/4.7.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.tencent.igfit"
+      "appDescription": "bundleID=com.tencent.igfit; source=decrypt-day; itunesLookup=https://itunes.apple.com/id/lookup?id=6740521489"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "PUBG Mobile VN",
       "appVersion": "4.7.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/aa/24/9daa2467-58ec-9cd6-4f2a-dd128cef5110/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1438396625/dl2/4.7.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: vn.vng.pubgmobile"
+      "appDescription": "bundleID=vn.vng.pubgmobile; source=decrypt-day; itunesLookup=https://itunes.apple.com/vn/lookup?id=1438396625"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "PUBG MOBILE：絕地求生M",
       "appVersion": "4.7.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/07/0c/db070cdf-3004-bc65-99bb-7d8559a9228e/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1453363650/dl2/4.7.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.rekoo.pubgm"
+      "appDescription": "bundleID=com.rekoo.pubgm; source=decrypt-day; itunesLookup=https://itunes.apple.com/tw/lookup?id=1453363650"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Punishing: Gray Raven",
       "appVersion": "7.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a4/fc/8d/a4fc8d6f-022d-0662-9d01-83473ea42e56/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1571685286/dl2/7.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.kurogame.punishing.grayraven.en"
+      "appDescription": "bundleID=com.kurogame.punishing.grayraven.en; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1571685286"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "QQ飞车",
       "appVersion": "1.60.0.62293",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/80/71/a9807128-2f0e-d542-d1e7-0d328295f8e9/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1235504705/dl2/1.60.0.62293?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.tencent.tmgp.speedmobile"
+      "appDescription": "bundleID=com.tencent.tmgp.speedmobile; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1235504705"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Rainbow Six Mobile",
       "appVersion": "2.4.100",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id1608916511/dl2/2.4.100?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.ubisoft.rainbowsixmobile.r6.fps.pvp.shooter"
+      "appDescription": "bundleID=com.ubisoft.rainbowsixmobile.r6.fps.pvp.shooter; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1608916511"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Red Dead Redemption NETFLIX",
       "appVersion": "1.58.63226194",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://example.com/fallback.png",
       "appPackage": "https://decrypt.day/app/id6743944297/dl2/1.58.63226194?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.netflix.NGP.Kamo"
+      "appDescription": "bundleID=com.netflix.NGP.Kamo; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=6743944297"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Resident Evil 4",
       "appVersion": "1.0.7",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/c8/c9/24c8c984-811f-2806-f307-1535d0fe84c8/AppIcon-1x_U007epad-0-11-0-85-220-0.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6462360082/dl2/1.0.7?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: jp.co.capcom.RE4US"
+      "appDescription": "bundleID=jp.co.capcom.RE4US; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=6462360082"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Resident Evil Village",
       "appVersion": "1.1.8",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/93/cf/cd93cf3d-bfd2-04c2-b190-8e635cbde094/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6450980545/dl2/1.1.8?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: jp.co.capcom.VillageUSios"
+      "appDescription": "bundleID=jp.co.capcom.VillageUSios; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=6450980545"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Reverse: 1999",
       "appVersion": "4.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/b2/f2/52b2f29c-51cf-d25d-c079-5f7f142da933/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1672933190/dl2/4.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.bluepoch.m.en.reverse1999.ios"
+      "appDescription": "bundleID=com.bluepoch.m.en.reverse1999.ios; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1672933190"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Roblox",
       "appVersion": "2.751.1587",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/c1/fd/02c1fd54-5fed-f825-0c62-6a5095301157/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id431946152/dl2/2.751.1587?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.roblox.robloxmobile"
+      "appDescription": "bundleID=com.roblox.robloxmobile; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=431946152"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Silver Palace",
       "appVersion": "1.0.2",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/53/2d/ab532d4c-7950-9ce0-b6f6-2814953d8805/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6758292278/dl2/1.0.2?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.elementagames.silverpalace.apple"
+      "appDescription": "bundleID=com.elementagames.silverpalace.apple; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=6758292278"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Sky: Children of the Light",
       "appVersion": "0.35.6",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/80/42/8d8042c2-a62e-759b-ccf3-6a7bde46cea5/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1462117269/dl2/0.35.6?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.tgc.sky.ios"
+      "appDescription": "bundleID=com.tgc.sky.ios; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1462117269"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "SLIME-ISEKAI Memories：TenSura",
       "appVersion": "4.0.50",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/7b/f7/547bf75b-245f-f063-29db-44bfbb397e6d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1577316192/dl2/4.0.50?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: jp.co.bandainamcoent.BNEI0402"
+      "appDescription": "bundleID=jp.co.bandainamcoent.BNEI0402; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1577316192"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Standoff 2",
       "appVersion": "1.2.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bd/75/cf/bd75cf7c-c7b8-8e63-ef0e-2163933784fa/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1359706682/dl2/1.2.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.axlebolt.standoff2"
+      "appDescription": "bundleID=com.axlebolt.standoff2; source=decrypt-day; itunesLookup=https://itunes.apple.com/ru/lookup?id=1359706682"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Survivor!.io",
       "appVersion": "5.4.1",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/43/f2/2243f20a-c7a5-e22a-61b6-7179e7f70877/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1528941310/dl2/5.4.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.dxx.firenow"
+      "appDescription": "bundleID=com.dxx.firenow; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1528941310"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Sword Master Story",
       "appVersion": "20.0.9",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/da/75/83da75a4-6be0-4ed3-a13f-05cdb4ce7be8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1521447065/dl2/20.0.9?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.superplanet.swordmaster"
+      "appDescription": "bundleID=com.superplanet.swordmaster; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1521447065"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
-      "appName": "SWORD OF JUSTICE",
-      "appVersion": "102.1.11820679",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
-      "appPackage": "https://decrypt.day/app/id6743792551/dl2/102.1.11820679?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.netease.nshmna"
-    },
-    {
-      "appType": "SELF_SIGN",
-      "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "SWORD OF JUSTICE",
       "appVersion": "101.3.11820679",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/6c/4a/556c4ac7-0389-1d0e-4e41-56c8274cc70f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6743792504/dl2/101.3.11820679?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.netease.nshmsea"
+      "appDescription": "bundleID=com.netease.nshmsea; source=decrypt-day; itunesLookup=https://itunes.apple.com/th/lookup?id=6743792504"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
+      "appName": "SWORD OF JUSTICE",
+      "appVersion": "102.1.11820679",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e0/ff/15/e0ff1519-31da-b41f-6bf2-5c50b1b9b884/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "appPackage": "https://decrypt.day/app/id6743792551/dl2/102.1.11820679?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
+      "appDescription": "bundleID=com.netease.nshmna; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=6743792551"
+    },
+    {
+      "appType": "SELF_SIGN",
+      "appCateIndex": 0,
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "TFT: Teamfight Tactics",
       "appVersion": "19.2.6133309",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/a4/1a/2ea41a63-9a2d-4452-72cb-b4a29ab135a9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1480616748/dl2/19.2.6133309?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.riotgames.league.teamfighttactics"
+      "appDescription": "bundleID=com.riotgames.league.teamfighttactics; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1480616748"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "TFT: 聯盟戰棋",
       "appVersion": "18.6.5845453",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/84/78/f1847884-53a6-c97e-48b7-e4167f72d059/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1501301571/dl2/18.6.5845453?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.riotgames.league.teamfighttacticstw"
+      "appDescription": "bundleID=com.riotgames.league.teamfighttacticstw; source=decrypt-day; itunesLookup=https://itunes.apple.com/tw/lookup?id=1501301571"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "The Seven Deadly Sins",
       "appVersion": "2.120.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/86/c0/0a86c0f0-1090-ac9f-5b42-c5161c1d5ce6/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1475440231/dl2/2.120.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.netmarble.nanagb"
+      "appDescription": "bundleID=com.netmarble.nanagb; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1475440231"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Tower of Fantasy",
       "appVersion": "6.5.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/68/f8/c5/68f8c533-4fe2-dab2-acec-36bfd7e86a85/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1601586278/dl2/6.5.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.levelinfinite.hotta.ios"
+      "appDescription": "bundleID=com.levelinfinite.hotta.ios; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1601586278"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "War Thunder Mobile",
       "appVersion": "1.27.1.71",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/c0/62/6ac062dd-6d15-14a5-2211-d90482400532/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1577525428/dl2/1.27.1.71?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.gaijin.wtmobile"
+      "appDescription": "bundleID=com.gaijin.wtmobile; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1577525428"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Warframe",
       "appVersion": "1.11.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/59/c6/fe59c61b-4648-2b2d-edde-e0283abfa791/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1520001008/dl2/1.11.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.digitalextremes.warframemobile"
+      "appDescription": "bundleID=com.digitalextremes.warframemobile; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1520001008"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Warpath: Ace Shooter",
       "appVersion": "14.50.00",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/6d/01/0b6d019e-66d4-8c1e-924a-bb2ce397a586/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1529067679/dl2/14.50.00?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.wondergames.warpath.ios"
+      "appDescription": "bundleID=com.wondergames.warpath.ios; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1529067679"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Where Winds Meet",
       "appVersion": "1.0.31",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/96/26/5996265e-dd08-394c-a756-e744e15e846f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6472396866/dl2/1.0.31?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.netease.yysls"
+      "appDescription": "bundleID=com.netease.yysls; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=6472396866"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Wuthering Waves",
       "appVersion": "4.0.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/2e/7c/0a2e7c43-24ce-d8b3-ad4c-cb238014a9e4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6475033368/dl2/4.0.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.kurogame.wutheringwaves.global"
+      "appDescription": "bundleID=com.kurogame.wutheringwaves.global; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=6475033368"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "Zenless Zone Zero",
       "appVersion": "3.4.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/ae/db/eeaedbac-7857-3798-b6ff-de536ff16c77/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1606356401/dl2/3.4.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.HoYoverse.Nap"
+      "appDescription": "bundleID=com.HoYoverse.Nap; source=decrypt-day; itunesLookup=https://itunes.apple.com/us/lookup?id=1606356401"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
-      "appName": "던전앤파이터 모바일",
-      "appVersion": "56.5.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
-      "appPackage": "https://decrypt.day/app/id1448979486/dl2/56.5.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.nexon.mdnf"
+      "appUpdateTime": "2026-12-29T09:42:46Z",
+      "appName": "《炉石传说》",
+      "appVersion": "37.2.258741",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/91/b5/07/91b507f4-9041-b8f8-c1df-58f17ecb5314/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+      "appPackage": "https://decrypt.day/app/id841140063/dl2/37.2.258741?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
+      "appDescription": "bundleID=com.blizzard.wtcg.cn.hearthstone; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=841140063"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
-      "appName": "명일방주",
-      "appVersion": "38.7.61",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
-      "appPackage": "https://decrypt.day/app/id1473903308/dl2/38.7.61?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.YoStarKR.Arknights"
-    },
-    {
-      "appType": "SELF_SIGN",
-      "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
-      "appName": "배틀그라운드",
-      "appVersion": "4.7.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
-      "appPackage": "https://decrypt.day/app/id1366526331/dl2/4.7.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.pubg.krmobile"
-    },
-    {
-      "appType": "SELF_SIGN",
-      "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
-      "appName": "붕괴3rd",
-      "appVersion": "9.1.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
-      "appPackage": "https://decrypt.day/app/id1286705196/dl2/9.1.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.miHoYo.bh3korea"
-    },
-    {
-      "appType": "SELF_SIGN",
-      "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
-      "appName": "아주르 프로밀리아",
-      "appVersion": "1.0.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
-      "appPackage": "https://decrypt.day/app/id6754899430/dl2/1.0.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.nexon.azurpromilia"
-    },
-    {
-      "appType": "SELF_SIGN",
-      "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
-      "appName": "템빨: 오버기어드",
-      "appVersion": "1.0.7",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
-      "appPackage": "https://decrypt.day/app/id6673894896/dl2/1.0.7?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.nexon.overgeared"
-    },
-    {
-      "appType": "SELF_SIGN",
-      "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
-      "appName": "アークナイツ",
-      "appVersion": "38.7.61",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
-      "appPackage": "https://decrypt.day/app/id1478990007/dl2/38.7.61?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.YoStarJP.Arknights"
-    },
-    {
-      "appType": "SELF_SIGN",
-      "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "アズールプロミリア",
       "appVersion": "1.0.1",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/15/36/1b/15361bd1-4023-9342-8beb-9c6ba039912f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6787982572/dl2/1.0.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.Yostar.AzurpromiliaJP"
+      "appDescription": "bundleID=com.Yostar.AzurpromiliaJP; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=6787982572"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
+      "appName": "アークナイツ",
+      "appVersion": "38.7.61",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e2/29/d9/e229d986-daa9-b35a-482f-b470bde08caf/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+      "appPackage": "https://decrypt.day/app/id1478990007/dl2/38.7.61?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
+      "appDescription": "bundleID=com.YoStarJP.Arknights; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=1478990007"
+    },
+    {
+      "appType": "SELF_SIGN",
+      "appCateIndex": 0,
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "ウマ娘 プリティーダービー",
       "appVersion": "2.34.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/9f/3c/589f3cc0-c188-9bb6-5084-6c000e4a2391/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1325457827/dl2/2.34.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: jp.co.cygames.umamusume"
+      "appDescription": "bundleID=jp.co.cygames.umamusume; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=1325457827"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "ソーセージマン",
       "appVersion": "25.79",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/06/9f/d4069ffa-7fc9-1763-ede0-eae488120836/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1563750315/dl2/25.79?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.xd.GlobalSoFunny.Sausage"
+      "appDescription": "bundleID=com.xd.GlobalSoFunny.Sausage; source=decrypt-day; itunesLookup=https://itunes.apple.com/th/lookup?id=1563750315"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
-      "appName": "パーフェクトワールド  M",
-      "appVersion": "1.790.1",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
-      "appPackage": "https://decrypt.day/app/id1477011392/dl2/1.790.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.zlongame.jp.wmsj"
-    },
-    {
-      "appType": "SELF_SIGN",
-      "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "パニシング：グレイレイヴン",
       "appVersion": "7.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a3/2d/ef/a32def01-f498-42b8-f6f6-d358b0b84f4f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1517545256/dl2/7.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.herogame.punishing.grayraven.jp"
+      "appDescription": "bundleID=com.herogame.punishing.grayraven.jp; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=1517545256"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
+      "appName": "パーフェクトワールド  M",
+      "appVersion": "1.790.1",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d2/c1/34/d2c134b7-2862-22c3-97e2-1d863b8f0242/AppIcon-1x_U007emarketing-0-10-85-220-0.jpeg/512x512bb.jpg",
+      "appPackage": "https://decrypt.day/app/id1477011392/dl2/1.790.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
+      "appDescription": "bundleID=com.zlongame.jp.wmsj; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=1477011392"
+    },
+    {
+      "appType": "SELF_SIGN",
+      "appCateIndex": 0,
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク",
       "appVersion": "7.2.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/1b/b2/411bb22a-bfc6-f93b-ce8e-5566fffed18d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1489932710/dl2/7.2.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.sega.pjsekai"
+      "appDescription": "bundleID=com.sega.pjsekai; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=1489932710"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "ヘブンバーンズレッド",
       "appVersion": "6.14.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5c/58/d3/5c58d30b-f228-7f53-2416-77fb037704e7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1576831351/dl2/6.14.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.heavenburnsred"
+      "appDescription": "bundleID=com.heavenburnsred; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=1576831351"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "メメントモリ",
       "appVersion": "5.5.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/26/53/0e2653c7-ecd6-4c40-8197-aaae85d4eaff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1611490041/dl2/5.5.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: jp.boi.mementomori.ios"
+      "appDescription": "bundleID=jp.boi.mementomori.ios; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=1611490041"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "モンスターストライク",
       "appVersion": "33.2.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/dc/db/1ddcdb0b-0237-05ac-b002-0f518976123d/AppIcon-1x_U007emarketing-0-9-0-85-220-0.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id658511662/dl2/33.2.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: jp.co.mixi.monsterstrike"
+      "appDescription": "bundleID=jp.co.mixi.monsterstrike; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=658511662"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "リネージュ2M（Lineage2M）",
       "appVersion": "3.2.51",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/32/3c/6e323ce7-f5b5-d318-d375-b764e0dae905/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1538379462/dl2/3.2.51?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.ncsoft.lineage2mjp"
+      "appDescription": "bundleID=com.ncsoft.lineage2mjp; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=1538379462"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "リバース：1999",
       "appVersion": "4.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a4/a1/a2/a4a1a2c8-40b6-8177-c5c3-b99a746f8392/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6448979859/dl2/4.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.bluepoch.m.jp.reverse1999.ios"
+      "appDescription": "bundleID=com.bluepoch.m.jp.reverse1999.ios; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=6448979859"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "三角洲行动",
       "appVersion": "1.201.37119",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/1d/af/621dafcb-fc87-4c2a-0f78-e2a89843e08d/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1642894547/dl2/1.201.37119?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.tencent.tmgp.dfm"
+      "appDescription": "bundleID=com.tencent.tmgp.dfm; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1642894547"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "伊莫",
       "appVersion": "1.2.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/33/c7/0233c7b4-6f1f-e7e9-81fa-1bb0e9beebee/FPX_AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6768584375/dl2/1.2.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.x.yimoo.ios"
+      "appDescription": "bundleID=com.x.yimoo.ios; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=6768584375"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "使命召唤手游",
       "appVersion": "1.9.59",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/7f/2a/0f7f2a5b-bf29-1cc3-3608-5cb2bc5754c7/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1488410151/dl2/1.9.59?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.tencent.tmgp.cod"
+      "appDescription": "bundleID=com.tencent.tmgp.cod; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1488410151"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "光·遇",
       "appVersion": "0.16.9",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/7a/4e/fc7a4e01-acfe-cbd0-9ade-439f1f82b261/AppIcon_Netease-0-0-1x_U007emarketing-0-5-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1344733855/dl2/0.16.9?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.netease.sky"
+      "appDescription": "bundleID=com.netease.sky; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1344733855"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "勝利女神：妮姬",
       "appVersion": "154.8(6)",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/29/7d/57/297d57e1-87e0-5215-1231-ee5fecb427ff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1630883882/dl2/154.8(6)?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.gamamobi.nikke"
+      "appDescription": "bundleID=com.gamamobi.nikke; source=decrypt-day; itunesLookup=https://itunes.apple.com/tw/lookup?id=1630883882"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "原神",
       "appVersion": "7.3.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/50/7c/9b/507c9b46-ac86-b078-ac1c-13f6ed66f01a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1467190251/dl2/7.3.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.miHoYo.Yuanshen"
+      "appDescription": "bundleID=com.miHoYo.Yuanshen; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1467190251"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "另一个伊甸超越时空的猫",
       "appVersion": "3.15.11",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9c/34/3e/9c343eb9-52c8-86d9-5b34-0a0246516c06/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1435446586/dl2/3.15.11?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.xd.anothereden"
+      "appDescription": "bundleID=com.xd.anothereden; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1435446586"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "天堂2M",
       "appVersion": "2.2.51",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4e/b6/6f/4eb66f98-eb23-b2b1-b686-2d848b63284b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1529208517/dl2/2.2.51?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.ncsoft.lineage2mtw"
+      "appDescription": "bundleID=com.ncsoft.lineage2mtw; source=decrypt-day; itunesLookup=https://itunes.apple.com/tw/lookup?id=1529208517"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
-      "appName": "崩坏：星穹铁道",
-      "appVersion": "4.8.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
-      "appPackage": "https://decrypt.day/app/id1523037824/dl2/4.8.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.miHoYo.hkrpg"
-    },
-    {
-      "appType": "SELF_SIGN",
-      "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "崩坏3",
       "appVersion": "9.2.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/54/9b/b2549b3c-6b8f-fd86-905f-e41d114094f9/AppIcon-1x_U007emarketing-0-10-0-85-220-0.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1143402987/dl2/9.2.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.miHoYo.bh3"
+      "appDescription": "bundleID=com.miHoYo.bh3; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1143402987"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
+      "appName": "崩坏：星穹铁道",
+      "appVersion": "4.8.0",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/f3/ef/30f3ef58-5d14-ee27-ccfa-afa20ff6f1d5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "appPackage": "https://decrypt.day/app/id1523037824/dl2/4.8.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
+      "appDescription": "bundleID=com.miHoYo.hkrpg; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1523037824"
+    },
+    {
+      "appType": "SELF_SIGN",
+      "appCateIndex": 0,
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "崩壊3rd",
       "appVersion": "9.2.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/37/f7/a6/37f7a64e-dbd4-0e60-a7f6-60ea14a26b1a/AppIcon-1x_U007emarketing-0-10-0-85-220-0.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1172809651/dl2/9.2.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.miHoYo.bh3rdJP"
+      "appDescription": "bundleID=com.miHoYo.bh3rdJP; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=1172809651"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "恋与深空",
-      "appVersion": "6.5.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
-      "appPackage": "https://decrypt.day/app/id1618911882/dl2/6.5.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.papegames.lysk"
+      "appVersion": "7.0.0",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/91/e2/11/91e21132-e0a3-954f-82e6-cca1039eedc1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "appPackage": "https://decrypt.day/app/id1618911882/dl2/7.0.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
+      "appDescription": "bundleID=com.papegames.lysk; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1618911882"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "战双帕弥什",
       "appVersion": "4.9",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/6b/00/9b6b001f-ab9c-8374-ef29-8e735b23e089/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1461695441/dl2/4.9?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.kurogame.haru.hero"
+      "appDescription": "bundleID=com.kurogame.haru.hero; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1461695441"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "无期迷途-MBCC特别庆典",
       "appVersion": "2.5.2",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c8/74/d6/c874d60d-65a2-cf52-6464-6d3701718247/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1562260653/dl2/2.5.2?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.zy.wqmt.cn"
+      "appDescription": "bundleID=com.zy.wqmt.cn; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1562260653"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "无畏契约：源能行动",
       "appVersion": "1.26.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/6f/40/626f4024-cd25-60b4-4bb2-490d02aea07b/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6535673811/dl2/1.26.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.tencent.tmgp.codev"
+      "appDescription": "bundleID=com.tencent.tmgp.codev; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=6535673811"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "无限暖暖",
       "appVersion": "3.0.1",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/06/88/8006885a-9c10-47c0-2552-86161fd3b7f1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6502622479/dl2/3.0.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.papegames.infinitynikki"
+      "appDescription": "bundleID=com.papegames.infinitynikki; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=6502622479"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "明日方舟",
       "appVersion": "2.8.01",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c7/05/61/c705618e-f3b5-ccfc-9373-80d2bdf9a48b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1454663939/dl2/2.8.01?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.hypergryph.arknights"
+      "appDescription": "bundleID=com.hypergryph.arknights; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1454663939"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "星际猎人-无尽的拉格朗日全面焕新",
       "appVersion": "1.2.1274753",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/53/b8/2b/53b82b2c-e969-a907-d6ab-04bae038ea03/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1449701587/dl2/1.2.1274753?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.netease.lglr"
+      "appDescription": "bundleID=com.netease.lglr; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1449701587"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "暗区突围",
       "appVersion": "1.0.167",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c7/03/aa/c703aa83-5625-b4dd-6249-370f65bd2aee/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1505445106/dl2/1.0.167?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.tencent.mf.uam"
+      "appDescription": "bundleID=com.tencent.mf.uam; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1505445106"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "暗黑破坏神：不朽",
       "appVersion": "5.1.3",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/08/cd/cc08cdea-baea-57ac-358d-4f022b2785f5/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1517601112/dl2/5.1.3?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.netease.immortal"
+      "appDescription": "bundleID=com.netease.immortal; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1517601112"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "未定事件簿",
       "appVersion": "6.3.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/ee/5f/d5ee5fc9-4589-de09-2016-7e659bae6cf9/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1507310279/dl2/6.3.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.miHoYo.wd"
+      "appDescription": "bundleID=com.miHoYo.wd; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1507310279"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "梦幻互通版",
       "appVersion": "4.3.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/44/5f/8a445f54-34fc-9fac-a017-62cc7e344103/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1123626556/dl2/4.3.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.netease.mhxyhtb"
+      "appDescription": "bundleID=com.netease.mhxyhtb; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1123626556"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "永劫无间",
       "appVersion": "1.0.722850",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d8/d2/1c/d8d21c44-5b0c-79c8-ad8e-08b6f4e1b748/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1580500427/dl2/1.0.722850?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.netease.l22naraka"
+      "appDescription": "bundleID=com.netease.l22naraka; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1580500427"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "深空之眼",
       "appVersion": "5.2.1",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fa/23/6b/fa236b90-9fab-30b2-240a-9f3057506074/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1507863649/dl2/5.2.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.yongshi.tenojo.ios"
+      "appDescription": "bundleID=com.yongshi.tenojo.ios; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1507863649"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "漫威终极逆转",
       "appVersion": "1.29.0.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/76/8e/58768ed8-f477-2650-cb27-0ac82b59d02b/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6479729855/dl2/1.29.0.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.netease.ms"
+      "appDescription": "bundleID=com.netease.ms; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=6479729855"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "燕云十六声",
       "appVersion": "1.0.121",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/67/69/79676919-98ee-c7f4-49b1-a0e13d62fdef/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6475668638/dl2/1.0.121?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.netease.yyslscn"
+      "appDescription": "bundleID=com.netease.yyslscn; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=6475668638"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "王者荣耀",
       "appVersion": "12.2.1.1",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/df/10/addf1026-8fc7-29f1-f50f-625913fdc85d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id989673964/dl2/12.2.1.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.tencent.smoba"
+      "appDescription": "bundleID=com.tencent.smoba; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=989673964"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "穿越火线-枪战王者",
       "appVersion": "1.0.590",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/79/85/99798503-97d3-9e8a-36f4-733eef786871/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1042545880/dl2/1.0.590?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.tencent.tmgp.cf"
+      "appDescription": "bundleID=com.tencent.tmgp.cf; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1042545880"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "第五人格",
       "appVersion": "26.309.2156",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2b/0e/68/2b0e68b1-d877-3ebe-c24f-676ac80ffbbd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1330863325/dl2/26.309.2156?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.netease.id5"
+      "appDescription": "bundleID=com.netease.id5; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1330863325"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "绝区零",
       "appVersion": "3.4.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2f/b2/87/2fb287df-bba8-7b18-c8f3-5e81cdccd70d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1606359076/dl2/3.4.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.miHoYo.Nap"
+      "appDescription": "bundleID=com.miHoYo.Nap; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1606359076"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "胜利女神：新的希望",
       "appVersion": "23.1.1",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d0/95/b3/d095b330-7854-0e5b-7696-734d0373cfe0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6467825646/dl2/23.1.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.tencent.nikke"
+      "appDescription": "bundleID=com.tencent.nikke; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=6467825646"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "英雄联盟手游",
       "appVersion": "7.3.3.2818",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/03/f3/0d/03f30d12-99a7-e415-f4fc-525be8942231/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1455054000/dl2/7.3.3.2818?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.tencent.lolm"
+      "appDescription": "bundleID=com.tencent.lolm; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1455054000"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "蓝色星原：旅谣",
       "appVersion": "1.0.2",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/26/2e/54/262e54ed-c626-7c19-268a-4022c8df28b7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6754017631/dl2/1.0.2?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.manjuu.promilia.ios"
+      "appDescription": "bundleID=com.manjuu.promilia.ios; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=6754017631"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "蔚蓝档案",
       "appVersion": "3.0.3",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7c/4f/1a/7c4f1a51-59e5-977c-42e2-6c980485044a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6447541184/dl2/3.0.3?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.RoamingStar.BlueArchive"
+      "appDescription": "bundleID=com.RoamingStar.BlueArchive; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=6447541184"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "藍色星原：旅謠",
       "appVersion": "1.0.1",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/e1/d2/51e1d2ef-12b5-df36-ca1b-3a8a327c874f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6789139052/dl2/1.0.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.jimi.azurpromilia"
+      "appDescription": "bundleID=com.jimi.azurpromilia; source=decrypt-day; itunesLookup=https://itunes.apple.com/tw/lookup?id=6789139052"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "诡秘之主",
       "appVersion": "1.1.2",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/fd/7e/54fd7eb4-10f4-c42d-af05-0d13548ba86a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6756961871/dl2/1.1.2?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.gmzz.tzyz.ios"
+      "appDescription": "bundleID=com.gmzz.tzyz.ios; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=6756961871"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "超異域公主連結！Re:Dive",
       "appVersion": "6.0.1",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/00/07/84000733-95e6-697d-b086-aaa08525d9a1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1390473317/dl2/6.0.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: tw.sonet.princessconnect"
+      "appDescription": "bundleID=tw.sonet.princessconnect; source=decrypt-day; itunesLookup=https://itunes.apple.com/tw/lookup?id=1390473317"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "逆水寒",
       "appVersion": "4.2.31938535",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/05/8a/d1058a3e-9d50-5681-daf1-67b92b4b4390/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1541570980/dl2/4.2.31938535?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.netease.nshm"
+      "appDescription": "bundleID=com.netease.nshm; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1541570980"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "重返未来：1999",
       "appVersion": "4.2.0",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/79/d2/d779d286-48e8-05ca-bceb-ee555e9bd65c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id1611712418/dl2/4.2.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.bluepoch.m.reverse1999"
+      "appDescription": "bundleID=com.bluepoch.m.reverse1999; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1611712418"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "金铲铲之战",
       "appVersion": "1.15.36 (1198)",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
-      "appPackage": "https://decrypt.day/app/id1478101301/dl2/1.15.36%20(1198)?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.tencent.jkchess"
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/ad/db/0faddb2e-ef4b-6998-4c43-7ddf2c0db755/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "appPackage": "https://decrypt.day/app/id1478101301/dl2/1.15.36 (1198)?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
+      "appDescription": "bundleID=com.tencent.jkchess; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=1478101301"
     },
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-29T03:19:28Z",
+      "appUpdateTime": "2026-12-29T09:42:46Z",
       "appName": "鸣潮：永明的烬焰",
       "appVersion": "4.0.1",
-      "appImage": "https://avatars.githubusercontent.com/u/350733029?v=4",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1a/1a/75/1a1a7539-aae7-9ce9-2598-98d89a6ea26a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "appPackage": "https://decrypt.day/app/id6450693428/dl2/4.0.1?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
-      "appDescription": "Источник: decrypt.day PlayCover Library\nBundle ID: com.kurogame.mingchao"
+      "appDescription": "bundleID=com.kurogame.mingchao; source=decrypt-day; itunesLookup=https://itunes.apple.com/cn/lookup?id=6450693428"
+    },
+    {
+      "appType": "SELF_SIGN",
+      "appCateIndex": 0,
+      "appUpdateTime": "2026-12-29T09:42:46Z",
+      "appName": "던전앤파이터 모바일",
+      "appVersion": "56.5.0",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8e/f3/62/8ef36249-e106-598b-6dae-d957c1d20087/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "appPackage": "https://decrypt.day/app/id1448979486/dl2/56.5.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
+      "appDescription": "bundleID=com.nexon.mdnf; source=decrypt-day; itunesLookup=https://itunes.apple.com/kr/lookup?id=1448979486"
+    },
+    {
+      "appType": "SELF_SIGN",
+      "appCateIndex": 0,
+      "appUpdateTime": "2026-12-29T09:42:46Z",
+      "appName": "명일방주",
+      "appVersion": "38.7.61",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/ba/a8/62baa871-d79a-eec1-aa58-47f93abc4024/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+      "appPackage": "https://decrypt.day/app/id1473903308/dl2/38.7.61?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
+      "appDescription": "bundleID=com.YoStarKR.Arknights; source=decrypt-day; itunesLookup=https://itunes.apple.com/kr/lookup?id=1473903308"
+    },
+    {
+      "appType": "SELF_SIGN",
+      "appCateIndex": 0,
+      "appUpdateTime": "2026-12-29T09:42:46Z",
+      "appName": "배틀그라운드",
+      "appVersion": "4.7.0",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2f/97/25/2f9725be-4a46-6d44-5d25-c00ca3bd6364/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+      "appPackage": "https://decrypt.day/app/id1366526331/dl2/4.7.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
+      "appDescription": "bundleID=com.pubg.krmobile; source=decrypt-day; itunesLookup=https://itunes.apple.com/jp/lookup?id=1366526331"
+    },
+    {
+      "appType": "SELF_SIGN",
+      "appCateIndex": 0,
+      "appUpdateTime": "2026-12-29T09:42:46Z",
+      "appName": "붕괴3rd",
+      "appVersion": "9.1.0",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/05/fb/0f05fbff-530f-2c11-c030-b2146d185c0a/AppIcon-1x_U007emarketing-0-10-0-85-220-0.png/512x512bb.jpg",
+      "appPackage": "https://decrypt.day/app/id1286705196/dl2/9.1.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
+      "appDescription": "bundleID=com.miHoYo.bh3korea; source=decrypt-day; itunesLookup=https://itunes.apple.com/kr/lookup?id=1286705196"
+    },
+    {
+      "appType": "SELF_SIGN",
+      "appCateIndex": 0,
+      "appUpdateTime": "2026-12-29T09:42:46Z",
+      "appName": "아주르 프로밀리아",
+      "appVersion": "1.0.0",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/46/ee/b146ee5d-03be-78d3-b02e-4fbd32b1e053/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "appPackage": "https://decrypt.day/app/id6754899430/dl2/1.0.0?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
+      "appDescription": "bundleID=com.nexon.azurpromilia; source=decrypt-day; itunesLookup=https://itunes.apple.com/kr/lookup?id=6754899430"
+    },
+    {
+      "appType": "SELF_SIGN",
+      "appCateIndex": 0,
+      "appUpdateTime": "2026-12-29T09:42:46Z",
+      "appName": "템빨: 오버기어드",
+      "appVersion": "1.0.7",
+      "appImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c0/5c/10/c05c1098-6fed-07aa-5a3b-597aed862ac6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "appPackage": "https://decrypt.day/app/id6673894896/dl2/1.0.7?t=5b8bb201-82c7-4c6f-bcab-4b70731ba51c",
+      "appDescription": "bundleID=com.nexon.overgeared; source=decrypt-day; itunesLookup=https://itunes.apple.com/kr/lookup?id=6673894896"
     }
   ]
 }
